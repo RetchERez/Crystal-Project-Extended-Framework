@@ -30,6 +30,7 @@ The Hollow Star adds eight realms, 24 recruitable companions, regional towns and
 
 ## Authors and source
 
+- [The Hollow Star F.A.Q.](docs/HOLLOW_STAR_FAQ.md)
 - [Player guide and troubleshooting](framework/HOW_TO_USE.txt)
 - [Complete author API reference](framework/sdk/API_REFERENCE.md), covering every exposed member, lifecycle behavior, package manifests and SDK tools
 - [Build notes](docs/BUILDING.md), including prerequisites and signing

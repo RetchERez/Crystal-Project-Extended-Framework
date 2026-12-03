@@ -30,7 +30,7 @@ Meet Nan, gather your companions and set out to break the Archdemons' seals!
 [h2]Start playing![/h2]
 [olist]
 [*]Wait for both Workshop downloads to finish
-[*]After both downloads finish, download and open [b]Extended-Framework-Setup.exe[/b] from the [url=https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases]private GitHub release list[/url], or open [b]Extended Framework.exe[/b] from the downloaded Workshop Framework folder. Both open the same setup window
+[*]After both downloads finish, download and open [b]Extended-Framework-Setup.exe[/b] from the [url=https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases]GitHub v1.0 release[/url], or open [b]Extended Framework.exe[/b] from the downloaded Workshop Framework folder. Both open the same setup window
 [*]Close running games, then click [b]Enable for Steam[/b] in the setup window; setup saves a backup, updates the launch setting and restarts Steam when needed
 [*]Launch Crystal Project through [b]Steam Play[/b]
 [*]Hollow Star is already selected on a fresh setup when it is your only installed campaign!
@@ -54,8 +54,39 @@ Without Extended Framework, the Workshop entry is only a notice and does not loa
 [/list]
 Other mods need to be compatible with this campaign
 
-[h2]Private playtest[/h2]
-GitHub and both Workshop items remain private until the creator's subscription playtest and explicit publication approval
+[h2]F.A.Q.[/h2]
+[b]Do I need Extended Framework too?[/b]
+Yes! Download [url={{FRAMEWORK_LINK}}]Extended Framework[/url] AND [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849954078]The Hollow Star[/url], and wait for both Workshop downloads to finish. The campaign needs the framework to run
+
+[b]Do I need to own Crystal Project?[/b]
+Yes! You need your own supported Steam copy: Crystal Project 1.7.1, Windows executable 1.7.1.3, build 26982536. Windows 64-bit and .NET Framework 4.8 are required
+
+[b]Is subscribing all I need to do?[/b]
+There is one setup step! After both downloads finish, open Extended-Framework-Setup.exe from the [url=https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases/tag/v1.0.0]GitHub v1.0 release[/url], close running games and click Enable for Steam. After that, use normal Steam Play! You can also open Extended Framework.exe from its downloaded Workshop folder
+
+[b]How do I start The Hollow Star?[/b]
+On a fresh setup it is selected automatically when it is your only installed campaign! Start a fresh New Game for v1.0. If you have a remembered choice or several campaigns, choose New Game > Mods > The Hollow Star > Apply and wait for the reload
+
+[b]Why does the game only show a Framework Required notice?[/b]
+The framework is not active in that launch! Open the setup window and click Enable for Steam, then launch through Steam again. Selecting the notice alone does not start the campaign
+
+[b]Can I use my vanilla save? Will it be overwritten?[/b]
+Start a fresh Hollow Star game! Vanilla saves are not converted or overwritten. Campaign and add-on combinations use separate save profiles. Keep the same selection when continuing your adventure
+
+[b]What if my campaign saves seem missing?[/b]
+Check that the same campaign and add-ons are selected! Saves live under %LOCALAPPDATA%/Crystal Project Extension/Profiles. A different selection opens a different profile. Keep your saves and profile metadata intact
+
+[b]What kind of adventure is this?[/b]
+A story about restoring memories, with recruitable fixed-class companions and your own headquarters! Expect exploration, minimal jumping and no puzzles
+
+[b]Can I use other mods?[/b]
+Only add-ons built for Extended Framework and compatible with this campaign! Existing editor mods and arbitrary DLL mods are not automatically compatible
+
+[b]How do I return to vanilla Crystal Project?[/b]
+Open the setup window and click Restore vanilla, then use Steam Play! Your isolated campaign profiles stay available for later
+
+[b]Was AI used?[/b]
+Yes! Retch directed the project, with ChatGPT / OpenAI assistance for art, writing, programming and documentation. Early Claude / Anthropic assistance is credited as reported by Retch. Narration, original cinematic music and ambience use ElevenLabs. See the production credits below
 
 [h2]Trailer and downloads![/h2]
 [url=https://www.youtube.com/watch?v=KRIyUM4xboI]Watch the trailer on YouTube![/url]

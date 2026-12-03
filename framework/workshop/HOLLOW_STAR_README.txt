@@ -11,7 +11,7 @@ boss encounters. Start a fresh campaign for the finalized encounter layouts.
 
 1. Subscribe to both items and wait for Steam's downloads to finish.
 2. Download and open the single-file Extended-Framework-Setup.exe from the
-   private GitHub release list:
+   GitHub v1.0 release:
    https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases
    Or open Extended Framework.exe from the downloaded Workshop Framework folder.
    Both open the same setup window. Subscribe and finish downloads before setup.
@@ -28,8 +28,7 @@ for removing only the Framework-owned Steam launch setting. Reopen it through
 Enable Extended Framework.cmd or Extended Framework.exe --setup. For setup
 troubleshooting and the advanced manual fallback, see Framework's player guide.
 No administrator access is needed. Original game files and vanilla saves remain
-untouched. Keep GitHub and both Workshop items private until the creator's
-subscription playtest and explicit publication approval.
+untouched. The v1.0 release is public!
 
 No separate Hollow Star launcher is included or needed. The signed .hspack holds
 campaign patches/assets; the framework verifies them against your owned game.
@@ -47,6 +46,10 @@ Supported: Windows x64, .NET Framework 4.8, Crystal Project 1.7.1.3 exact suppor
 build. Requires a legitimately owned game. No full gameplay-clear certification
 or compatibility with every other mod is claimed. No stock executable, bulk
 database, stock world or user saves are distributed.
+
+F.A.Q.
+Setup, saves and troubleshooting:
+https://github.com/RetchERez/Crystal-Project-Extended-Framework/blob/main/docs/HOLLOW_STAR_FAQ.md
 
 THE HOLLOW STAR - CREDITS
 

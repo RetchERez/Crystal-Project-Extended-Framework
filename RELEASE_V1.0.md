@@ -14,6 +14,8 @@ With several campaigns, choose **New Game > Mods > Apply**. Start a fresh New Ga
 
 Portable players can extract **Framework.zip** and **HollowStar.zip** into the same folder, then open **Extended Framework/Extended Framework.exe**. **Author-SDK.zip** is optional and intended for mod creators. **SHA256SUMS.txt** lists the download hashes.
 
+[Read The Hollow Star F.A.Q.](https://github.com/RetchERez/Crystal-Project-Extended-Framework/blob/main/docs/HOLLOW_STAR_FAQ.md) for required downloads, setup, saves and troubleshooting!
+
 ## The Hollow Star
 
 Explore eight realms in a story about lost memories and the people who remember one another! Recruit 24 fixed-job companions and build your own headquarters, with a Suikoden-like approach to recruitment. Expect exploration, minimal jumping and no puzzles.
