@@ -1,7 +1,7 @@
 # Steam Workshop
 By RetchERezzed
 
-Current status: private validation only. Keep both items and the GitHub repository/release drafts private. The creator has requested a private subscription test of both items before any public release. Public publication requires later explicit authorization.
+Current status: both v1.0 updates uploaded and verified private. Hollow Star sequence 2026120203 requires Framework item 3849953788, with the trailer attached only to Hollow Star. Keep both items and the GitHub repository/release drafts private. The creator has requested a private subscription test of both items before any public release. Public publication requires later explicit authorization.
 
 ## Players
 

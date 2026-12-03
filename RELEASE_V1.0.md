@@ -21,7 +21,7 @@ The final signed package and installed runtime verify all 48 outputs. Installati
 
 Cat interaction and the native mute setting were checked; two data tests and 11 runtime contract checks cover the pet helper. Final visual checks deliberately suppressed physical audio output. They are not a new listening review. The unmodified vanilla save-path method was also checked: campaign saves reside outside the vanilla save tree.
 
-Independent source review found no important or critical issue in the scoped credits, pet audio and signed content checks. The creator's private subscription playtest is still required. Public publication remains on hold pending explicit later authorization.
+Independent source review found no important or critical issue in the scoped credits, pet audio and signed content checks. Both Workshop updates succeeded. Uncached owner API readback confirms both items remain Private, Hollow Star requires Extended Framework, both descriptions include GitHub links, and the YouTube trailer appears only on Hollow Star. The GitHub repository remains private and its release remains a draft. The creator's private subscription playtest is still required. Public publication remains on hold pending explicit later authorization.
 
 No complete live campaign clear, universal mod compatibility, certified balance or play duration is claimed.
 
@@ -29,7 +29,7 @@ No complete live campaign clear, universal mod compatibility, certified balance 
 
 - [Private GitHub release drafts](https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases)
 - [Extended Framework Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3849953788)
-- [The Hollow Star Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3849954078), intended to require Extended Framework
+- [The Hollow Star Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3849954078), requires Extended Framework
 - [Trailer](https://www.youtube.com/watch?v=KRIyUM4xboI)
 
 The optional Author-SDK.zip is for mod authors. Removing the supplied Steam launch option restores vanilla Steam Play while retaining isolated campaign profiles.
