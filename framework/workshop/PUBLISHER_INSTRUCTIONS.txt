@@ -1,0 +1,67 @@
+WORKSHOP AUTHOR REVIEW AND PRIVATE UPLOAD PREPARATION
+By RetchERezzed
+
+Nothing in this review folder has been uploaded. Do not upload this entire root.
+The two independent content folders are:
+  Upload Folders/Extended Framework
+  Upload Folders/The Hollow Star
+
+Extended Framework contains the generic framework, stock base campaign, zipped
+SDK and player enable instructions. The Hollow Star contains only its signed
+campaign package, harmless native notice and campaign player instructions.
+There is no separate Hollow Star executable. Keep Author SDK.zip zipped so the
+unmodified native Workshop loader never sees its sample/project.json.
+
+Publisher Files contains the private VDF templates, page BBCode, original PNG
+title cards, source checksums and ID binding record. Keep all of it outside both
+content folders. Both VDFs use consumer app1637730, visibility2 (private), and
+publishedfileid0 until actual private item IDs are returned. Paths are absolute
+for this staged folder. Regenerate after moving it, before a later upload.
+
+The Framework folder also contains Extended Framework.efmanifest and its detached
+Extended Framework.efsignature. These are host-update metadata, not native mod
+headers. They bind the exact launcher SHA256, framework identity, protocol/API
+versions and increasing host release sequence. The packaging tool signs the raw
+manifest with the built-in publisher's private key, held outside every upload.
+For a later framework release, increase --sequence together with the host's
+current-sequence constant. The --key option exists for isolated author fixtures
+and matching publisher builds; an unrelated signing key is not trusted by an
+existing installed host. Never upload any signing private key.
+
+Use a raw Steam UGC content-folder uploader. Do not use Crystal Edit's native
+project publisher to wrap these folders: it would repackage the framework and
+SDK, add native headers and break the intended separation. SteamCMD's documented
+VDF workflow is suitable for author testing; it is not a player installation
+step. This build script never runs SteamCMD, signs in or submits an upload.
+
+Review the player instructions, native selection proof, supported owned hashes,
+signed package reconstruction and source checksums before any upload. Keep the
+initial items PRIVATE. Do not claim full live campaign completion or universal
+mod compatibility. Previews are original code-drawn title cards, not screenshots.
+
+After an authorized private creation returns REAL item IDs, record them and run:
+  python framework/workshop/packagingbuild.py --out work/extended_framework_workshop_20261120/BoundReview --framework-id ACTUAL_FRAMEWORK_ID --hollow-star-id ACTUAL_HOLLOW_STAR_ID
+Do not rerun a new-item template with0 when updating an existing item. Supplied
+IDs bind the page links and VDF update IDs; this does not edit a Workshop page.
+
+On The Hollow Star's Workshop owner page, set Extended Framework as a Required
+Item using its actual returned item ID. Publish Framework first privately, then
+create/update Hollow Star privately and add that Required Item relationship.
+Record this owner-page action after it is actually complete. The generated
+workshop-bindings.json is a checklist, not proof that Steam has the dependency.
+Then verify both real page links and the required-item relationship before any
+later visibility change. Required Items cannot be set by inventing a VDF key.
+
+Framework link: {{FRAMEWORK_LINK}}
+Hollow Star link: {{HOLLOW_STAR_LINK}}
+
+Source for VDF keys, new/update ID rules and raw-folder content semantics:
+https://partner.steamgames.com/doc/features/workshop/implementation
+See "SteamCmd Integration" and "Uploading a Workshop Item". Valve's examples use
+example IDs; the templates here use no fabricated Workshop item IDs.
+
+Verify the staged files and portable ZIP without running the game:
+  python framework/workshop/packagingbuild.py --verify PATH_TO_REVIEW_FOLDER
+CHECKSUMS.json covers both upload folders and publisher files with SHA256, CRC32
+and bytes. PORTABLE ZIP CHECKSUMS.json verifies the portable review archive.
+These files detect accidental changes; they are not a code-safety certification.

@@ -1,0 +1,27 @@
+[h1]The Hollow Star[/h1]
+[b]By RetchERezzed[/b]
+
+An original Crystal Project campaign with eight realms, a cast of fixed-job companions and optional exploration. Delivered as signed campaign patches and authored assets for Extended Framework.
+
+Each realm has ten ordinary creature types, with separate trail and dungeon formations. Five outer coasts have their own patrols. Regional entry scaling supports choosing your own order. Eight Archdemons and Vardrek are the only bosses.
+
+[h2]Required item[/h2]
+[url={{FRAMEWORK_LINK}}]Extended Framework[/url]
+Subscribe to both items and wait for Steam's Workshop downloads to finish. Enable the framework once through its included helper and the Steam launch option it supplies.
+
+[h2]Start through normal Steam Play[/h2]
+[olist]
+[*]Start Crystal Project normally through Steam with the framework enabled.
+[*]Choose [b]New Game > Mods > The Hollow Star > Apply[/b].
+[*]Wait for the campaign reload, then begin a fresh campaign in its separate profile.
+[/olist]
+No separate Hollow Star launcher is included or needed. Existing vanilla saves are not converted. Campaign/add-on loadouts keep separate profiles, so preserve the selected set when continuing a saved game.
+
+[h2]Without the framework[/h2]
+The native entry is only a harmless notice. It loads no campaign world, code or gameplay edits. Explicitly selecting the notice in vanilla may record its distinct notice ID in save metadata; it does not make that save compatible with the campaign.
+
+[h2]Requirements and limits[/h2]
+Windows x64, .NET Framework 4.8, a legitimately owned Crystal Project 1.7.1.3 and the exact supported file hashes. No original executable, bulk stock database/world or user save is included. Other mods are not automatically compatible. Current background/native fixture validation is not a claim of a complete live campaign clear.
+
+[h2]Credits[/h2]
+Includes AI-assisted illustrations and ElevenLabs-generated narration, music and ambience.

@@ -1,0 +1,27 @@
+ONE-TIME ENABLE: EXTENDED FRAMEWORK
+By RetchERezzed
+
+Subscribe to Extended Framework and your chosen campaigns, then wait for Steam's
+Workshop downloads to complete. A subscription downloads files; it cannot run
+the framework automatically.
+
+1. Open the Extended Framework download folder. Steam stores it below a library's
+   steamapps\workshop\content\1637730\<Extended Framework Workshop item ID>.
+   The actual item ID appears in its Workshop page URL after publication:
+   {{FRAMEWORK_LINK}}
+2. Run Enable Extended Framework.cmd once. This invokes the included
+   Extended Framework.exe --enable-steam helper. It copies the framework to a
+   stable local application-data path and shows the Steam launch option to use.
+3. In Steam, right-click Crystal Project > Properties > General > Launch Options.
+   Paste the exact option supplied by the helper. Keep its quotes and %command%
+   token. Do not paste a Workshop path or invent a different launch command.
+4. Close Properties. From now on, use normal Steam Play for Crystal Project.
+   Choose New Game > Mods, select a campaign and Apply.
+
+No separate campaign executable or game-file replacement is needed. The
+helper does not silently edit Steam configuration. If you already use custom
+launch options, save a copy before replacing them; do not combine commands by
+guessing. The helper's stable path remains valid when Workshop files update.
+
+To return Steam Play to unmodified vanilla, remove the supplied launch option.
+Keep existing framework profiles if you may return to those campaigns later.

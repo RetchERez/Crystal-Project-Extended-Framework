@@ -1,0 +1,14 @@
+EXTENDED FRAMEWORK
+By RetchERezzed
+
+Original framework code, sample code and documentation: RetchERezzed.
+All rights reserved except where a separately supplied license applies.
+This notice does not grant rights to Crystal Project or other third-party works.
+
+Mono.Cecil is included under its accompanying MIT license. See
+MONO CECIL LICENSE.txt for its copyright and permission notice.
+
+Crystal Project is required and remains the property of its respective rights
+holders. This package does not include the owned game executable, bulk original
+databases/worlds or user saves. The framework reconstructs private runtime files
+locally from verified owned inputs and authored patches.
