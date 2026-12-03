@@ -1,20 +1,20 @@
 # Extended Framework and The Hollow Star
 By RetchERezzed
 
-Extended Framework is a campaign-independent loader and author SDK for Crystal Project. The Hollow Star is a separate story campaign built on it. This private v1.0 validation build provides a single-file setup download, two portable player ZIPs, an optional Author SDK, and the source and guides in this repository. GitHub, release drafts and both Workshop items must remain private until the creator completes the private subscription playtest of both items and explicitly authorizes publication.
+Extended Framework is a campaign-independent loader and author SDK for Crystal Project. The Hollow Star is a separate story campaign built on it. The v1.0 release provides a single-file setup download, two portable player ZIPs, an optional Author SDK, and the source and guides in this repository.
 
-## Test the private v1.0 build
+## Start playing!
 
-The setup window is implemented, tested and included in the private Framework update. Keep this candidate private until the creator completes the subscription playtest.
+The creator completed the private subscription playtest and approved the public v1.0 release on December 3, 2026.
 
 1. Own and install Crystal Project on Steam. Supported input: Steam 1.7.1, Windows executable 1.7.1.3, build 26982536, on Windows x64 with .NET Framework 4.8. Exact owned-file hashes are checked
-2. Subscribe to [Extended Framework on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849953788) and [The Hollow Star on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849954078). Wait for both downloads. These item pages require authorized private access
-3. After both downloads finish, download and open the single-file **Extended-Framework-Setup.exe** from the [private release list](https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases), or open **Extended Framework.exe** from the downloaded Workshop Framework folder. Both open the same setup window; the single-file route avoids folder hunting. Close running games, then click **Enable for Steam**. Setup saves a backup, updates Crystal Project's launch setting and restarts Steam when needed
+2. Subscribe to [Extended Framework on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849953788) and [The Hollow Star on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849954078). Wait for both downloads
+3. After both downloads finish, download and open the single-file **Extended-Framework-Setup.exe** from the [v1.0 release](https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases/tag/v1.0.0), or open **Extended Framework.exe** from the downloaded Workshop Framework folder. Both open the same setup window; the single-file route avoids folder hunting. Close running games, then click **Enable for Steam**. Setup saves a backup, updates Crystal Project's launch setting and restarts Steam when needed
 4. Thereafter use normal **Steam Play**. On a fresh setup, Hollow Star is already selected when it is your only installed campaign. Start a fresh New Game for v1.0. With several campaigns, choose one through **New Game > Mods > Apply**
 
 Subscribe and finish the selected downloads before setup. Enable checks available downloads and your supported owned game before changing Steam settings; finish any missing download and retry if prompted. Normal setup needs no manual copy/paste or administrator access. Existing custom launch options are not replaced; setup explains the conflict and keeps **Play** available. It does not force-close games or force-kill Steam. [Workshop guide](docs/STEAM_WORKSHOP.md).
 
-For portable/direct launch, download **Framework.zip** and **HollowStar.zip** from the [private release drafts](https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases), extract both into the same folder, preserving their contents, and open `Extended Framework/Extended Framework.exe`. Click **Play** in the setup window, then use the same native Mods flow. Play does not change Steam launch settings.
+For portable/direct launch, download **Framework.zip** and **HollowStar.zip** from the [v1.0 release](https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases/tag/v1.0.0), extract both into the same folder, preserving their contents, and open `Extended Framework/Extended Framework.exe`. Click **Play** in the setup window, then use the same native Mods flow. Play does not change Steam launch settings.
 
 Reopen setup through `Enable Extended Framework.cmd` or `Extended Framework.exe --setup`. Click **Restore vanilla** to remove only the Framework-owned Steam launch setting. Restore preserves later unrelated Steam preferences and refuses to replace a later custom launch setting. The [player guide](framework/HOW_TO_USE.txt) retains a manual launch-option procedure only as an advanced fallback.
 

@@ -30,7 +30,7 @@ PLAYERS: SUBSCRIBE, ENABLE ONCE, THEN USE THE GAME'S MODS MENU
 1. Own and install Crystal Project through Steam. Subscribe to Extended Framework and any compatible campaigns or add-ons
    you want. Wait for Steam to finish their downloads.
 2. Once downloads finish, download and open the single-file
-   Extended-Framework-Setup.exe from the private GitHub release list:
+   Extended-Framework-Setup.exe from the GitHub v1.0 release:
    https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases
    Or open Extended Framework.exe in the downloaded Workshop Framework folder.
    Both open the same setup window. The single-file route avoids folder hunting.
@@ -95,7 +95,7 @@ TROUBLESHOOTING FOR PLAYERS
 
 The game opens normally but the extension is inactive:
   Confirm Steam finished the downloads, open Extended-Framework-Setup.exe from
-  the private GitHub release list or Extended Framework.exe from the real
+  the GitHub v1.0 release or Extended Framework.exe from the real
   Framework item folder, and click Enable for Steam. Close running games
   first. If a custom launch option prevents setup, use Play for direct launch.
   Opening a campaign's harmless native requirement notice alone cannot enable
@@ -148,8 +148,7 @@ keeping its quotes and %command% token. Never replace a custom launch command
 or combine commands by guessing. To undo manual setup, remove only that exact
 Framework line; prefer Restore vanilla in the setup window.
 
-GitHub and both Workshop items remain private until the creator's subscription
-playtest and explicit publication approval.
+v1.0 released with the creator's approval on December 3, 2026.
 
 AUTHORS AND DIAGNOSTICS
 

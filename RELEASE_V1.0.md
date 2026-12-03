@@ -1,43 +1,51 @@
-# Private v1.0 validation build notes
+# v1.0 - Extended Framework and The Hollow Star
 By RetchERezzed
 
-Status: prepared for private validation only. Keep this repository, release drafts and both Workshop items private. The creator will subscribe to both items and test before deciding whether to authorize a public release. No public release or completed user playtest is claimed.
+Released December 3, 2026, after the creator's private subscription playtest and explicit publication approval!
 
-Target: Crystal Project Steam 1.7.1, Windows executable 1.7.1.3, build 26982536. Current Framework host: sequence 2026120303. Campaign target: sequence 2026120203, 48 reconstructed outputs. Workshop players can subscribe to both items, wait for downloads, open **Extended-Framework-Setup.exe** and click **Enable for Steam** once. Then use normal Steam Play. On a fresh setup with Hollow Star as the only installed campaign, it is already selected. With several campaigns, use **New Game > Mods > Apply**. Portable player assets are **Framework.zip** and **HollowStar.zip**; extract both into the same folder and open `Extended Framework/Extended Framework.exe`, then click **Play**. Start a fresh New Game for v1.0.
+## Start playing!
 
-## What is included
+1. Own and install Crystal Project on Steam
+2. Subscribe to [Extended Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3849953788) and [The Hollow Star](https://steamcommunity.com/sharedfiles/filedetails/?id=3849954078), then wait for both downloads
+3. Open **Extended-Framework-Setup.exe** and click **Enable for Steam** once, with running games closed
+4. Use normal **Steam Play**! Hollow Star is selected automatically on a fresh setup when it is your only campaign
 
-Extended Framework remains a separate, campaign-independent package with signed package validation, dependency/conflict resolution, native Mods selection, isolated profiles and an optional Author SDK. The Hollow Star supplies its own world, companions, cinematics, content and gameplay extensions. The current campaign update replaces the final boss's battle appearance with custom artwork, restores exploration music and ambience, and updates readable production credits. The update also adds 20 cats and dogs across 10 town areas, with Meow, Bark and matching sound effects. The final closing game message is "Special thanks to You!".
+With several campaigns, choose **New Game > Mods > Apply**. Start a fresh New Game for v1.0. Setup also offers **Play** for direct launching and **Restore vanilla** to remove only its own Steam launch setting. Custom launch options are preserved.
 
-The story opening, welcome scenes, eight regional victory scenes and 65-second ending belong to the campaign. API v1 does not expose generic functions for those gameplay systems.
+Portable players can extract **Framework.zip** and **HollowStar.zip** into the same folder, then open **Extended Framework/Extended Framework.exe**. **Author-SDK.zip** is optional and intended for mod creators. **SHA256SUMS.txt** lists the download hashes.
 
-## Release checks
+## The Hollow Star
 
-The subscription-startup update passed 34 focused checks: 23 launcher integration cases, 4 installed-item discovery cases and 7 host-update cases. Seven packaging checks passed; the owned-native-loader check was skipped because the creator had uninstalled the game for the clean subscription test. The earlier one-click baseline passed 119 Framework tests and all 8 packaging cases before that uninstall. No fresh native-game launch is claimed for this subscription update.
+Explore eight realms in a story about lost memories and the people who remember one another! Recruit 24 fixed-job companions and build your own headquarters, with a Suikoden-like approach to recruitment. Expect exploration, minimal jumping and no puzzles.
 
-A fresh setup selects its sole installed campaign automatically. Remembered explicit choices remain in effect; several campaigns still use the native Mods menu. A temporary stock default while downloads finish does not prevent later auto-selection. Discovery ignores leftover Workshop folders absent from Steam's installed-item list. Workshop packages no longer create discoverable local fallback copies, so they remain managed by Steam. The campaign package remains byte-identical to the prior private build.
+The campaign includes voiced illustrated cutscenes, regional memory scenes, eight Archdemons, Vardrek's custom final-boss appearance, regional music and ambience, cats and dogs with interaction sounds, and an illustrated ending with credits. The final closing message is **Special thanks to You!**
 
-Generic launcher compilation passed using the unchanged pinned input-file catalogue and an externally supplied signing key while the owned game was uninstalled. This is not a fresh verification of a reinstalled game.
+[Watch the official trailer](https://www.youtube.com/watch?v=KRIyUM4xboI).
 
-Earlier baseline evidence includes 47 native cinematic playback/skip cases (40 regional and 7 ending), 700 CPU artwork-fitting cases, 28 ending GPU views across seven resolution/aspect cases, and intro/welcome GPU checks at 640x360, 800x600 stretch and 2560x1080 stretch. Full 65-second narrated ending playback and native voice-window skip/return passed for that earlier baseline. Those observations do not by themselves verify the latest final-boss art/audio update.
+## Extended Framework
 
-The final signed package and installed runtime verify all 48 outputs. Installation checks confirm 227 original game and save files unchanged. The current native GPU check shows Vardrek's complete battle silhouette without clipping, with targeting, stats and AI preserved. The ending flow was observed through native credits, Patricia's dedication, the centered "Special thanks to You!" closing message, its five-second hold and return to the main menu. Its completion autosave was reread with the victory flag present; manual save slots were unchanged. The final battle-framing correction changes only Vardrek's presentation scale and leaves the ending flow intact.
+The separate framework loads signed campaigns and compatible code add-ons through the native Mods menu. It validates supported owned-game files, publishers, dependencies and conflicts, provides separate persistent save profiles for each loadout, and accepts verified host updates.
 
-Cat interaction and the native mute setting were checked; two data tests and 11 runtime contract checks cover the pet helper. Final visual checks deliberately suppressed physical audio output. They are not a new listening review. The unmodified vanilla save-path method was also checked: campaign saves reside outside the vanilla save tree.
+API v1 provides initialization, content-ready and frame callbacks, game assembly access, active-package metadata, per-mod persistent data and logging. The optional SDK documents every exposed member and includes an example and package tools. Hollow Star demonstrates custom cinematics, content and engine extensions; these are campaign-owned systems, not generic API v1 methods.
 
-Independent source review found no important or critical issue in the scoped credits, pet audio and signed content checks. Both Workshop updates succeeded. Uncached owner API readback confirms both items remain Private, Hollow Star requires Extended Framework, both descriptions include GitHub links, and the YouTube trailer appears only on Hollow Star. The GitHub repository remains private and its release remains a draft. The creator's private subscription playtest is still required. Public publication remains on hold pending explicit later authorization.
+The title menu uses **Extended Framework active!** with each enabled campaign or add-on on its own **Name enabled!** line.
 
-No complete live campaign clear, universal mod compatibility, certified balance or play duration is claimed.
+## Requirements and verification
 
-## Private drafts and Workshop test items
+Windows x64, .NET Framework 4.8 and an owned Crystal Project Steam 1.7.1 installation are required. The supported Windows executable is 1.7.1.3, build 26982536, with exact supported hashes. Game updates may require compatible package updates.
 
-- [Private GitHub release drafts](https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases)
-- [Extended Framework Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3849953788)
-- [The Hollow Star Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3849954078), requires Extended Framework
-- [Trailer](https://www.youtube.com/watch?v=KRIyUM4xboI)
+The release preserves the game binaries and signed campaign used in the private playtest. Framework host sequence: **2026120303**. Campaign sequence: **2026120203**, with 48 reconstructed outputs. Final focused checks passed: 24 runtime tests, 22 native bridge/updater tests and all 8 packaging checks. Earlier targeted checks covered cinematics, final-boss framing, credits and save isolation. The actual subscribed runtime confirms Hollow Star selected and On; the creator reported that the live build works.
 
-The setup window offers **Enable for Steam**, direct **Play** and **Restore vanilla**. It preserves custom launch options and refuses to close running games or force-kill Steam. Restore removes only its owned launch setting and preserves later unrelated preferences. Manual copy/paste remains an advanced fallback. The optional Author-SDK.zip is for mod authors.
+This is not a claim of a complete witnessed campaign clear, certified balance, a certified play duration or universal mod compatibility. The final two-line label was verified through runtime/native checks; the agent did not complete its live title-menu screenshot check before the creator took over.
 
-The earlier independent Framework-only build passed from this sanitized source checkout with a signing key supplied externally. The subscription-startup compilation is described above. Full campaign rebuild limitations remain documented in [build notes](docs/BUILDING.md). No original game files, user saves, private keys or private production checkpoints are included.
+Original game files and vanilla saves remain untouched by the framework. Do not move saves between campaign/add-on profiles. Code add-ons run with your user permissions, so use publishers you trust. No original executable, bulk game archives, user saves or private signing keys are distributed. The framework source can be built independently; the campaign's private production checkpoints and media are not a complete reproducible source build. See [build notes](https://github.com/RetchERez/Crystal-Project-Extended-Framework/blob/main/docs/BUILDING.md).
 
-The private title-label update replaces the count with `Extended Framework active!` and one `Name enabled!` line per enabled campaign/add-on. The real Steam launch integration is now enabled and both private subscriptions are installed. The actual prepared Hollow runtime confirms its campaign checkbox On and computes the exact two-line label. No game entrypoint or new save was used for this verification. Runtime tests24, native bridge/updater tests22 and packaging8 pass for this update. Native draw placement and newline handling are verified; no new live render is claimed.
+## Production credits
+
+AI-Directed by Retch
+
+Art, writing, programming and documentation include assistance from ChatGPT / OpenAI. Early Claude / Anthropic assistance is credited as reported by Retch. Narration, original cinematic music and ambience use ElevenLabs. Original Crystal Project: Andrew Willman. See [full credits](https://github.com/RetchERez/Crystal-Project-Extended-Framework/blob/main/CREDITS.md).
+
+## Special Thanks
+
+Dedicated to my mom, Patricia
