@@ -11,6 +11,11 @@ namespace ExtendedFramework.Launcher
     // item list authorizes Workshop discovery; portable Packages folders are separate.
     public static class SteamWorkshop
     {
+        public static bool IsContentPath(string path)
+        {
+            return Path.IsPathRooted(path) && Regex.IsMatch(Path.GetFullPath(path).Replace('\\', '/'),
+                "/steamapps/workshop/content/1637730/[1-9][0-9]{0,19}/", RegexOptions.IgnoreCase);
+        }
         public static IEnumerable<string> Items(IEnumerable<string> libraries)
         {
             var result = new List<string>();

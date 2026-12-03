@@ -13,7 +13,7 @@ namespace ExtendedFramework.Launcher
     public static class WorkshopUpdates
     {
         // Increase this together with the signed Workshop host manifest on release.
-        public const int FrameworkSequence=2026120301;
+        public const int FrameworkSequence=2026120302;
         public const string FrameworkId="4578eec0-f114-49c3-943b-7d217e685609";
         public const string LauncherName="Extended Framework.exe";
         public const string ManifestName="Extended Framework.efmanifest";

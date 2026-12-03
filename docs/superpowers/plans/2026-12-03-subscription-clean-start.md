@@ -25,3 +25,5 @@
 - [x] Run focused integration, updater and packaging checks, review, then privately update source, setup executable and both Workshop instructions
 
 The v0.10 screenshot comes from Slot14's historical save header, ID c9ae41e4-b58e-4979-a186-5e6bf667e4ac, SteamWorkshopFileID0. A clean test uses New Game. Per the later explicit request, all active saves are cleared with a recovery archive
+
+The final cache regression proves that a Workshop package prepares successfully without creating a local fallback. Portable/manual packages retain their existing cache behavior. Final host sequence2026120302

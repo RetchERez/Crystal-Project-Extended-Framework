@@ -93,7 +93,7 @@ class PackagingTests(unittest.TestCase):
         raw = (framework/'Extended Framework.efmanifest').read_bytes()
         metadata = json.loads(raw)
         self.assertEqual(metadata, dict(schema=1,frameworkId='4578eec0-f114-49c3-943b-7d217e685609',
-                         sequence=2026120301,protocolVersion=2,apiVersion=1,launcher='Extended Framework.exe',
+                         sequence=2026120302,protocolVersion=2,apiVersion=1,launcher='Extended Framework.exe',
                          sha256=hashlib.sha256(b'author framework fixture').hexdigest()))
         public = ET.fromstring(self.public.read_bytes())
         n = int.from_bytes(base64.b64decode(public.findtext('Modulus')),'big')

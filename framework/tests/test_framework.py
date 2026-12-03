@@ -171,6 +171,13 @@ class FrameworkTests(unittest.TestCase):
         campaign=self.package()
         result=self.run_launcher('--prepare-only','--steam','--package',str(campaign))
         self.assertEqual(result['campaignId'],CAMPAIGN)
+    def test_workshop_package_does_not_create_a_local_fallback_copy(self):
+        package=self.package()
+        managed=self.area/'Steam Library/steamapps/workshop/content/1637730/12345/campaign.efmod'
+        managed.parent.mkdir(parents=True);shutil.move(str(package),managed)
+        result=self.run_launcher('--prepare-only','--campaign',CAMPAIGN,'--package',str(managed))
+        self.assertEqual(result['campaignId'],CAMPAIGN)
+        self.assertEqual(list(self.packages.glob('*.hspack')),[])
     def test_native_catalog_tracks_all_signed_packages_and_isolated_session(self):
         self.package();self.package(OTHER);self.package(ADDON,'plugin');p=self.prepare()
         runtime=Path(p['runtime']);catalog=json.loads((runtime/'framework-catalog.json').read_text())

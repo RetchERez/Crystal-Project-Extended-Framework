@@ -3,7 +3,7 @@ By RetchERezzed
 
 Status: prepared for private validation only. Keep this repository, release drafts and both Workshop items private. The creator will subscribe to both items and test before deciding whether to authorize a public release. No public release or completed user playtest is claimed.
 
-Target: Crystal Project Steam 1.7.1, Windows executable 1.7.1.3, build 26982536. Current Framework host: sequence 2026120301. Campaign target: sequence 2026120203, 48 reconstructed outputs. Workshop players can subscribe to both items, wait for downloads, open **Extended-Framework-Setup.exe** and click **Enable for Steam** once. Then use normal Steam Play. On a fresh setup with Hollow Star as the only installed campaign, it is already selected. With several campaigns, use **New Game > Mods > Apply**. Portable player assets are **Framework.zip** and **HollowStar.zip**; extract both into the same folder and open `Extended Framework/Extended Framework.exe`, then click **Play**. Start a fresh New Game for v1.0.
+Target: Crystal Project Steam 1.7.1, Windows executable 1.7.1.3, build 26982536. Current Framework host: sequence 2026120302. Campaign target: sequence 2026120203, 48 reconstructed outputs. Workshop players can subscribe to both items, wait for downloads, open **Extended-Framework-Setup.exe** and click **Enable for Steam** once. Then use normal Steam Play. On a fresh setup with Hollow Star as the only installed campaign, it is already selected. With several campaigns, use **New Game > Mods > Apply**. Portable player assets are **Framework.zip** and **HollowStar.zip**; extract both into the same folder and open `Extended Framework/Extended Framework.exe`, then click **Play**. Start a fresh New Game for v1.0.
 
 ## What is included
 
@@ -13,9 +13,9 @@ The story opening, welcome scenes, eight regional victory scenes and 65-second e
 
 ## Release checks
 
-The subscription-startup update passed 33 focused checks: 22 launcher integration cases, 4 installed-item discovery cases and 7 host-update cases. Seven packaging checks passed; the owned-native-loader check was skipped because the creator had uninstalled the game for the clean subscription test. The earlier one-click baseline passed 119 Framework tests and all 8 packaging cases before that uninstall. No fresh native-game launch is claimed for this subscription update.
+The subscription-startup update passed 34 focused checks: 23 launcher integration cases, 4 installed-item discovery cases and 7 host-update cases. Seven packaging checks passed; the owned-native-loader check was skipped because the creator had uninstalled the game for the clean subscription test. The earlier one-click baseline passed 119 Framework tests and all 8 packaging cases before that uninstall. No fresh native-game launch is claimed for this subscription update.
 
-A fresh setup selects its sole installed campaign automatically. Remembered explicit choices remain in effect; several campaigns still use the native Mods menu. A temporary stock default while downloads finish does not prevent later auto-selection. Discovery ignores leftover Workshop folders absent from Steam's installed-item list. The campaign package remains byte-identical to the prior private build.
+A fresh setup selects its sole installed campaign automatically. Remembered explicit choices remain in effect; several campaigns still use the native Mods menu. A temporary stock default while downloads finish does not prevent later auto-selection. Discovery ignores leftover Workshop folders absent from Steam's installed-item list. Workshop packages no longer create discoverable local fallback copies, so they remain managed by Steam. The campaign package remains byte-identical to the prior private build.
 
 Generic launcher compilation passed using the unchanged pinned input-file catalogue and an externally supplied signing key while the owned game was uninstalled. This is not a fresh verification of a reinstalled game.
 

@@ -168,6 +168,9 @@ namespace ExtendedFramework.Launcher
         public void Cache(string root)
         {
             if(parts!=null){foreach(var part in parts)part.Cache(root);return;}
+            // Steam owns these downloads. A second discoverable copy would survive
+            // unsubscribe and silently turn a subscription into a manual install.
+            if(SteamWorkshop.IsContentPath(Origin))return;
             var path=Files.Relative(root,"Packages/"+Digest+".hspack");
             if(string.Equals(Path.GetFullPath(Origin.StartsWith("included ",StringComparison.Ordinal)?path+".included":Origin),path,StringComparison.OrdinalIgnoreCase))return;
             if(File.Exists(path))
