@@ -10,7 +10,7 @@ The setup window is implemented, tested and included in the private Framework up
 1. Own and install Crystal Project on Steam. Supported input: Steam 1.7.1, Windows executable 1.7.1.3, build 26982536, on Windows x64 with .NET Framework 4.8. Exact owned-file hashes are checked
 2. Subscribe to [Extended Framework on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849953788) and [The Hollow Star on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849954078). Wait for both downloads. These item pages require authorized private access
 3. After both downloads finish, download and open the single-file **Extended-Framework-Setup.exe** from the [private release list](https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases), or open **Extended Framework.exe** from the downloaded Workshop Framework folder. Both open the same setup window; the single-file route avoids folder hunting. Close running games, then click **Enable for Steam**. Setup saves a backup, updates Crystal Project's launch setting and restarts Steam when needed
-4. Thereafter use normal **Steam Play**. Choose **New Game > Mods > The Hollow Star > Apply**, allow the game to reload, then start a fresh New Game for v1.0
+4. Thereafter use normal **Steam Play**. On a fresh setup, Hollow Star is already selected when it is your only installed campaign. Start a fresh New Game for v1.0. With several campaigns, choose one through **New Game > Mods > Apply**
 
 Subscribe and finish the selected downloads before setup. Enable checks available downloads and your supported owned game before changing Steam settings; finish any missing download and retry if prompted. Normal setup needs no manual copy/paste or administrator access. Existing custom launch options are not replaced; setup explains the conflict and keeps **Play** available. It does not force-close games or force-kill Steam. [Workshop guide](docs/STEAM_WORKSHOP.md).
 
@@ -40,3 +40,8 @@ The optional **Author-SDK.zip** release download contains the API reference, bui
 The Framework can be built independently. This source snapshot is not a complete reproducible build of the released Hollow Star campaign: private frozen checkpoints, approved production media and owned inputs are absent. No original game executable, bulk databases, stock worlds/textures, user saves or publisher private keys belong in this repository. Use the release assets for playing.
 
 AI-Directed by Retch. Art, writing, programming and documentation include AI assistance. [Full production credits](CREDITS.md). No complete live campaign clear or certified play duration is claimed.
+
+Workshop discovery follows Steam's installed-item list. Leftover folders after
+unsubscribing are ignored. Portable packages remain available until removed.
+An explicit remembered campaign choice is preserved. A temporary stock default
+while downloads finish does not prevent the later campaign from auto-selecting.

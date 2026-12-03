@@ -175,7 +175,7 @@ def vdf(title, identifier, content, preview, description):
     return '"workshopitem"\n{\n'+''.join('  "'+key+'" "'+quote(value)+'"\n' for key,value in values.items())+'}\n'
 
 
-def stage(release, destination, framework_id=None, hollow_star_id=None, signing_key=None, sequence=2026120205):
+def stage(release, destination, framework_id=None, hollow_star_id=None, signing_key=None, sequence=2026120301):
     release, destination = regular(release), regular(destination)
     framework_id, hollow_star_id = workshop_id(framework_id), workshop_id(hollow_star_id)
     if type(sequence) is not int or not 1 <= sequence <= 2147483647:
@@ -331,7 +331,7 @@ def main():
     parser.add_argument('--framework-id')
     parser.add_argument('--hollow-star-id')
     parser.add_argument('--key',type=Path,default=None,help='Private author key outside uploaded files')
-    parser.add_argument('--sequence',type=int,default=2026120205,help='Increasing host release sequence')
+    parser.add_argument('--sequence',type=int,default=2026120301,help='Increasing host release sequence')
     parser.add_argument('--verify',type=Path,help='Verify an existing review folder without restaging')
     args = parser.parse_args()
     try:

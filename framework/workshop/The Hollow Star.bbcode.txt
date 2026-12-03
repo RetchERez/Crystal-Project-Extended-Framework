@@ -33,9 +33,10 @@ Meet Nan, gather your companions and set out to break the Archdemons' seals!
 [*]After both downloads finish, download and open [b]Extended-Framework-Setup.exe[/b] from the [url=https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases]private GitHub release list[/url], or open [b]Extended Framework.exe[/b] from the downloaded Workshop Framework folder. Both open the same setup window
 [*]Close running games, then click [b]Enable for Steam[/b] in the setup window; setup saves a backup, updates the launch setting and restarts Steam when needed
 [*]Launch Crystal Project through [b]Steam Play[/b]
-[*]Choose [b]New Game > Mods > The Hollow Star > Apply[/b]
-[*]Let the game reload, then start a fresh New Game!
+[*]Hollow Star is already selected on a fresh setup when it is your only installed campaign!
+[*]Start a fresh New Game!
 [/olist]
+With several campaigns, or to change a remembered choice, use [b]New Game > Mods > Apply[/b] and allow the reload
 The campaign uses its own save profile! Keep the same campaign and add-on selection when continuing your adventure
 
 Subscribe and finish downloads before setup! The single-file download avoids searching for the Workshop folder. Normal setup needs no copy/paste or administrator access. Existing custom launch options are not replaced; use the setup window's [b]Play[/b] button for portable/direct launch if needed. [b]Restore vanilla[/b] removes only the Framework-owned Steam launch setting. Original game files and vanilla saves remain untouched

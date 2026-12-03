@@ -1,7 +1,7 @@
 # Steam Workshop
 By RetchERezzed
 
-Current status: the one-click setup update is uploaded and verified private, with Framework host sequence 2026120205. Hollow Star sequence 2026120203 requires Framework item 3849953788, with the trailer attached only to Hollow Star. Keep both items and the GitHub repository/release drafts private. The creator has requested a private subscription test of both items before any public release. Public publication requires later explicit authorization.
+Current status: the one-click setup update is uploaded and verified private, with Framework host sequence 2026120301. Hollow Star sequence 2026120203 requires Framework item 3849953788, with the trailer attached only to Hollow Star. Keep both items and the GitHub repository/release drafts private. The creator has requested a private subscription test of both items before any public release. Public publication requires later explicit authorization.
 
 ## Players
 
@@ -10,7 +10,7 @@ Subscribe to [Extended Framework](https://steamcommunity.com/sharedfiles/filedet
 1. After both downloads finish, download and open the single-file **Extended-Framework-Setup.exe** from the [private release list](https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases), or open **Extended Framework.exe** from the downloaded Workshop Framework folder. Both open the same setup window; the single-file route avoids folder hunting
 2. Close running games, then click **Enable for Steam** in the setup window. Setup saves a backup, updates Crystal Project's launch setting and restarts Steam when needed
 3. Thereafter start the game through normal **Steam Play**
-4. Choose **New Game > Mods > The Hollow Star > Apply**. Allow the game to close and reload into its isolated profile, then start a fresh New Game for v1.0
+4. On a fresh setup with Hollow Star as your only installed campaign, it is already selected! Start a fresh New Game for v1.0. With several campaigns, choose **New Game > Mods > The Hollow Star > Apply** and allow the reload
 
 Subscribe and finish downloads before setup. Subscription downloads the files; the one-time setup enables the external framework. Enable checks available downloads and your supported owned game before changing Steam settings; finish any missing download and retry if prompted. Normal setup needs no copy/paste or administrator access. Existing custom launch options are not replaced; setup explains the conflict and keeps **Play** available for portable/direct launch. Setup does not force-close games or force-kill Steam. Without the enabled framework, the native campaign entry is an information-only notice and does not load the campaign. Different campaign/add-on selections use separate save profiles. Keep the same selection when continuing. Original vanilla saves are not imported or converted.
 

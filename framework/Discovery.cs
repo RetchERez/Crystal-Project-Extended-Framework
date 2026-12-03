@@ -42,15 +42,11 @@ namespace ExtendedFramework.Launcher
         public static IEnumerable<string> Packages(List<string> libraries)
         {
             var result=new List<string>();
-            foreach(var library in libraries)
+            foreach(var item in SteamWorkshop.Items(libraries))
             {
-                var root=Path.Combine(library,"steamapps","workshop","content","1637730");
-                if(!Directory.Exists(root))continue;
                 try
                 {
-                    Files.RegularPath(root);
-                    foreach(var item in Directory.GetDirectories(root).Where(p=>Regex.IsMatch(Path.GetFileName(p),"^[0-9]+$")))
-                        result.AddRange(PackagesIn(item,3));
+                    result.AddRange(PackagesIn(item,3));
                 }
                 catch(Exception e)when(e is IOException||e is UnauthorizedAccessException){ }
             }

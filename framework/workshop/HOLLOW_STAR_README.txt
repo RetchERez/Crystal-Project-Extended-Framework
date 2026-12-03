@@ -19,8 +19,9 @@ boss encounters. Start a fresh campaign for the finalized encounter layouts.
    updates Crystal Project's launch setting and restarts Steam when needed.
    Existing custom launch options are not replaced.
 3. Start Crystal Project with normal Steam Play.
-4. Choose New Game > Mods > The Hollow Star > Apply, then start a fresh campaign.
-   The game may close and reload into the campaign's isolated profile. Wait for it.
+4. On a fresh setup with Hollow Star as the only installed campaign, it is
+   already selected! Start a fresh New Game. With several campaigns, choose
+   New Game > Mods > The Hollow Star > Apply and allow the reload.
 
 The setup window also has Play for portable/direct launch and Restore vanilla
 for removing only the Framework-owned Steam launch setting. Reopen it through

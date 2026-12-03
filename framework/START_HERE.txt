@@ -12,9 +12,10 @@ Close running games, then click Enable for Steam. Setup saves a backup, updates
 Crystal Project's launch setting and restarts Steam when needed. Existing custom
 launch options are not replaced.
 
-After setup, use normal Steam Play. Choose New Game > Mods, select your campaign
-and compatible add-ons, and Apply. Allow the reload and follow that campaign's
-fresh-game requirements. Keep the same selection when continuing its saves.
+After setup, use normal Steam Play. A fresh setup selects the only installed
+campaign automatically! With several campaigns, choose New Game > Mods, select
+your campaign and compatible add-ons, and Apply. Follow the campaign's fresh-game
+requirements. A remembered selection is preserved for continuing its saves.
 
 For portable downloads, extract Framework.zip and your campaign archive into the
 same folder. Open Extended Framework/Extended Framework.exe and click Play in

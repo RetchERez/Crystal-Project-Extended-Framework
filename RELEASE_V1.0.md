@@ -3,7 +3,7 @@ By RetchERezzed
 
 Status: prepared for private validation only. Keep this repository, release drafts and both Workshop items private. The creator will subscribe to both items and test before deciding whether to authorize a public release. No public release or completed user playtest is claimed.
 
-Target: Crystal Project Steam 1.7.1, Windows executable 1.7.1.3, build 26982536. Current campaign target: sequence 2026120203, 48 reconstructed outputs. Workshop players can subscribe to both items, wait for downloads, open **Extended-Framework-Setup.exe** and click **Enable for Steam** once. Then use normal Steam Play and select **New Game > Mods > The Hollow Star > Apply**. Portable player assets are **Framework.zip** and **HollowStar.zip**; extract both into the same folder and open `Extended Framework/Extended Framework.exe`, then click **Play**. Start a fresh New Game for v1.0.
+Target: Crystal Project Steam 1.7.1, Windows executable 1.7.1.3, build 26982536. Current Framework host: sequence 2026120301. Campaign target: sequence 2026120203, 48 reconstructed outputs. Workshop players can subscribe to both items, wait for downloads, open **Extended-Framework-Setup.exe** and click **Enable for Steam** once. Then use normal Steam Play. On a fresh setup with Hollow Star as the only installed campaign, it is already selected. With several campaigns, use **New Game > Mods > Apply**. Portable player assets are **Framework.zip** and **HollowStar.zip**; extract both into the same folder and open `Extended Framework/Extended Framework.exe`, then click **Play**. Start a fresh New Game for v1.0.
 
 ## What is included
 
@@ -13,7 +13,11 @@ The story opening, welcome scenes, eight regional victory scenes and 65-second e
 
 ## Release checks
 
-Latest release-workspace checks report **119 Framework tests and 8 Workshop packaging tests passing**. The final launcher also passed a separate rerun of all 17 integration cases. The setup backend passed eight extra repetitions of the running-process guard. These tests use synthetic Steam preferences and harmless fixture processes; the real account inspection was read-only. No actual Enable/Restore click or live Steam restart is claimed. These results were obtained in the release workspace. The sanitized checkout separately passed an independent Framework-only build with its signing key supplied externally.
+The subscription-startup update passed 33 focused checks: 22 launcher integration cases, 4 installed-item discovery cases and 7 host-update cases. Seven packaging checks passed; the owned-native-loader check was skipped because the creator had uninstalled the game for the clean subscription test. The earlier one-click baseline passed 119 Framework tests and all 8 packaging cases before that uninstall. No fresh native-game launch is claimed for this subscription update.
+
+A fresh setup selects its sole installed campaign automatically. Remembered explicit choices remain in effect; several campaigns still use the native Mods menu. A temporary stock default while downloads finish does not prevent later auto-selection. Discovery ignores leftover Workshop folders absent from Steam's installed-item list. The campaign package remains byte-identical to the prior private build.
+
+Generic launcher compilation passed using the unchanged pinned input-file catalogue and an externally supplied signing key while the owned game was uninstalled. This is not a fresh verification of a reinstalled game.
 
 Earlier baseline evidence includes 47 native cinematic playback/skip cases (40 regional and 7 ending), 700 CPU artwork-fitting cases, 28 ending GPU views across seven resolution/aspect cases, and intro/welcome GPU checks at 640x360, 800x600 stretch and 2560x1080 stretch. Full 65-second narrated ending playback and native voice-window skip/return passed for that earlier baseline. Those observations do not by themselves verify the latest final-boss art/audio update.
 
@@ -34,4 +38,4 @@ No complete live campaign clear, universal mod compatibility, certified balance 
 
 The setup window offers **Enable for Steam**, direct **Play** and **Restore vanilla**. It preserves custom launch options and refuses to close running games or force-kill Steam. Restore removes only its owned launch setting and preserves later unrelated preferences. Manual copy/paste remains an advanced fallback. The optional Author-SDK.zip is for mod authors.
 
-The independent `framework/build.py --framework-only` build passed again for this setup update from this sanitized source checkout with a signing key supplied externally. Full campaign rebuild limitations remain documented in [build notes](docs/BUILDING.md). No original game files, user saves, private keys or private production checkpoints are included.
+The earlier independent Framework-only build passed from this sanitized source checkout with a signing key supplied externally. The subscription-startup compilation is described above. Full campaign rebuild limitations remain documented in [build notes](docs/BUILDING.md). No original game files, user saves, private keys or private production checkpoints are included.

@@ -13,7 +13,7 @@ namespace ExtendedFramework.Launcher
     public static class WorkshopUpdates
     {
         // Increase this together with the signed Workshop host manifest on release.
-        public const int FrameworkSequence=2026120205;
+        public const int FrameworkSequence=2026120301;
         public const string FrameworkId="4578eec0-f114-49c3-943b-7d217e685609";
         public const string LauncherName="Extended Framework.exe";
         public const string ManifestName="Extended Framework.efmanifest";
@@ -87,16 +87,7 @@ namespace ExtendedFramework.Launcher
         }
         static IEnumerable<string> WorkshopItems()
         {
-            var items=new List<string>();
-            foreach(var library in Discovery.Libraries()) {
-                try {
-                    var root=Files.Relative(library,"steamapps/workshop/content/1637730");
-                    if(Directory.Exists(root))items.AddRange(Directory.GetDirectories(root)
-                        .Where(path=>Regex.IsMatch(Path.GetFileName(path),"^[0-9]+$")));
-                }
-                catch(Exception error) when(error is IOException||error is UnauthorizedAccessException||error is ArgumentException) { }
-            }
-            return items;
+            return SteamWorkshop.Items(Discovery.Libraries());
         }
         static string QuoteArgument(string argument)
         {

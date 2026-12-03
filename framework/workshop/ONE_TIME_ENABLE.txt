@@ -17,9 +17,9 @@ the framework automatically.
    changing the Steam setting. If a download is missing, finish it and retry.
    It does not force-close a game or force-kill Steam. Follow any status message
    if Steam cannot close normally.
-4. From now on, use normal Steam Play for Crystal Project. Choose New Game > Mods,
-   select a campaign and Apply. Wait for the reload and follow that campaign's
-   fresh-game instructions.
+4. From now on, use normal Steam Play. A fresh setup selects the only installed
+   campaign automatically! With several campaigns, choose New Game > Mods, select
+   one and Apply. Follow the campaign's fresh-game instructions.
 
 If using the Workshop executable, Steam stores the Framework folder below a
 library's steamapps\workshop\content\1637730\<Framework Workshop item ID>.

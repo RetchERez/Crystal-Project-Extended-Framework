@@ -141,6 +141,36 @@ class FrameworkTests(unittest.TestCase):
         self.assertFalse(result['steamConfigurationChanged']);self.assertFalse(result['gameLaunched'])
         self.assertIn('--steam %command%',result['launchOption'])
         self.assertTrue(Path(result['launcher']).is_file());self.assertFalse((self.root/'Profiles').exists())
+    def test_fresh_steam_start_selects_the_only_explicit_campaign(self):
+        self.package(id='4b3887af-245f-4bee-8356-33c0ec6e3e3a')
+        campaign=self.package()
+        result=self.run_launcher('--prepare-only','--steam','--package',str(campaign))
+        self.assertEqual(result['campaignId'],CAMPAIGN)
+    def test_remembered_stock_selection_is_not_replaced_by_a_new_campaign(self):
+        stock='4b3887af-245f-4bee-8356-33c0ec6e3e3a';stock_package=self.package(id=stock);campaign=self.package()
+        selection=self.root/'Framework/native-selection.json';selection.parent.mkdir(parents=True)
+        selection.write_text(json.dumps(dict(campaign=stock,mods=[])))
+        result=self.run_launcher('--prepare-only','--steam','--package',str(stock_package),'--package',str(campaign))
+        self.assertEqual(result['campaignId'],stock)
+    def test_multiple_explicit_campaigns_keep_the_stock_default(self):
+        stock=self.package(id='4b3887af-245f-4bee-8356-33c0ec6e3e3a');first=self.package();second=self.package(OTHER)
+        result=self.run_launcher('--prepare-only','--steam','--package',str(stock),'--package',str(first),'--package',str(second))
+        self.assertEqual(result['campaignId'],'4b3887af-245f-4bee-8356-33c0ec6e3e3a')
+    def test_uninstalled_remembered_campaign_falls_back_to_the_single_campaign(self):
+        campaign=self.package();selection=self.root/'Framework/native-selection.json';selection.parent.mkdir(parents=True)
+        selection.write_text(json.dumps(dict(campaign=OTHER,mods=[])))
+        result=self.run_launcher('--prepare-only','--steam','--package',str(campaign))
+        self.assertEqual(result['campaignId'],CAMPAIGN)
+    def test_temporary_stock_default_does_not_disable_a_later_campaign_download(self):
+        source=self.area/'NoopGame.cs';source.write_text('public class GameProbe {public static void Main(){}}')
+        self.build.compile_cs(self.game/'Crystal Project.exe',[source])
+        self.before={p.name:sha(p.read_bytes())for p in self.game.iterdir()}
+        stock=self.package(id='4b3887af-245f-4bee-8356-33c0ec6e3e3a')
+        self.run_launcher('--steam','--package',str(stock))
+        self.assertFalse((self.root/'Framework/native-selection.json').exists())
+        campaign=self.package()
+        result=self.run_launcher('--prepare-only','--steam','--package',str(campaign))
+        self.assertEqual(result['campaignId'],CAMPAIGN)
     def test_native_catalog_tracks_all_signed_packages_and_isolated_session(self):
         self.package();self.package(OTHER);self.package(ADDON,'plugin');p=self.prepare()
         runtime=Path(p['runtime']);catalog=json.loads((runtime/'framework-catalog.json').read_text())

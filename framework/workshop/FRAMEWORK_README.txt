@@ -14,9 +14,9 @@ Choose a campaign in the game's native New Game > Mods menu.
    Close running games, then click Enable for Steam. Setup saves a backup,
    updates Crystal Project's launch setting and restarts Steam when needed.
    Existing custom launch options are not replaced.
-3. Use normal Steam Play. Choose New Game > Mods, select your campaign and
-   compatible add-ons, and Apply. Allow the reload and follow the selected
-   campaign's fresh-game instructions.
+3. Use normal Steam Play. A fresh setup selects the only installed campaign
+   automatically! With several campaigns, choose New Game > Mods, select your
+   campaign and compatible add-ons, and Apply. Follow its fresh-game instructions.
 
 The setup window also has Play for portable/direct launch and Restore vanilla
 for removing only the Framework-owned Steam launch setting. Reopen it through

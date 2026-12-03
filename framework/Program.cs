@@ -85,14 +85,28 @@ namespace ExtendedFramework.Launcher
             if(!options.ContainsKey("--campaign"))return;
             Guid id;if(!Guid.TryParseExact(options["--campaign"],"D",out id))throw new ArgumentException("Campaign ID must be a GUID.");
             Files.AtomicText(Files.Relative(Root(options),"Selections/"+id.ToString("D")+".json"),Files.Json.Serialize(SelectedMods(options)));
-            if(options.ContainsKey("--steam")&&!options.ContainsKey("--prepare-only"))Files.AtomicText(Files.Relative(Root(options),"Framework/native-selection.json"),Files.Json.Serialize(new NativeSwitchRequest{campaign=id.ToString("D"),mods=SelectedMods(options)}));
+            if(options.ContainsKey("--steam")&&!options.ContainsKey("--prepare-only")&&
+                !(options.ContainsKey("--automatic-selection")&&id.ToString("D")==NativeSessions.StockCampaign))
+                Files.AtomicText(Files.Relative(Root(options),"Framework/native-selection.json"),Files.Json.Serialize(new NativeSwitchRequest{campaign=id.ToString("D"),mods=SelectedMods(options)}));
         }
         static void LoadNativeSelection(Dictionary<string,string> options)
         {
             if(options.ContainsKey("--campaign"))return;
             string selected=Files.Relative(Root(options),"Framework/native-selection.json");
             var prior=File.Exists(selected)?Files.Json.Deserialize<NativeSwitchRequest>(File.ReadAllText(selected)):null;
-            Guid id;options["--campaign"]=prior!=null&&Guid.TryParseExact(prior.campaign,"D",out id)&&prior.campaign==id.ToString("D")?prior.campaign:NativeSessions.StockCampaign;
+            using(var catalog=ReadCatalog(options)) {
+                var available=catalog.Packages.Where(p=>ModResolver.Kind(p.Manifest)=="campaign").Select(p=>p.Manifest.campaignId).Distinct().ToArray();
+                Guid id;
+                if(prior!=null&&Guid.TryParseExact(prior.campaign,"D",out id)&&prior.campaign==id.ToString("D")&&available.Contains(prior.campaign)) {
+                    options["--campaign"]=prior.campaign;return;
+                }
+                var explicitPaths=Option(options,"--package","").Split(new[]{'\n'},StringSplitOptions.RemoveEmptyEntries).Select(Path.GetFullPath).ToArray();
+                var candidates=catalog.Packages.Where(p=>ModResolver.Kind(p.Manifest)=="campaign"&&p.Manifest.campaignId!=NativeSessions.StockCampaign&&
+                    (explicitPaths.Length==0||explicitPaths.Contains(Path.GetFullPath(p.Origin),StringComparer.OrdinalIgnoreCase)))
+                    .Select(p=>p.Manifest.campaignId).Distinct().ToArray();
+                options["--automatic-selection"]="true";
+                options["--campaign"]=candidates.Length==1?candidates[0]:NativeSessions.StockCampaign;
+            }
         }
         static void CheckSetupDownloads(Dictionary<string,string> options)
         {
@@ -110,6 +124,7 @@ namespace ExtendedFramework.Launcher
                 var prepared=RunOnce(options,status,ready);
                 if(options.ContainsKey("--prepare-only"))return prepared;
                 var request=NativeSessions.Consume(prepared);if(request==null)return prepared;
+                options.Remove("--automatic-selection");
                 options["--campaign"]=request.campaign;options["--mods"]=string.Join(",",request.mods);
                 options.Remove("--package");status("Applying the in-game mod selection...");
             }
