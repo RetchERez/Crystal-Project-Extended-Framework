@@ -1,0 +1,559 @@
+{
+  "version": 1,
+  "author": "By RetchERezzed",
+  "policy": "Optional text-only personal stories; original fixed hero identities, no main gate. Written evidence may precede recruitment or regional memory restoration. Final company reward once after own regional seal.",
+  "stories": [
+    {
+      "hero": "Kael",
+      "job_id": 7,
+      "realm": "Thornwake",
+      "title": "The Deer Who Remembers",
+      "partner": "Ilyra",
+      "discovery_index": 0,
+      "echo_room_index": 3,
+      "base_gold": 35,
+      "opening": "Kael spreads a scrap of bark on the table. 'Three hooves and a dragged heel. Someone drew this carefully. The signature says Kael. That makes me a suspect, not an expert. Bring the other pages; we'll compare what they actually show.'",
+      "field_record": "A FIELD NOTE is pegged beneath a shed antler. 'The white stag did not lead the herd into the root hollow. It followed them. Seven smaller tracks enter ahead of its prints. Beside them: human boots, one heel dragging. I called the expedition back because I counted only six deer. Len stayed to look for the seventh. His sister says I abandoned him. She is entitled to that sentence. I have written the count twice and left the first number visible. If someone copies this report, copy the correction too. Kael.' Below the signature, a small eighth print has been added in charcoal.",
+      "echo_record": "A WRITTEN ECHO survives on the old survey table. 'Len returned by the lower burrow, two days late. He carried a fawn in his coat. The stag had stood above the air hole while roots closed the high entrance. Len says he kept hearing my whistle but could not reach it. That was the wind through a split branch. I have asked him to mark his return route. He refused until I agreed to mark where I turned back. Both lines are on this sheet. A map that shows only successful journeys will send someone into the same trouble. Signed, Kael and Len.'",
+      "pre_memory": [
+        "'I can follow those marks. I cannot supply the missing day. Don't let my confidence about tracks fool you about that.'",
+        "'Both accounts agree on the return route. I still have no memory of the man at its end. Keep his name attached.'"
+      ],
+      "post_memory": [
+        "'Len's whistle. I know it now. Before we discuss what I did, let us find the page that says what he did.'",
+        "'You kept the wrong count as well as the correction. Good. I was afraid you would make me look more competent than I was.'"
+      ],
+      "resolution": "Kael holds the page until the bark bends. 'I remember telling Len's sister that nobody could have survived. I wanted a clean ending so I could stop looking. Then he walked home and I couldn't meet his eyes.' He takes a fresh sheet. 'I owe her an account with dates, not an apology delivered to the forest. And Len can decide whether he wants my company again. I'll ask Ilyra to keep the two routes together. If she wants sources, for once I have witnesses instead of a hunch. You did the unpleasant bit: you brought back the crossed-out line.'",
+      "revisit": "'The rumor board gets a column for missing information. Large column. You may quote me on that, provided you spell Len correctly.'"
+    },
+    {
+      "hero": "Mira",
+      "job_id": 23,
+      "realm": "Thornwake",
+      "title": "The Last of the Moonhounds",
+      "partner": "Selene",
+      "discovery_index": 1,
+      "echo_room_index": 7,
+      "base_gold": 40,
+      "opening": "Mira examines a basket strap without closing its buckle. 'There are feeding instructions sewn inside. My handwriting, apparently. Someone trusted this basket with a living creature. I'd rather read the rest before deciding what I was supposed to keep.'",
+      "field_record": "A CARE SHEET rests under a flat stone. 'The moonhound pup wakes when the basket shuts. Leave the lid loose. She eats crushed beetles, refuses milk and follows the old scent toward the root den. I thought she was following me. When I set down my coat, she walked straight past it. I can keep her warm, but a warm cage is still a cage. The den lies beyond the abandoned survey rooms. Take the broad track; do not chase her across the ravine. If she goes ahead, wait where she can see you. She has already lost one pack. Mira.' A paw mark has smeared the last instruction.",
+      "echo_record": "The DEN REGISTER is a written account, not a voice. 'Two old hounds answered the pup. One has a damaged jaw and cannot carry meat. I cut the food small and left it outside their sleeping hollow. The bones deeper inside belong to her mother. Nothing I brought could change that. The pup slept with her head against the old male's foot. I sat outside until morning because going home without her felt like failing. At sunrise she came out, took the buckle from my basket and carried it into the den. I have left the basket open here. There may be another animal who needs the journey. Mira.'",
+      "pre_memory": [
+        "'Please don't call her mine. The page doesn't say that, and I can't remember earning the right to say it either.'",
+        "'I can read where she went. That does not make the empty basket easier to look at. Leave it open, please.'"
+      ],
+      "post_memory": [
+        "'She bit through that strap while I was explaining why she ought to trust me. Sensible girl. Is the den account intact?'",
+        "'I remember the buckle ringing against stone. She wasn't asking me to stay. She was taking something home with her.'"
+      ],
+      "resolution": "'I wanted her to choose me,' Mira says. 'There. Not very noble. I fed her and started keeping score.' She unthreads the broken buckle instead of repairing it. 'The old hound couldn't hunt, so I carried food. That part helped. Staying in the doorway and hoping the pup would come back did not.' She sets the strap beside the empty basket. 'I'll ask Selene about keeping a place for someone without keeping them in it. She may have no answer ready. I can still ask. Next time an animal leaves safely, you have permission to remind me that safely was the point.'",
+      "revisit": "'Another basket? Put it by the door. Lid loose. We can offer shelter without deciding how long our guest must stay.'"
+    },
+    {
+      "hero": "Orren",
+      "job_id": 8,
+      "realm": "Thornwake",
+      "title": "The Voice Under Brackenmeet",
+      "partner": "Lysandra",
+      "discovery_index": 2,
+      "echo_room_index": 9,
+      "base_gold": 45,
+      "opening": "Orren places a cup over the well's opening. 'The water repeats the last word. That happens now; I can prove that much. These older notes bear my name. Please read them before anyone calls the repetition a message.'",
+      "field_record": "A LISTENING LOG is sealed in oiled cloth. 'The voice knows the planting prayer but always ends before the answer. Three elders call this permission to divert the spring. I asked who first recorded the answer. Nobody could name a speaker. We put offerings down the shaft because our grandparents did; that is an explanation of our habit, not the spring's consent. Tonight I lowered an empty cup instead. It returned warm. Perhaps a spirit touched it. Perhaps there is a hot channel under the floor. I am frightened that I want the first explanation more. Tomorrow I will measure both. Orren.'",
+      "echo_record": "A TEST SHEET lies beside three numbered cups. 'A spoken word returns from the west pipe after four breaths. The east pipe returns only water. The middle pipe answers knocks, including knocks made when nobody is speaking. The village prayer was passing through a chamber where the pipes meet. Someone cut a new channel and called the returning words approval. The oldest carving reads: ASK AT EACH TURNING. Not once, not forever. We have closed the diversion until the households beside the spring can answer for themselves. If there is a listener below, it deserves a question that leaves room for silence. Orren, with six household marks.'",
+      "pre_memory": [
+        "'Knowing the words on a page isn't remembering who spoke them. I will not lend the voice my authority while that gap remains.'",
+        "'The tests fit one another. I can accept their result without pretending the warmth in my hand has brought the day back.'"
+      ],
+      "post_memory": [
+        "'I remember how badly I wanted the cup to come back warm. Please show me the measurements before I explain the feeling.'",
+        "'Six household marks. I had forgotten how long the sixth person took to decide. We waited; that mattered more than my prayer.'"
+      ],
+      "resolution": "Orren runs his finger around the cup's rim. 'I heard what I hoped to hear. That did not make the people who trusted me foolish. It made me responsible for checking.' He writes a question on the cloth: Who may reopen the channel? Beneath it he leaves six empty spaces. 'Those households should hear the evidence before I offer any interpretation. I'll invite Lysandra to inspect the pipe lengths. She may laugh at my units; I counted breaths because I was too frightened to keep a steady hand on the pendulum. I would rather explain that than turn my fear into another command from below.'",
+      "revisit": "'The cup is for drinking today. If the well has something to say, it can wait while we finish asking the people beside it.'"
+    },
+    {
+      "hero": "Seren",
+      "job_id": 1,
+      "realm": "Glasswind",
+      "title": "The Duel Above the Clouds",
+      "partner": "Elowen",
+      "discovery_index": 0,
+      "echo_room_index": 3,
+      "base_gold": 35,
+      "opening": "Seren straightens a folded challenge. 'The courtesy is impeccable. The score has been filled in before the bout. I dislike it on sight; I cannot yet tell you whether that dislike is a memory. Shall we examine the witnesses' copies?'",
+      "field_record": "A DUEL CARD is clipped to a windward rail. 'Seren will lose by a narrow margin. Her opponent's family underwrites the lower bridge repairs. She is to make the result convincing.' A different hand has written beneath the instruction: 'I refused the card, not the opponent. They called me afraid to stand before an audience. I was afraid. Then I tried to purchase courage by offering a private rematch. He declined; the bridge workers would still lose their pay if he lost. There is no clean contest while their wages hang from our blades. Keep this card with the account, not in the trophy case. Seren.'",
+      "echo_record": "The STEWARD'S DEPOSITION is preserved on a broad table. 'The repair fund was collected from bridge tolls. It did not belong to the sponsor and could not lawfully be withdrawn after a loss. The duel was a public spectacle used to conceal a private debt. Seren asked us to cancel it. The opponent asked for the same thing. Neither request was read aloud. When they both left the terrace, the herald announced a draw and charged admission for a second bout. We kept the receipts. Signed by four bridge workers.' A final note records that the two opponents never crossed blades that day.",
+      "pre_memory": [
+        "'Please read the signatures before calling me honorable. There may be people on that page who paid for my decision.'",
+        "'The receipts make a stronger argument than my posture. I can help copy them. I cannot honestly add a recollection.'"
+      ],
+      "post_memory": [
+        "'He lowered his sword first. I remember being angry because I wanted to be the brave one. How tiresome of me.'",
+        "'Both requests were ignored. Mine wasn't the only refusal. I owe him the courtesy of saying that without an audience.'"
+      ],
+      "resolution": "Seren folds the challenge along its old crease. 'I spent so long wondering whether leaving was cowardice that I stopped asking what happened to the workers. My fear became the most important person in the story.' She takes a blank card. 'No rematch. I'll send the receipts and ask whether the wages were paid. My opponent can answer for himself if he wishes.' She smiles, briefly. 'Elowen would make me carry these to the people below before discussing ceremonial reform. I shall invite her to inspect the wording. You have spared me a magnificent speech by bringing something useful to sign.'",
+      "revisit": "'Practice? Certainly. No audience fee, no sponsor, and whoever loses puts the equipment away. I am willing to risk that much disgrace.'"
+    },
+    {
+      "hero": "Tovan",
+      "job_id": 5,
+      "realm": "Glasswind",
+      "title": "The Twenty-Fourth Step",
+      "partner": "Cato",
+      "discovery_index": 1,
+      "echo_room_index": 7,
+      "base_gold": 30,
+      "opening": "Tovan taps a rhythm on an empty bowl, then stops at the missing beat. 'Someone has scratched twenty-three marks underneath. I can count. I cannot tell you why the space after them makes my hands shake. Let's find the written count.'",
+      "field_record": "A PILGRIM'S TALLY is weighted beneath a practice mat. 'Novice Pell reached step twenty-three during the storm. I told a joke so he would stop hearing the wind. He laughed, slipped and caught the guide rope. I had tied that rope to the mat rack instead of the stone ring because the ring was full of ice. The rack came loose. We hauled him onto a lower shelf, but his ankle broke. I wrote that the weather made the stair unsafe. That is true and incomplete. This second sheet names the knot and the person who tied it. Tovan.' The knot is drawn large enough for a beginner to inspect.",
+      "echo_record": "A LESSON BOOK records the novice's reply. 'Master Tovan keeps bringing me to the first step, as though starting again could replace the fall. I would prefer a chair at the next lesson. From there I can watch the students' hands when they tie the rope. Nobody notices a knot from the top of the stair. Put the twenty-fourth tally beside the chair, not on another high stone. I will finish the count when the next novice gets home.' Below it, Tovan has copied the request exactly, followed by a list of missing rope rings. The last entry reads: 'Chair delivered. Stop moving it.'",
+      "pre_memory": [
+        "'You needn't laugh because I'm smiling. I don't know the joke that belongs to this count, and I won't invent one for you.'",
+        "'That request is clear enough. Keep the chair where the writer asked. The rest of the day is still missing for me.'"
+      ],
+      "post_memory": [
+        "'Pell hated my best joke. He laughed because I looked frightened. I remember him apologizing while we carried him down.'",
+        "'He asked for a place in the lesson, and I kept offering him a new beginning. The chair was the answer I was avoiding.'"
+      ],
+      "resolution": "Tovan turns the bowl upside down. 'I made his injury into the story of my failure. It left him very little room to be cross about his ankle.' He marks the empty beat. 'I can apologize without requiring Pell to comfort me. And I can send the rope rings before I send another encouraging letter.' He tries a slower rhythm. 'I'll ask Cato whether he wants to make something with this count. Not a memorial march. A practice piece with enough space for the slow student to finish tying the knot. If he says no, I can wash bowls in perfectly ordinary silence.'",
+      "revisit": "'Twenty-four. There. Nobody applauds a clean bowl, but everyone notices when you stop at twenty-three. Pass me the last one.'"
+    },
+    {
+      "hero": "Elowen",
+      "job_id": 15,
+      "realm": "Glasswind",
+      "title": "Bridge of the Forgotten",
+      "partner": "Seren",
+      "discovery_index": 2,
+      "echo_room_index": 9,
+      "base_gold": 50,
+      "opening": "Elowen lays two bridge permits side by side. 'Same river. Different fares. One bears my approval. I can read the seal on it, but the day itself is gone. Until it returns, let the lower households' statements speak before mine.'",
+      "field_record": "A BRIDGE PETITION is nailed inside a weatherproof frame. 'The upper watch promises safe passage to every bearer of the sky oath. Our children are too young to swear it. Our sick cannot climb to the oath stone. We repair the stairs from below and pay the toll from below. Ask your guardian whether below is another kingdom.' Beneath the household marks, Elowen's written response begins in formal language, then changes: 'I inspected the bridge from the tower. I saw no obstruction because I did not descend to its foot. I will inspect the entire journey. Do not remove the petition after I pass.'",
+      "echo_record": "The LOWER WATCH LOG contains a revised order. 'Keep both approaches open during evacuation. The watch's first duty is to the people crossing, including those without permits.' A clerk has objected that this contradicts the oath's established interpretation. Elowen answered in the margin: 'Then enter my name beside the contradiction. Do not enter the names of the families using the stairs.' A second page lists materials already paid for by those families: twelve handrails, nine support pins, one child's brace cut down from a broken spear. The tower's contribution is blank. Someone has left enough space to fill it honestly.",
+      "pre_memory": [
+        "'The approval has my seal. I can accept responsibility for the document without claiming I remember signing it.'",
+        "'Those materials are counted. The families need not prove their existence a second time merely because I cannot recall them.'"
+      ],
+      "post_memory": [
+        "'I remember the little brace. I praised the workmanship before asking why a child needed it. Please let me read their petition again.'",
+        "'I tried to make one brave order compensate for years of convenient inspections. The empty column was a fairer answer.'"
+      ],
+      "resolution": "Elowen puts her watch badge beside the petition. 'I thought an oath made my decisions safer. It mostly made them harder to question.' She rules a new column for work still owed. 'I can submit an account of what the tower used and ask the households what should be returned first. They may want fewer guardians and more carpenters. I should be prepared to hear that.' She reads the old order once more. 'I'll ask Seren to challenge the wording before it leaves Gaia. A good objection is cheaper than another staircase people cannot use. Keep my name on the earlier permit; the replacement must not erase it.'",
+      "revisit": "'The inspection begins at the foot of the stairs. If I start explaining why that is inconvenient, you may hand me a hammer.'"
+    },
+    {
+      "hero": "Finn",
+      "job_id": 2,
+      "realm": "Duskwater",
+      "title": "What the Tide Stole",
+      "partner": "Maris",
+      "discovery_index": 0,
+      "echo_room_index": 3,
+      "base_gold": 45,
+      "opening": "Finn turns a shipping docket over twice. 'Flour, blankets, six passengers entered as ballast. Whoever wrote that knew how to dodge a tariff. My signature is distressingly good. Find the landing copy before I start defending a man I can't remember being.'",
+      "field_record": "A CARGO MANIFEST is pressed inside a tarred cover. 'Six passengers boarded at the quarantine dock. I entered them as flour sacks because the patrol taxed medicines and turned feverish families away. At the split channel I took the short tunnel. The pilot warned me that the south lamp was out. I said I knew the tide. We lost the stern against a submerged beam. Five passengers reached the shelf. The sixth, a cooper named Harn, went back for a medicine case. This account must reach his family before any story about my cleverness reaches the tavern. Finn.' The sixth name is written as carefully as the first.",
+      "echo_record": "The LANDING COPY includes a survivor's addendum. 'Harn got the case onto the shelf. He died before the rescue boat arrived. His daughter wants the names of everyone treated with its contents, not the value of the cargo. Finn offered the proceeds from three journeys. We accepted money for the funeral and refused the rest. He is to repair the warning lamp and record every crossing honestly. The quarantine officer will use this to prosecute us. Keep a second copy where a single official cannot burn it.' Six household marks surround the statement. Finn's own note says only: 'Copies made. Lamp glass ordered.'",
+      "pre_memory": [
+        "'I can explain every trick in that ledger. I can't explain away the blank where the crossing ought to be in my head.'",
+        "'Don't call the money a settlement. The family wrote what they accepted. That's their account, even while I can't recall it.'"
+      ],
+      "post_memory": [
+        "'Harn asked me to hold his coat. I remember complaining about the wet. Let me read his daughter's words before I say anything else.'",
+        "'I kept offering money because an amount has an end. A warning lamp has to work on the next crossing too.'"
+      ],
+      "resolution": "Finn sets the docket face up. 'I can tell the story so I sound like the only person who had a choice. Harn had one. His daughter had one. I don't get to hide either behind the word tragedy.' He scratches a lamp inspection date onto fresh paper. 'I'll ask whether they want a copy of this. Ask, not arrive with an apology and expect supper. Maris might help me word the letter if she has time. She doesn't have to tell me I'm forgiven. I'd rather she checked whether I've written down what needs doing after the letter is sent.'",
+      "revisit": "'The blankets did not fall off a wagon. I bought them. Astonishing how much shorter a sentence becomes when I stop improving it.'"
+    },
+    {
+      "hero": "Saela",
+      "job_id": 12,
+      "realm": "Duskwater",
+      "title": "The Road That Walks",
+      "partner": "Petra",
+      "discovery_index": 1,
+      "echo_room_index": 7,
+      "base_gold": 35,
+      "opening": "Saela draws a road with two open ends. 'This is on every scrap in my pack. One end says home; so does the other. I can follow the bearings. I won't pretend that reading the labels tells me whose fire I left.'",
+      "field_record": "A WAYFINDER'S LETTER is tucked into a trail marker. 'To whoever walks after me: the coastal stars appear a handspan south when the fog pools over the inlet. Take the reed ridge until the sky clears; do not accuse the sky of moving your village. I passed a caravan with blue kettle cloths. My family's pattern, I think. I meant to stop on the return journey. There is always a return journey in my plans and never a date. This letter is for the aunt who taught me the bearings. If I lose her name again, give her the pattern and let her choose whether to open it. Saela.'",
+      "echo_record": "A ROUTE BOOK preserves the answer. 'You have not abandoned us by sleeping beneath another roof. You have frightened us by making every goodbye sound like an accident. Tell us where a letter can find you. If you do not know yet, say that too. The road between the shore and the canyon is still ours even when you walk it in the other direction.' A second page records a traveler treated for fever at a roadside shelter. Saela has noted the water source, symptoms and dates, followed by: 'I stayed nine nights. Nothing happened to the road while I was still.' The last line is underlined in different ink.",
+      "pre_memory": [
+        "'I can carry both letters. I cannot make their writer feel familiar by walking faster. Please don't mistake that for unwillingness.'",
+        "'Nine nights at the shelter. The book says I stayed; that is evidence, even though the evenings themselves are gone.'"
+      ],
+      "post_memory": [
+        "'Aunt's kettle cloth. She always made the blue stripe too wide so we could see the camp from far off. I know it now.'",
+        "'I thought she would be angry that I stayed elsewhere. She was angry that I never told her where to send a letter.'"
+      ],
+      "resolution": "Saela writes Gaia's address slowly, leaving room for a reply. 'I kept saying I would go home when I understood what home meant. Convenient. Nobody can ask you for a date if you promise an explanation first.' She draws the two-ended road again. 'I can tell my aunt where I am without swearing never to move. And I can tell Nan when I expect to return instead of drifting back at supper.' She sets aside the fever notes. 'Petra may want these observations. I'll ask before turning a sick stranger into a case study. They trusted me to sit beside them, not to make their story into a souvenir.'",
+      "revisit": "'I'm leaving a forwarding address. Very adventurous, I know. If a letter arrives, put it somewhere the soup cannot reach.'"
+    },
+    {
+      "hero": "Vesper",
+      "job_id": 14,
+      "realm": "Duskwater",
+      "title": "The Price of a Name",
+      "partner": "Auri",
+      "discovery_index": 2,
+      "echo_room_index": 9,
+      "base_gold": 50,
+      "opening": "Vesper reads a contract through a glass of water. 'The signature is mine. The demand beneath it uses a different ink. I cannot remember agreeing to either. Until we find the witness copy, I intend to be a tedious debtor.'",
+      "field_record": "A PACT RUBBING has been fixed to the shore stone. 'The undersigned offers her name in exchange for one safe tide, sufficient to carry the village boats beyond the reef.' Beneath the clause, Vesper wrote: 'The spirit asked what a name was worth. I answered that mine was worth little. That was not modesty; it was a reckless estimate of something other people use to reach me. The boats crossed. Later demands arrived through the tide pipe, calling for nets, voices and children not named in this bargain. I obeyed the first because I was grateful. Gratitude is not a signature on the rest.'",
+      "echo_record": "The WITNESS COPY is stored behind a dry seal. 'One tide was given. One name was received. Neither party agreed to perpetual service.' A fisher's annotation describes hearing Mournwake's bell inside the pipe before each new demand. Vesper's note follows: 'The spirit cannot say my name without borrowing it from someone else's mouth. I mistook that difficulty for anger. We have left the original agreement open to inspection. The village will answer for the boats it received; I will answer for the bargain I made. No one may pledge another household's child to settle my embarrassment. The next conversation must have witnesses and a way to leave.'",
+      "pre_memory": [
+        "'The contract is legible. My missing recollection is not a blank clause you may fill with good intentions, including mine.'",
+        "'I can distinguish the inks. I cannot yet distinguish fear from familiarity when the sea repeats my name. Keep the witness copy dry.'"
+      ],
+      "post_memory": [
+        "'I remember making myself sound expendable. It was easier than asking the village to help me decide. May I see the original clause?'",
+        "'I thought an unwanted command must be the price of being saved. It was simply an unwanted command in a familiar voice.'"
+      ],
+      "resolution": "Vesper uncovers her signature. 'I wanted a debt I could pay alone. Auri would probably ask whether the other party ever wanted that arrangement. When her own affairs allow it, I'll invite her to read this before I send a reply.' She writes a heading: Terms for the next meeting. 'Witnesses. No borrowed voices. Either side may end the discussion. I cannot promise the spirit will accept. I can promise not to substitute a more vulnerable person's name when mine feels heavy.' She slides a copy toward you. 'Keep that. If I start calling secrecy consideration again, you may be as tedious as I intend to be.'",
+      "revisit": "'No new clauses today. I have put a second cup beside the first. An invitation ought to be recognizable without resembling a summons.'"
+    },
+    {
+      "hero": "Brann",
+      "job_id": 0,
+      "realm": "Emberfall",
+      "title": "The Holding of Cinderpass",
+      "partner": "Ren",
+      "discovery_index": 0,
+      "echo_room_index": 3,
+      "base_gold": 55,
+      "opening": "Brann studies a roll of evacuees. 'These are people, not strength estimates. Someone corrected the official total in my hand. Before I wear the word captain comfortably, I'd like to know which count reached the families.'",
+      "field_record": "A PASS MUSTER is pinned beneath a dented badge. 'Orders: withdraw the trained company. Civilian carts remain until the upper road is secure.' Brann's response covers the reverse. 'The carts carry the smiths who repair our armor and the children who fetch our water. Calling them a burden does not make the road wider. I kept twelve volunteers at the gate. I told them the relief column was coming because that was the last order I received. By dusk I knew the column had turned back. I did not tell the volunteers until the next morning. Record that delay beside my refusal to withdraw.'",
+      "echo_record": "A SURVIVORS' ROLL lies in a ration chest. 'Thirty-nine crossed. Four did not. Two volunteers left after the captain gave the true news. They escorted the slow cart and brought three people through the lower pass. They are not deserters.' The official report calls the defense a unanimous act of loyalty. Brann's unsigned amendment says: 'They were entitled to leave before I admitted there was no relief. My commander's abandonment did not entitle me to withhold the same choice from them. Strike unanimous. Keep every name. If the former commander is tried, this amendment should be read before I give evidence against him.' A charcoal line joins the two rolls.",
+      "pre_memory": [
+        "'I can count the names. I can't honestly remember their voices. Don't let the uniform lend me certainty I haven't got.'",
+        "'That amendment belongs with the accusation. Even if I cannot place the night, nobody should receive only the flattering half.'"
+      ],
+      "post_memory": [
+        "'The slow cart had a bad wheel. I remember being angry with it, as though a wheel could choose. Show me who brought it through.'",
+        "'They left my command and saved three people. I knew that. Then I let the official account call them disloyal.'"
+      ],
+      "resolution": "Brann lays his badge across the word unanimous. 'I can stand before the inquiry without using the dead as a line of soldiers behind me. The survivors can speak in whatever order they choose.' He copies the two volunteers' names onto a separate sheet. 'First, an amendment. Then an apology that doesn't ask them to endorse my version of the siege.' He folds both papers. 'I'll ask Ren to read what I propose sending. If a sentence makes obedience sound like the only respectable choice, he can strike it out. You brought back a roll instead of a banner. That may be the kindest thing anyone could have done for this company.'",
+      "revisit": "'Watch partners choose their own relief signal. Mine is not knowing better than they do when they need someone beside them.'"
+    },
+    {
+      "hero": "Ren",
+      "job_id": 20,
+      "realm": "Emberfall",
+      "title": "Ashes of an Oath",
+      "partner": "Dara",
+      "discovery_index": 1,
+      "echo_room_index": 7,
+      "base_gold": 45,
+      "opening": "Ren aligns three charred scraps by their torn edges. 'The order is complete when these meet. My endorsement is on the smallest piece. I cannot remember the faces involved. I can still refuse to mistake an intact sentence for an adequate reason.'",
+      "field_record": "A GATE ORDER survives in a metal sleeve. 'No household without a stamped residency tally may enter the refuge.' Ren wrote a precise account beneath it. 'A woman brought two children. Their tally burned with their house. I instructed them to return with a witness. She asked whether a witness would be accepted after the pass closed. I repeated the instruction. They went to the lower culvert. At midnight a porter told me the culvert had filled with ash. I asked which rule allowed me to leave the gate and search. The porter did not answer. He was already carrying a shovel.'",
+      "echo_record": "The PORTER'S DEPOSITION names three people recovered alive from the culvert. 'The mother had broken her wrist holding a board above the children. Ren reached us after the second bell and worked until dawn. That is in his favor. It does not alter why they were there.' A later note from the mother refuses a formal reconciliation ceremony. 'Send a gate rule my children can understand. I do not want them brought before officers so you can be forgiven in public.' Ren's draft begins: 'No one in immediate danger will be sent back to obtain proof of that danger.' It has no ceremonial preamble.",
+      "pre_memory": [
+        "'The account names my action. I will not erase it because I cannot retrieve the intention that accompanied it.'",
+        "'The mother's request needs no interpretation. Please keep her refusal with my draft, not in a separate bundle of inconvenient answers.'"
+      ],
+      "post_memory": [
+        "'I remember the porter passing me the second shovel. He did not wait for an explanation. May I read the mother's words first?'",
+        "'I wanted a ceremony because I understood where to stand in one. She asked for a rule that would work without me there.'"
+      ],
+      "resolution": "Ren reads his draft aloud, once. 'It should not depend on an officer deciding to become a better person during the emergency. The exception must be the instruction.' He leaves the old endorsement visible beneath the new sheet. 'I can submit both. I cannot promise the family will wish to hear from me; the refusal is plain, and I intend to honor it.' His hand rests beside the charcoal edges. 'I would like Dara to examine the gate procedure when she is willing. She asks what a hinge actually does. That is a question my order managed to avoid for generations. Thank you for bringing the smallest piece too.'",
+      "revisit": "'I am leaving the preamble blank. A person at a closed gate should not have to recite our history before we open it.'"
+    },
+    {
+      "hero": "Dara",
+      "job_id": 10,
+      "realm": "Emberfall",
+      "title": "A Wall That Can Open",
+      "partner": "Ren",
+      "discovery_index": 2,
+      "echo_room_index": 9,
+      "base_gold": 50,
+      "opening": "Dara holds a gate hinge against the light. 'Worn on the wrong side. This was meant to swing outward. My repair stamp is here, but the repair isn't. If there's an account, I want it before anyone congratulates me for holding things shut.'",
+      "field_record": "A MINERS' WORK REQUEST is wrapped around a bent pin. 'The refuge bridge can lower into the ventilation gully. The gully is dry. Open it when the haul road closes.' A superintendent stamped DENIED because the structure was listed as a defensive wall. Dara's note reads: 'I tested the old hinge. It moves. I reported the discovery as a weakness and reinforced it. Three shifts later, a collapse blocked the haul road. The same miners sent this request again with soot on every handprint. I knew the answer and still asked who would take responsibility for changing the wall's purpose. They asked who took responsibility for the people behind it.'",
+      "echo_record": "The SHIFT ACCOUNT describes the bridge opening. 'Dara cut her own reinforcing bars. We lowered the span using the ore winch; nobody stood under it. The last cart carried breathing masks and two men who had shared one mask between them. The bridge pin bent during the crossing. We have kept it so the next repair uses a larger pin, not so it can hang above a hero's chair.' Dara signed the safety inspection at the bottom. The final demand comes from the shift clerk: 'Leave the bridge open until both sides have a path. Holding it for us is not the same as letting us use it.'",
+      "pre_memory": [
+        "'That stamp is mine. Don't tell me the bars were sensible until you've heard from the people who needed a way through.'",
+        "'The clerk's instruction is clear. I can understand a bridge without remembering the day I mistook it for a wall.'"
+      ],
+      "post_memory": [
+        "'The masks. I remember one man pushing the cart because the other could no longer stand. Let me see the inspection numbers again.'",
+        "'I wanted to hold the span while they crossed. They wanted me to finish the railing and get out of the way. Fair request.'"
+      ],
+      "resolution": "Dara sets the hinge flat. 'A gate can be safe without somebody making a career of being indispensable beside it. That was the part I disliked hearing.' She sketches an ordinary hand lever, then crosses out the ornamental shield above it. 'No new monument. A replacement pin, a usable railing and instructions at both ends. I'll send the dimensions to the shift clerk and ask what else fails when an officer is absent.' She smiles at the bent metal. 'Ren may want to inspect the wording after the miners do. First turn belongs to the people who have to get home through it. You brought me useful evidence. Much more troublesome than praise.'",
+      "revisit": "'The hinge is a paperweight now. Yes, I know it is ugly. It is doing a job that doesn't require anybody to be trapped.'"
+    },
+    {
+      "hero": "Lysandra",
+      "job_id": 3,
+      "realm": "Astravale",
+      "title": "When the Sky Lied",
+      "partner": "Orren",
+      "discovery_index": 0,
+      "echo_room_index": 3,
+      "base_gold": 45,
+      "opening": "Lysandra searches behind her ear for a pencil already in her hand. 'Two positions for one star. One observation has been erased. The correction is signed by me. I can measure the discrepancy now; I cannot yet explain why I helped conceal it.'",
+      "field_record": "An OBSERVATION SLIP is held beneath a cracked lens. 'Third watch: the bright star moves west while the faint companion remains fixed. Reflection cannot explain the difference. I reported an instrument fault because the director asked whether I intended to announce that the sky was fraudulent. I had enough evidence to challenge the reading and not enough to explain it. I treated those as the same thing. Apprentice Senn repeated the measurement and received a reprimand for copying my error. I signed the reprimand. Keep both readings. If the lens is truly faulty, another observer should be able to show how. Lysandra.'",
+      "echo_record": "The APPRENTICE'S COPY records a simple comparison. 'We watched the star from the lake, the roof and the basement sight tube. The bright point held the same angle to the tower even when we changed position. The companion did not. Something near the tower was being shown as something far away.' Lysandra added: 'Senn's work is valid. My public correction must name the reprimand and withdraw it. Do not bury that sentence below the instrument diagram.' A folded letter thanks an unnamed root-water listener for asking whether a message could be convincing and still have a source worth locating. The reply is unfinished; its final line asks for permission to publish the question.",
+      "pre_memory": [
+        "'A neat diagram is not an alibi. My signature is on that reprimand. Please keep the human consequence beside the measurement.'",
+        "'The comparison is repeatable. My recollection is not. I won't let the first fact pretend to repair the second.'"
+      ],
+      "post_memory": [
+        "'Senn kept asking whether I had actually looked through the lens again. I remember answering a different question every time.'",
+        "'I feared being dismissed as foolish, so I made the apprentice bear that risk. The correction needs to say that plainly.'"
+      ],
+      "resolution": "Lysandra finds a clean sheet beneath the stained ones. 'I can publish the observation without claiming I understood it first. More urgently, I can send Senn a withdrawal of the reprimand without waiting for publication.' She writes the apprentice's name before the title. 'I'll ask Orren whether he wants his question credited. An acknowledgment is not permission to make his private notes public.' The pencil pauses. 'When the sky becomes strange again, I would like to say I don't know before I say somebody else's instrument is broken. You may quote that back to me. Preferably before I have signed anything. The gravy stain, unfortunately, is staying in the evidence.'",
+      "revisit": "'Two columns: observed position and explanation. The first can be precise while the second remains empty. I am learning to tolerate the empty one.'"
+    },
+    {
+      "hero": "Auri",
+      "job_id": 21,
+      "realm": "Astravale",
+      "title": "The Kindness of Letting Go",
+      "partner": "Vesper",
+      "discovery_index": 1,
+      "echo_room_index": 7,
+      "base_gold": 40,
+      "opening": "Auri moves a spare cup away from the edge. 'Someone has written a guest's name under this. I can read it; I cannot picture who answered. The chair may stay available, but I won't insist anybody is sitting there just because I want company.'",
+      "field_record": "A GUEST BOOK lies beneath a smooth crater stone. 'Siv arrived at dusk and asked for no circle, no offerings and no promise to remain. I supplied all three before she finished speaking. She thanked me politely. At dawn her outline weakened. I added another binding because I thought I was losing her. She asked whether the door still opened from her side. I answered with a list of things I could do to help. This entry is my attempt to write the question I did not answer. The next page is hers if she wants it. Do not fill the silence on her behalf. Auri.'",
+      "echo_record": "The DEPARTURE PAGE is written in a smaller hand. 'I came because I was curious about rain. I stayed because you were kind. Those were two different choices. I am tired now and would like to see the place the crater light goes when morning comes. Please stop tying the cup to my chair. I can leave it behind and still have enjoyed drinking with you.' Auri's reply lists the bindings removed, one by one, with an empty space after the last. Below that space she wrote: 'No answer is owed. If Siv returns, ask what she wants today. Do not make the earlier visit a contract.'",
+      "pre_memory": [
+        "'The empty chair doesn't prove she is gone or present. I can offer a place without making either claim for her.'",
+        "'Her page asks for a door. I can read that even while the sound of her voice is missing. Please don't add an answer.'"
+      ],
+      "post_memory": [
+        "'She tried rainwater before tea. I remember being offended on behalf of Nan's kettle. May I have the departure page?'",
+        "'I kept a cup ready because I wanted to be asked again. That was mine to feel, not hers to manage by staying.'"
+      ],
+      "resolution": "Auri unties the cord around the cup. 'I knew how to make somebody welcome. I didn't know how to let the welcome end without calling it a failure.' She coils the cord and puts it away. 'The cup can belong to the next guest. Siv's page stays hers; I won't turn it into instructions for every spirit who comes through the crater.' She takes another sheet. 'Vesper may want to read the part about doors. I'll offer a copy, and she can decline without giving me a reason. You can decline tea too, though Nan will probably ask whether you'd rather have soup. That is her idea of negotiating.'",
+      "revisit": "'No, you needn't avoid the chair. It is for whoever wants to sit there. I can ask a guest to share without pretending to own the place.'"
+    },
+    {
+      "hero": "Ilyra",
+      "job_id": 13,
+      "realm": "Astravale",
+      "title": "Nine Versions of Yesterday",
+      "partner": "Kael",
+      "discovery_index": 2,
+      "echo_room_index": 9,
+      "base_gold": 45,
+      "opening": "Ilyra numbers nine contradictory pages. 'One event, nine accounts. Before you ask, I have not decided which eight people are liars. My previous annotations suggest I once found that distinction less urgent. I should like to know why.'",
+      "field_record": "A WITNESS INDEX sits beside an outdoor reading stone. 'Nine residents describe the archive flood. Three say the ceiling opened, two say rain came down the stair, four mention neither. I marked the accounts unreliable because their times disagreed. A porter asked whether I had asked where each witness stood. I had not. The woman who said it rained indoors worked beneath a cracked cistern. The boy on the stairs saw the water after it had crossed two rooms. I requested corrected statements. They returned the originals. I am keeping them. My demand for consistency was adding a tenth version, from someone who wasn't there. Ilyra.'",
+      "echo_record": "The ROOM REGISTER preserves stains at different heights. 'North store: cistern breach. Stair: overflow. South vault: dry until the door opened.' Ilyra's reconstruction follows the water rather than the order in which officials arrived. One witness still places the flood before noon, though the clock stopped at evening. In the margin she wrote: 'His wife was carried out before noon on a different day. Do not remove that sentence to improve the diagram. Ask which part of the account he wants published.' An unsigned scout's sketch supplies the missing doorway. Its note reads: 'This is where I stood. Not where I ought to have stood.'",
+      "pre_memory": [
+        "'A missing memory is not a false statement. Neither is it evidence for whichever version makes my table tidy. We will label the gap.'",
+        "'These pages can agree about a doorway without agreeing about an hour. I can preserve that distinction while my own day remains absent.'"
+      ],
+      "post_memory": [
+        "'The porter put my request for corrected statements back on my desk unopened. I remember thinking him rude. He was being very efficient.'",
+        "'I wanted the witnesses to stop contradicting one another. They needed me to discover what each contradiction was showing.'"
+      ],
+      "resolution": "Ilyra opens a new index. 'The original statements remain first. Reconstruction follows, with uncertain times marked uncertain. Anyone who objects may attach a reply; I will not require it to sound like me.' She folds the scout's sketch separately. 'I should ask Kael whether he wants his name on this, if he is willing to discuss it. An observation can be useful without becoming mine.' Her pencil hovers over the ninth account. 'You kept the damaged page. Thank you. A clean copy would have lost the waterline. I had nine versions of yesterday and nearly destroyed the one useful thing they all agreed had touched the paper.'",
+      "revisit": "'If you disagree with the index, write beside it. Please use the margin rather than my sleeve. That request is administrative, not philosophical.'"
+    },
+    {
+      "hero": "Selene",
+      "job_id": 6,
+      "realm": "Gloamfen",
+      "title": "The Funeral That Never Ended",
+      "partner": "Mira",
+      "discovery_index": 0,
+      "echo_room_index": 3,
+      "base_gold": 40,
+      "opening": "Selene smooths a funeral ribbon without tying it. 'There is a different closing time on each copy of this service. All signed by me. I can sit with the family now, but I cannot claim to know which evening they are waiting for.'",
+      "field_record": "A SERVICE BOOK rests in a dry lantern niche. 'The family asked for one more story before we closed the casket. I offered another evening. Then another. The marsh made it easy: the same light, the same moth against the shade, the same visitor arriving late. I thought I was protecting their last chance to speak. Yesterday the youngest daughter asked when she was permitted to leave for her apprenticeship. I told her grief has no timetable. She asked whether the ferry did. I have written her question here because everyone laughed kindly and nobody answered. Selene.' Beside the printed final prayer, the departure column is blank.",
+      "echo_record": "A DAUGHTER'S LETTER is folded into the back cover. 'I am not finished loving him. I am finished sleeping on a bench to prove it. Please tell my mother that both can be true without making it sound like a lesson she has failed.' Selene's reply describes a shorter service, a ferry fare paid from the family's own purse and a story the daughter chose to leave unread. 'It will wait in this book. Nobody has to return to complete my arrangement.' The last page records the mother's request: the ribbon should be put away, not burned, because she might want to hold it on an ordinary morning.",
+      "pre_memory": [
+        "'The family need not perform grief for me. I can read their request and make room for it even before the missing evenings return.'",
+        "'Leave that last story folded. Knowing there is a page does not mean I have permission to read it aloud.'"
+      ],
+      "post_memory": [
+        "'She had packed her tools beneath the bench. I remember telling her there was no hurry, while her apprenticeship was already beginning elsewhere.'",
+        "'I kept offering more time because ending the service felt like withdrawing care. The care they asked for had a ferry to catch.'"
+      ],
+      "resolution": "Selene folds the ribbon as the letter describes. 'I can send the book without arranging another ceremony around it. The family may open it or leave it shut. Their silence is not an unfinished task for me.' She leaves the daughter's story between its covers. 'I would like to speak with Mira when she wants company. About keeping a place, perhaps. Not about how quickly anyone ought to leave it.' A small smile crosses her face. 'For today I can write the ferry timetable beside the prayer book. Practical information is allowed at a funeral. Sometimes it is the thing that lets someone breathe without feeling that everybody is watching.'",
+      "revisit": "'You may laugh here. You may also be tired and have nothing to say. I am trying not to turn either into another service.'"
+    },
+    {
+      "hero": "Kerris",
+      "job_id": 19,
+      "realm": "Gloamfen",
+      "title": "Names on the Lanterns",
+      "partner": "Nyx",
+      "discovery_index": 1,
+      "echo_room_index": 7,
+      "base_gold": 55,
+      "opening": "Kerris keeps her hands flat on the table. 'Orders. Names. Payment marks. Mine among them. I can read the list. Until the memory returns, do not ask me to guess which names became bodies. Find the witnesses' own record.'",
+      "field_record": "An AGENT'S LIST lies under an extinguished lantern. 'Three witnesses to the hour cult. Observe. Separate. Silence.' Kerris crossed out the third instruction on one copy and left it intact on another. Her note reads: 'I delivered warnings to two houses. I reported them empty so the next agent would not search. At the third house I saw a child and withdrew. I called this mercy. I had already led the cult to the street. The family left before dawn. Their lantern remained lit. Do not mark them safe merely because I chose not to knock. Their route is not in this list. It must stay that way.'",
+      "echo_record": "A WITNESS STATEMENT has no address. 'We accepted the warning. We do not accept being entered as evidence of the agent's redemption. The move cost us a workshop and the child's winter lessons. If an inquiry opens, we will choose whether to testify. Do not send anyone to fetch us.' Kerris wrote beneath it: 'I will surrender the payment ledger, including the entries I could destroy. The statement's author retains this copy. A courier may carry a reply only if invited. No mark on a lantern will stand in for permission.' One expense has been circled: money paid for an empty coffin, bought to make an official search stop.",
+      "pre_memory": [
+        "'Don't search for them on my behalf. The page refuses that. I am capable of respecting a refusal without remembering the person who wrote it.'",
+        "'Keep the ledger complete. I will not let a gap in my head become a gap that conveniently protects my name.'"
+      ],
+      "post_memory": [
+        "'The child watched my hands. I remember wanting to hide them. Please give me the statement before I try to describe myself to you.'",
+        "'They escaped the search. They did not owe me a new identity as a good person. I can understand why they put that in writing.'"
+      ],
+      "resolution": "Kerris copies the payment entries, including her own. 'This goes to the inquiry. Their address does not.' She burns no pages. 'I cannot return the workshop or the winter. I can make a claim for their loss without requiring them to stand beside me while I confess.' She seals the packet, leaving the witness statement outside it. 'Nyx may know a way to offer delivery without revealing a route. I'll ask about the method, not about finding the family. If the answer is no, the packet waits. You can keep this copy of the ledger. I don't want to be the only person deciding which parts survive.'",
+      "revisit": "'The children use the blind corner. I take the longer path. It is a small inconvenience; I do not require praise for it.'"
+    },
+    {
+      "hero": "Eira",
+      "job_id": 16,
+      "realm": "Gloamfen",
+      "title": "The Hour We Kept",
+      "partner": "Rill",
+      "discovery_index": 2,
+      "echo_room_index": 9,
+      "base_gold": 40,
+      "opening": "Eira lays out three patterns for one torn sleeve. 'All possible. None chosen. These old stitches are mine, but I can't recall who wore the coat. Please find the owner's note before I decide that the prettiest repair was the kindest one.'",
+      "field_record": "A MENDER'S PATTERN is pinned beneath a willow shelf. 'At the ferry I saw three endings: Senn leaving, Senn staying, Senn falling ill before either choice. I moved the departure token so he would miss the boat. He stayed. I called that the gentler thread. Then he asked why his apprenticeship reply had gone unanswered. I had seen a future where he disliked the work and treated the possibility as a verdict. He found the token in my basket. I told him I was afraid he would be unhappy. He asked whether unhappiness was now something I could forbid. Eira.' A fourth pattern has been drawn without any prediction beside it.",
+      "echo_record": "The OWNER'S NOTE is stitched into a plain repair. 'I went on the next ferry. The work was difficult. Some days I disliked it. Those days belonged to me too. You may mend the coat if you can leave the old tear visible on the inside; I need to know which seam gives when I carry tools.' Eira's answer is short: 'I can do that.' A longer draft survives underneath, full of explanations that never reached the letter. At the bottom she wrote: 'A possible return is not a promise to return. Leave his bed available only if somebody else has not asked for it.'",
+      "pre_memory": [
+        "'I can see possibilities now. They don't return the missing day, and they don't authorize me to choose somebody else's next one.'",
+        "'The plain repair follows the request. I don't need a recovered memory to know I should leave the hidden seam visible.'"
+      ],
+      "post_memory": [
+        "'I remember the token in my basket. I kept making room around it, as though hiding it badly were the same as giving it back.'",
+        "'His letter says the bad days belonged to him. I wanted to offer an answer. He wasn't asking a question.'"
+      ],
+      "resolution": "Eira folds away two unused patterns. 'I can send the coat with no prediction attached. The old tear stays on the inside where he asked. If it splits again, he may ask another mender. I do not have to make this the last repair in the world.' She begins a smaller letter. 'I'll invite Rill to look at the discarded drafts sometime. He may have something unhelpfully funny to say about my alternate endings. He may decline. I can leave the invitation open without trying to see which answer is coming.' She knots the thread. 'There. That is where this piece ends. Not because all the possible sleeves have stopped existing.'",
+      "revisit": "'Which color do you want? I have opinions, naturally. I am experimenting with waiting until you have answered before expressing all of them.'"
+    },
+    {
+      "hero": "Zahra",
+      "job_id": 11,
+      "realm": "Sunchasm",
+      "title": "The Well That Walked",
+      "partner": "Saela",
+      "discovery_index": 0,
+      "echo_room_index": 3,
+      "base_gold": 45,
+      "opening": "Zahra weighs a cargo buckle in her palm. 'Two water tallies, two roads, one crossed-out return date. I understand the loading plan. I don't remember the promise beneath it. Bring the waystation copy; somebody besides the driver ought to keep the account.'",
+      "field_record": "A CARAVAN TALLY hangs in the lee of a sandstone fin. 'The south well has moved under another bank of sand. Take the high ledge with light loads or the dry wash with the heavy casks. Neither road is closed. I promised both settlements a delivery before dusk and knew I could reach only one. I marked the farther village as a future stop rather than admit the second load needed another driver. People call me reliable because I never stop moving long enough to hear which promise is late. Tomorrow I will leave this tally at the station, where the names can answer me. Zahra.'",
+      "echo_record": "A WAYSTATION MINUTE preserves two different route proposals. 'The high ledge crew offered small daily loads. The wash crew offered larger loads every third day. Both asked that Zahra stop promising to carry the whole supply herself.' Her written reply accepts a trial of each route, with the households to compare the results. In the margin she added: 'I thought asking for another driver meant asking somebody else to take my risk. The families say they have been carrying it whenever I fail to arrive. That is an accurate description, and I dislike how accurate it is.' A return address has been added beneath the schedule.",
+      "pre_memory": [
+        "'The late promise has my name on it. Don't move it to a footnote because I cannot remember who was waiting.'",
+        "'Two usable routes. Good. Nobody has to pick the one that makes me look strongest. Keep both schedules where people can read them.'"
+      ],
+      "post_memory": [
+        "'The station keeper put an extra bowl out every night I was overdue. I remember pretending that was extravagant. I was ashamed to eat.'",
+        "'I called them passengers in my work. They were running the station while I was on the road. I owe them a better description.'"
+      ],
+      "resolution": "Zahra sets the buckle down before fastening another pack. 'I'll send a schedule with room for the other drivers' names. If I cannot make a journey, the station should hear before it counts the empty casks.' She writes a return date and does not cross it out. 'I would like to ask Saela about leaving an address. Not a promise to stay forever. An address is a practical thing; I can start there.' She looks toward the courtyard. 'And tonight I can help unload somebody else's cargo without taking over the route. You have brought back the part of the tally I kept folding underneath. Put it on top when you copy it.'",
+      "revisit": "'My share is this pack. The next pack belongs to someone who offered. You may witness this historic attempt to believe them.'"
+    },
+    {
+      "hero": "Petra",
+      "job_id": 17,
+      "realm": "Sunchasm",
+      "title": "The Elixir of Honesty",
+      "partner": "Saela",
+      "discovery_index": 1,
+      "echo_room_index": 7,
+      "base_gold": 50,
+      "opening": "Petra turns a vial until its label faces you. 'The dose is written clearly. So is my name. Neither tells us whether the remedy was safe. I'd like the patients' notes before anyone starts admiring how well the glass survived.'",
+      "field_record": "A DISPENSARY LABEL is pasted into a field notebook. 'Spring concentrate, early batch. Reduces fever; two drops each evening.' Petra added a second instruction: 'Stop distribution. Three patients developed numb hands after the fever broke. I blamed the water they mixed it with before I compared their doses. The spring concentration changed between bottles. I sold a measure as though it were a substance with a fixed strength. Keep the receipts. Anyone who bought a vial deserves a warning whether or not they can return it. Do not replace this label with the corrected formula. The people holding the old one need to recognize it.'",
+      "echo_record": "The FOLLOW-UP REGISTER lists symptoms beside names, including two entries with no improvement. 'The numbness eased in four patients. One still cannot close her hand around a needle. One household has not replied. No response is not recovery.' A field assistant's route notes list each water source and the date it was drawn. Petra wrote: 'These notes narrow the cause. They do not make the earlier doses acceptable. Publish the batch warning before the new trial. Patients may decline further treatment and still receive the supplies they were promised.' The final sheet records the unspent money, set aside for those who want another healer's opinion.",
+      "pre_memory": [
+        "'Do not try the vial. A missing recollection is an excellent reason to check the notes, not an excuse to start the experiment again.'",
+        "'The unanswered household remains unanswered. I won't count silence as a successful treatment just because the column has room for another mark.'"
+      ],
+      "post_memory": [
+        "'She showed me the needle she couldn't hold. I remember explaining concentration while she waited for an answer about her hand.'",
+        "'The warning went out after the formula. I wanted the correction ready before admitting the harm. It should have gone first.'"
+      ],
+      "resolution": "Petra writes the warning in letters larger than the recipe. 'I can send this without asking anyone to enroll in the next trial. The reserved money stays available for another opinion; it is not a voucher redeemable only for my competence.' She checks the follow-up column. 'I'll ask Saela whether she is willing to review the route notes. Not to make another journey because my ledger looks incomplete. A household that does not answer can choose that.' She sets the sealed vial aside. 'If I begin selling the improved version as though it were an apology, interrupt me. A better medicine does not require the old label to disappear.'",
+      "revisit": "'The new column says unknown. I preferred the look of pending, but pending made it sound as though the patient owed me an answer.'"
+    },
+    {
+      "hero": "Rill",
+      "job_id": 22,
+      "realm": "Sunchasm",
+      "title": "A Face of One's Own",
+      "partner": "Eira",
+      "discovery_index": 2,
+      "echo_room_index": 9,
+      "base_gold": 40,
+      "opening": "Rill bows, then waits for a reflection that does not arrive. 'A review calls my finest performance effortless. Terrible news. I can't remember the effort or the audience. There ought to be a script somewhere with less flattering evidence.'",
+      "field_record": "A PLAYBILL is pinned behind a shaded stone. 'Tonight: Rill in every role.' The back contains rehearsal notes. 'My reflection asked for one scene alone. I said the audience would think it a trick. That was the advertisement, after all. It learned its own lines and I replaced them with the version that sounded more like me. Then it accepted another booking under my name. I called that theft. The manager asked which name I had offered it instead. I made a joke and went onstage early. The review praised my effortless transformations. Keep this bill. The effort belonged to two performers. Rill.'",
+      "echo_record": "A SECOND SCRIPT survives in a glass-free frame. One role has been crossed out and renamed The Other Player. Beside it: 'Temporary name, chosen by the performer. Ask again before printing.' The final scene has no mirror cue. Rill wrote: 'I could copy the voice perfectly and still fail to say what it meant. That seems obvious when I write it down. We divided the fee. It requested the smaller dressing room because that door has a latch. I apologized for offering the grand one twice after being told no.' A receipt records two separate wages and no charge for the borrowed costume.",
+      "pre_memory": [
+        "'I can perform the words on the page. Please don't mistake a convincing delivery for a recovered memory. I might make the same mistake myself.'",
+        "'Two wages. Two choices. The account is clear. We needn't decide which face was the original to honor either signature.'"
+      ],
+      "post_memory": [
+        "'The latch. I remember thinking the little room was an insult to my guest. It was the only room where I couldn't keep walking in.'",
+        "'I wanted us to be inseparable because the posters were easier that way. It wanted an afternoon in which I wasn't explaining us.'"
+      ],
+      "resolution": "Rill crosses out every role on a fresh bill, then writes one invitation. 'Would you like to perform? Not with me. Not as me. Just: would you like to?' He does not fill the empty line beneath it. 'Eira might enjoy reading the abandoned endings if she wants to. I could ask her to leave them abandoned when she is finished.' His bow is smaller this time. 'I like borrowing a voice. I am good at it. I don't have to throw that part of myself away to stop taking someone else's part without asking. You brought back the second wage. I would rather have that receipt than the review.'",
+      "revisit": "'One role today: person putting the chairs away. The audience may observe my range from the far end of a broom, if they wish.'"
+    },
+    {
+      "hero": "Cato",
+      "job_id": 9,
+      "realm": "Bellsunder",
+      "title": "The Chord That Broke",
+      "partner": "Tovan",
+      "discovery_index": 0,
+      "echo_room_index": 3,
+      "base_gold": 45,
+      "opening": "Cato taps a cracked casting with a spoon. 'Three separate tones. The score orders a single note. My arrangement, my stamp. I know the metal is under strain; I can't remember why I asked people to call the strain harmony.'",
+      "field_record": "A FOUNDRY SCORE is fixed beneath a broken bell brace. 'The council commissioned a song for the reopening. I wrote separate entrances for the upper and lower settlements. The council removed the lower verse because it mentioned the toll. I accepted the revision to save the performance. When the lower singers held their note anyway, I raised the accompaniment until no one could hear the words. The audience called the unity magnificent. I heard the missing verse in the casting after everyone went home. I can blame the council for the cut. I cannot blame them for how loudly I helped conceal it. Cato.'",
+      "echo_record": "The CHOIR'S COPY retains the crossed-out verse. It lists tolls paid during the bridge closure and the names of workers injured carrying goods down the gorge. A note from the lower singers says: 'We do not require another grand work. Print this page at its original size. Let people read it before deciding whether to sing.' Cato's draft response contains no new music. He has specified two separate printing plates so the account cannot be removed from the program without leaving an obvious blank. At the bottom: 'My fee pays for the copies. That does not purchase their participation in any future concert.'",
+      "pre_memory": [
+        "'You may strike the bell softly. Don't play the score as a test of my memory. The missing words deserve to be read before they are performed.'",
+        "'Keep the verse separate. That was the singers' request, and I can obey a request without recalling the applause that made me ignore it.'"
+      ],
+      "post_memory": [
+        "'I remember the conductor looking at me when they kept singing. I gave him a louder entrance. Not a confused one. A louder one.'",
+        "'The score made the valley sound united by making half of it inaudible. The cracked casting was more honest than the concert.'"
+      ],
+      "resolution": "Cato folds the score with the forbidden verse facing outward. 'The printed account goes first. If they never sing my work again, the work is not the injured party.' He sets his spoon down. 'I'd like to ask Tovan about making a practice rhythm with room for a late entrance. Not a reconciliation concert. Something a beginner may stop without ruining anybody's evening.' He checks the printing instructions once more. 'For now I can be useful without conducting. You found the choir's copy. That means I can no longer say the original was lost when what I mean is that I let it be taken out.'",
+      "revisit": "'No march for the washing-up. The bowls are allowed different tempos. I have been informed that finishing them still matters.'"
+    },
+    {
+      "hero": "Maris",
+      "job_id": 4,
+      "realm": "Bellsunder",
+      "title": "Mercy Has a Voice",
+      "partner": "Finn",
+      "discovery_index": 1,
+      "echo_room_index": 7,
+      "base_gold": 50,
+      "opening": "Maris unfolds a clinic register. 'Treatment given. Complaint withdrawn. Those should never have been adjacent columns. I can see my approval at the bottom. Until I remember the hearing, let us read what the patient was trying to say.'",
+      "field_record": "A CLINIC PETITION is kept in a clean bandage box. 'The chapel steward offered treatment if the household withdrew its charge against the bell guards. I treated the mother first and told myself the rest could wait. When she tried to speak at the hearing, the steward displayed my receipt as proof the matter was settled. I had signed a form headed relief granted without reading the sentence beneath it. Her son brought the form back and asked whether the bandage belonged to the chapel too. I crossed out the condition on my copy. His family needed the court's copy changed. Maris.'",
+      "echo_record": "The HEARING RECORD includes an amendment. 'Medical assistance does not discharge a complaint or establish forgiveness. The claimant may decline to continue, and treatment will remain available.' The patient has added her own statement: she wants an investigation, but does not consent to her injury being displayed to every visitor. Maris's note lists who may receive copies. 'I wanted her to speak because silence had been forced on her. She wanted to choose the listeners. I nearly turned that wish into another demand. The register will show that care was given. It will not pretend to tell the court what gratitude ought to sound like.'",
+      "pre_memory": [
+        "'I can dress a wound now. I cannot remember the hearing, and I won't offer that gap as a reason the claimant should explain herself again.'",
+        "'She chose who could read the statement. Keep the copies inside that agreement. Healing does not make her privacy ours.'"
+      ],
+      "post_memory": [
+        "'I remember her son holding out the receipt with both hands. He thought I could give his mother's words back as easily as change a dressing.'",
+        "'I was so determined she should be heard that I stopped listening when she asked for fewer people in the room.'"
+      ],
+      "resolution": "Maris copies the amended condition onto a new treatment form. 'The court can decide what it requires of a witness. The clinic will not make care a price she pays to testify, or a reward for remaining quiet.' She leaves the patient's private statement folded. 'Finn may want to read the public amendment when he is ready. I can offer it without suggesting that his own account should end in forgiveness. People can receive help and still have something difficult to answer.' She places the old receipt beneath the new form. 'Thank you for bringing the whole page. My signature was below the line I had stopped reading.'",
+      "revisit": "'You don't owe me a cheerful account of your recovery. Tell me where the bandage rubs. That is the useful thing to know first.'"
+    },
+    {
+      "hero": "Nyx",
+      "job_id": 18,
+      "realm": "Bellsunder",
+      "title": "The Message Never Sent",
+      "partner": "Kerris",
+      "discovery_index": 2,
+      "echo_room_index": 9,
+      "base_gold": 55,
+      "opening": "Nyx places an unopened envelope between you. 'Delivery mark missing. Return address scraped away. My knot on the cord. I can recognize the work without remembering the client. Find the dispatch copy. No opening somebody's letter merely to satisfy our curiosity.'",
+      "field_record": "A DISPATCH SLIP is sealed under a stone weight. 'Deliver the enclosed testimony to the inquiry. Do not copy the witness's address onto the receipt.' Nyx wrote beneath the instruction: 'The order requested interception. I kept the letter instead of delivering or destroying it. I thought delay protected the witness while I investigated the inquiry. The hearing closed. The order praised my discretion. The witness's statement reached nobody. I kept their risk low by making their choice impossible, which was not the choice they hired me to make. A blank receipt is not proof that no harm arrived. This slip belongs with the undelivered letter.'",
+      "echo_record": "The CLIENT'S REPLY records permission to reopen the task. 'The original testimony may be delivered to the reopened inquiry. The present address may not. I do not require an explanation in person. Send a receipt through the public box and do not wait there for thanks.' Nyx's amended route note removes three private houses. It follows a public stair and names a clerk empowered to accept the sealed packet. 'If the clerk refuses, return the packet through the same box. Do not improvise a more persuasive identity. The testimony is the client's; my talent for entering a room is not permission to change its destination.' The letter itself remains sealed.",
+      "pre_memory": [
+        "'We have permission to read the dispatch slip, not the testimony. I don't need my memory to know the difference. Keep the seal intact.'",
+        "'The client has specified a route. I can copy it. I cannot promise the missing day will explain why I chose silence for them.'"
+      ],
+      "post_memory": [
+        "'I remember carrying the packet past the public box three times. Each time I called another delay caution. Please show me the reply.'",
+        "'They asked for a receipt, not a reunion. I wanted an opportunity to explain. That was another destination they hadn't authorized.'"
+      ],
+      "resolution": "Nyx writes her name on the delivery receipt, then pauses. 'This name is for the clerk to hold accountable. The client does not have to use it. The address stays out.' She returns the sealed packet to its cord. 'I would like to ask Kerris about a public reply box, when she is willing. Only its security. No witness names, no invitation to trace the client together.' The knot closes with one pull. 'If the packet comes back, I follow the return instruction. I don't improve the ending by entering another house. You brought the permission page. Most people would have thought the unopened letter more interesting. I am glad you didn't.'",
+      "revisit": "'A receipt arrived. No message with it. That is what was requested. I am leaving the empty space beneath it empty.'"
+    }
+  ]
+}

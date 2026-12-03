@@ -1,0 +1,51 @@
+{
+  "ledger": [
+    "The first entry is a letter. The widow who brought it asked the Keeper to hold it until her hands stopped shaking.",
+    "The Concord promised to bring her back when she was ready. The space for her return date is empty.",
+    "Later, the Concord signed for whole villages. On the last page, the Keeper asks who will carry the names it has been given."
+  ],
+  "ledger_witnesses": {
+    "Finn": "If the Keeper has a ship's list, bring the whole thing. The names in the margins count.",
+    "Selene": "Tell the Keeper a family can finish saying goodbye, even after all these years.",
+    "Maris": "Save a place for people who still can't tell their stories aloud. I can sit with them."
+  },
+  "confrontation": [
+    "The Keeper looks past you, toward the archive. There is ink on its hands.",
+    "The Concord said it would come back. I left the space beside every name for you."
+  ],
+  "reunion_opening": [
+    "The whole Concord gathers in the Hall of Companions. Nan leaves one more chair beside the kettle.",
+    "When the kettle boils, Kael asks who wants to see the green border in the morning."
+  ],
+  "reunion_exchanges": [
+    ["Kael", "There are hoofprints on the border trail again. This time I'd like company when I follow them."],
+    ["Mira", "I'll come. Whatever we find can decide for itself whether to stay."],
+    ["Orren", "I still hear a voice under the roots. I can listen without promising to obey it."],
+    ["Lysandra", "I'll bring my charts. If they disagree with what you hear, let's write both down."],
+    ["Ilyra", "Nine versions of yesterday, and room for a tenth in case someone else comes to tell it."],
+    ["Selene", "Some families in the marsh have waited years to say goodbye. I'll leave a lamp lit for them."],
+    ["Kerris", "I know people who used to keep out of the lamplight. I'll ask if they want to come."],
+    ["Nyx", "I'll carry the invitations. They can write back with whatever name they like."],
+    ["Seren", "I'd like to spar on the terrace again. We'll let the youngest pupil call the match."],
+    ["Tovan", "I'll come. Let the pupils count their breaths. I want to hear what the wind says at three."],
+    ["Elowen", "I'll open the upper watch. The people below the bridges deserve to see the sky from there."],
+    ["Dara", "Good. I'll look at the hinges before you ask anyone to trust them."],
+    ["Brann", "At the pass, I had one order left. Hold the road. I'd like to try keeping it open this time."],
+    ["Ren", "I'll stand on the other side of your gate and make sure travelers know they can come in."],
+    ["Finn", "I can bring flour up from the quay. The dockmaster can keep thinking I know how to bake."],
+    ["Maris", "I'll teach you. We can knead the dough while the neighbors tell us what they remember."],
+    ["Vesper", "The village still has my promise. It's time I asked the spirit what it wants from me now."],
+    ["Auri", "I can sit with you when you ask. We'll give it time to answer."],
+    ["Zahra", "The canyon wells will need supplies. I'll ask the villages where they want the road to go."],
+    ["Saela", "I'll go with you. We can take the dark shore home when we're done."],
+    ["Petra", "I want to write down what the spring cures, what it hurts, and every time I guessed wrong."],
+    ["Eira", "Save me a scrap. There's an hour I keep trying to mend. Maybe I should ask what it meant."],
+    ["Rill", "Ask me tomorrow. My reflection can wait its turn to answer."],
+    ["Cato", "I'll ring the bell for supper. If anyone comes looking for a song, they can bring their own."]
+  ],
+  "reunion_endings": {
+    "THS_ENDING_RECORD": "Nan opens the Concord record. The last name in the book has a dozen blank lines after it.",
+    "THS_ENDING_NEW": "Nan opens the new book. Someone has tucked a leaf beside the blank first page."
+  },
+  "reunion_closing": "For a while, the Hall is too loud to hear the kettle."
+}

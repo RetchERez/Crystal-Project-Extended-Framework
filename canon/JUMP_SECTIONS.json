@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "author": "By RetchERezzed",
+  "optional": true,
+  "maximum_courses": 3,
+  "void_voxel_id": 249,
+  "black_atlas_cell": [
+    23,
+    6
+  ],
+  "plane_y": 130,
+  "floor_y": 132,
+  "foot_y": 133,
+  "recovery_y": 130,
+  "damage_percent": 8,
+  "courses": [
+    {
+      "id": 0,
+      "region": "Glasswind",
+      "name": "Kitegrass Leaps",
+      "bounds_xz": [
+        687,
+        158,
+        719,
+        178
+      ],
+      "platform_rectangles": [
+        [
+          687,
+          165,
+          694,
+          171
+        ],
+        [
+          697,
+          165,
+          705,
+          171
+        ],
+        [
+          708,
+          165,
+          719,
+          171
+        ]
+      ],
+      "gap_width_tiles": [
+        2,
+        2
+      ],
+      "entry": [
+        689,
+        133,
+        168
+      ],
+      "middle_breather": [
+        701,
+        133,
+        168
+      ],
+      "exit": [
+        717,
+        133,
+        168
+      ],
+      "reward_entity_id": 110017,
+      "reward_point": [
+        701,
+        133,
+        169
+      ],
+      "new_encounters": 0,
+      "new_rewards": 0,
+      "optional_mount_bypass": true,
+      "walking_bypass_rectangles": [
+        [
+          687,
+          158,
+          719,
+          161
+        ],
+        [
+          687,
+          175,
+          719,
+          178
+        ],
+        [
+          687,
+          158,
+          691,
+          178
+        ],
+        [
+          715,
+          158,
+          719,
+          178
+        ]
+      ],
+      "north_south_pit_margin_tiles": 3
+    },
+    {
+      "id": 1,
+      "region": "Astravale",
+      "name": "The Broken Meridian Crossing",
+      "bounds_xz": [
+        926,
+        364,
+        958,
+        384
+      ],
+      "platform_rectangles": [
+        [
+          926,
+          371,
+          933,
+          377
+        ],
+        [
+          936,
+          371,
+          944,
+          377
+        ],
+        [
+          947,
+          371,
+          958,
+          377
+        ]
+      ],
+      "gap_width_tiles": [
+        2,
+        2
+      ],
+      "entry": [
+        928,
+        133,
+        374
+      ],
+      "middle_breather": [
+        940,
+        133,
+        374
+      ],
+      "exit": [
+        956,
+        133,
+        374
+      ],
+      "reward_entity_id": 110027,
+      "reward_point": [
+        940,
+        133,
+        375
+      ],
+      "new_encounters": 0,
+      "new_rewards": 0,
+      "optional_mount_bypass": true,
+      "walking_bypass_rectangles": [
+        [
+          926,
+          364,
+          958,
+          367
+        ],
+        [
+          926,
+          381,
+          958,
+          384
+        ],
+        [
+          926,
+          364,
+          930,
+          384
+        ],
+        [
+          954,
+          364,
+          958,
+          384
+        ]
+      ],
+      "north_south_pit_margin_tiles": 3
+    },
+    {
+      "id": 2,
+      "region": "Emberfall",
+      "name": "Cinder Coast Stepping Stones",
+      "bounds_xz": [
+        576,
+        939,
+        608,
+        959
+      ],
+      "platform_rectangles": [
+        [
+          576,
+          946,
+          583,
+          952
+        ],
+        [
+          586,
+          946,
+          594,
+          952
+        ],
+        [
+          597,
+          946,
+          608,
+          952
+        ]
+      ],
+      "gap_width_tiles": [
+        2,
+        2
+      ],
+      "entry": [
+        578,
+        133,
+        949
+      ],
+      "middle_breather": [
+        590,
+        133,
+        949
+      ],
+      "exit": [
+        606,
+        133,
+        949
+      ],
+      "reward_entity_id": 110057,
+      "reward_point": [
+        590,
+        133,
+        950
+      ],
+      "new_encounters": 0,
+      "new_rewards": 0,
+      "optional_mount_bypass": true,
+      "walking_bypass_rectangles": [
+        [
+          576,
+          939,
+          608,
+          942
+        ],
+        [
+          576,
+          956,
+          608,
+          959
+        ],
+        [
+          576,
+          939,
+          580,
+          959
+        ],
+        [
+          604,
+          939,
+          608,
+          959
+        ]
+      ],
+      "north_south_pit_margin_tiles": 3
+    }
+  ]
+}

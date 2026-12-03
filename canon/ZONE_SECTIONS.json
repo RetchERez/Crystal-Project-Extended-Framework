@@ -1,0 +1,2734 @@
+{
+  "version": 1,
+  "author": "By RetchERezzed",
+  "world_name": "hollowstar",
+  "membership_rule": "height_overrides first, then zones in list order; rectangle tile bounds inclusive using floor(X/Z); hull WORLD-edge coordinates inclusive with epsilon1e-6",
+  "zones": [
+    {
+      "id": 0,
+      "name": "Gaia's Spear",
+      "rectangles_xz": [
+        [
+          440,
+          485,
+          550,
+          570
+        ]
+      ],
+      "convex_hulls_xz": []
+    },
+    {
+      "id": 1,
+      "name": "Lantern Court and the Fall Cave",
+      "rectangles_xz": [
+        [
+          344,
+          533,
+          448,
+          627
+        ]
+      ],
+      "convex_hulls_xz": []
+    },
+    {
+      "id": 14,
+      "name": "Hollow Crown Castle",
+      "rectangles_xz": [
+        [
+          487,
+          333,
+          572,
+          428
+        ]
+      ],
+      "convex_hulls_xz": []
+    },
+    {
+      "id": 2,
+      "name": "Thornwake",
+      "region": "Thornwake",
+      "rectangles_xz": [],
+      "convex_hulls_xz": [
+        [
+          [
+            170,
+            143
+          ],
+          [
+            213,
+            128
+          ],
+          [
+            262,
+            128
+          ],
+          [
+            362,
+            271
+          ],
+          [
+            362,
+            316
+          ],
+          [
+            361,
+            363
+          ],
+          [
+            320,
+            368
+          ],
+          [
+            277,
+            368
+          ],
+          [
+            234,
+            358
+          ],
+          [
+            170,
+            184
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Glasswind",
+      "region": "Glasswind",
+      "rectangles_xz": [],
+      "convex_hulls_xz": [
+        [
+          [
+            496,
+            204
+          ],
+          [
+            498,
+            155
+          ],
+          [
+            552,
+            41
+          ],
+          [
+            601,
+            41
+          ],
+          [
+            644,
+            56
+          ],
+          [
+            644,
+            97
+          ],
+          [
+            623,
+            250
+          ],
+          [
+            524,
+            250
+          ],
+          [
+            496,
+            245
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Astravale",
+      "region": "Astravale",
+      "rectangles_xz": [],
+      "convex_hulls_xz": [
+        [
+          [
+            745,
+            321
+          ],
+          [
+            747,
+            272
+          ],
+          [
+            864,
+            143
+          ],
+          [
+            907,
+            128
+          ],
+          [
+            956,
+            128
+          ],
+          [
+            956,
+            173
+          ],
+          [
+            953,
+            199
+          ],
+          [
+            917,
+            326
+          ],
+          [
+            872,
+            355
+          ],
+          [
+            848,
+            362
+          ],
+          [
+            745,
+            362
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Bellsunder",
+      "region": "Bellsunder",
+      "rectangles_xz": [],
+      "convex_hulls_xz": [
+        [
+          [
+            753,
+            587
+          ],
+          [
+            755,
+            538
+          ],
+          [
+            854,
+            538
+          ],
+          [
+            871,
+            541
+          ],
+          [
+            921,
+            555
+          ],
+          [
+            964,
+            570
+          ],
+          [
+            964,
+            611
+          ],
+          [
+            933,
+            647
+          ],
+          [
+            912,
+            649
+          ],
+          [
+            867,
+            649
+          ],
+          [
+            796,
+            638
+          ],
+          [
+            771,
+            633
+          ],
+          [
+            753,
+            628
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Sunchasm",
+      "region": "Sunchasm",
+      "rectangles_xz": [],
+      "convex_hulls_xz": [
+        [
+          [
+            729,
+            824
+          ],
+          [
+            731,
+            775
+          ],
+          [
+            761,
+            772
+          ],
+          [
+            806,
+            772
+          ],
+          [
+            830,
+            775
+          ],
+          [
+            847,
+            778
+          ],
+          [
+            922,
+            835
+          ],
+          [
+            922,
+            880
+          ],
+          [
+            919,
+            906
+          ],
+          [
+            913,
+            923
+          ],
+          [
+            910,
+            929
+          ],
+          [
+            887,
+            941
+          ],
+          [
+            840,
+            941
+          ],
+          [
+            729,
+            865
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Emberfall",
+      "region": "Emberfall",
+      "rectangles_xz": [],
+      "convex_hulls_xz": [
+        [
+          [
+            434,
+            821
+          ],
+          [
+            436,
+            772
+          ],
+          [
+            461,
+            763
+          ],
+          [
+            562,
+            763
+          ],
+          [
+            562,
+            808
+          ],
+          [
+            561,
+            855
+          ],
+          [
+            531,
+            917
+          ],
+          [
+            503,
+            949
+          ],
+          [
+            448,
+            949
+          ],
+          [
+            442,
+            932
+          ],
+          [
+            439,
+            906
+          ],
+          [
+            434,
+            862
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Gloamfen",
+      "region": "Gloamfen",
+      "rectangles_xz": [],
+      "convex_hulls_xz": [
+        [
+          [
+            104,
+            810
+          ],
+          [
+            178,
+            731
+          ],
+          [
+            277,
+            731
+          ],
+          [
+            304,
+            734
+          ],
+          [
+            304,
+            779
+          ],
+          [
+            303,
+            826
+          ],
+          [
+            183,
+            887
+          ],
+          [
+            135,
+            887
+          ],
+          [
+            104,
+            851
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Duskwater",
+      "region": "Duskwater",
+      "rectangles_xz": [],
+      "convex_hulls_xz": [
+        [
+          [
+            39,
+            461
+          ],
+          [
+            88,
+            461
+          ],
+          [
+            239,
+            498
+          ],
+          [
+            239,
+            543
+          ],
+          [
+            238,
+            590
+          ],
+          [
+            129,
+            590
+          ],
+          [
+            111,
+            585
+          ],
+          [
+            54,
+            553
+          ],
+          [
+            48,
+            549
+          ],
+          [
+            42,
+            532
+          ],
+          [
+            39,
+            506
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "name": "North Outer Wilderness",
+      "rectangles_xz": [],
+      "convex_hulls_xz": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            870.69734859,
+            0.0
+          ],
+          [
+            552.0,
+            552.0
+          ],
+          [
+            0.0,
+            233.30265141
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "name": "East Outer Wilderness",
+      "rectangles_xz": [
+        [
+          1024,
+          0,
+          1407,
+          1023
+        ]
+      ],
+      "convex_hulls_xz": [
+        [
+          [
+            870.69734859,
+            0.0
+          ],
+          [
+            1024,
+            0
+          ],
+          [
+            1024.0,
+            824.50932706
+          ],
+          [
+            552.0,
+            552.0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 12,
+      "name": "South Outer Wilderness",
+      "rectangles_xz": [
+        [
+          0,
+          1024,
+          1407,
+          1407
+        ]
+      ],
+      "convex_hulls_xz": [
+        [
+          [
+            1024.0,
+            824.50932706
+          ],
+          [
+            1024,
+            1024
+          ],
+          [
+            279.49067294,
+            1024.0
+          ],
+          [
+            552.0,
+            552.0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 13,
+      "name": "West Outer Wilderness",
+      "rectangles_xz": [],
+      "convex_hulls_xz": [
+        [
+          [
+            552.0,
+            552.0
+          ],
+          [
+            279.49067294,
+            1024.0
+          ],
+          [
+            0,
+            1024
+          ],
+          [
+            0.0,
+            233.30265141
+          ]
+        ]
+      ]
+    }
+  ],
+  "height_overrides": [
+    {
+      "zone_id": 0,
+      "bounds_xz": [
+        471,
+        564,
+        504,
+        580
+      ],
+      "min_foot_y": 192,
+      "max_foot_y": 255
+    },
+    {
+      "zone_id": 1,
+      "bounds_xz": [
+        288,
+        553,
+        353,
+        597
+      ],
+      "min_foot_y": 96,
+      "max_foot_y": 132.75
+    },
+    {
+      "zone_id": 2,
+      "bounds_xz": [
+        39,
+        62,
+        213,
+        187
+      ],
+      "min_foot_y": 103,
+      "max_foot_y": 115.75,
+      "biome_id": 157,
+      "reason": "Regional deep expedition: Thornwake"
+    },
+    {
+      "zone_id": 3,
+      "bounds_xz": [
+        600,
+        77,
+        841,
+        135
+      ],
+      "min_foot_y": 103,
+      "max_foot_y": 115.75,
+      "biome_id": 154,
+      "reason": "Regional deep expedition: Glasswind"
+    },
+    {
+      "zone_id": 4,
+      "bounds_xz": [
+        734,
+        163,
+        907,
+        276
+      ],
+      "min_foot_y": 103,
+      "max_foot_y": 115.75,
+      "biome_id": 150,
+      "reason": "Regional deep expedition: Astravale"
+    },
+    {
+      "zone_id": 5,
+      "bounds_xz": [
+        769,
+        483,
+        970,
+        654
+      ],
+      "min_foot_y": 103,
+      "max_foot_y": 115.75,
+      "biome_id": 151,
+      "reason": "Regional deep expedition: Bellsunder"
+    },
+    {
+      "zone_id": 6,
+      "bounds_xz": [
+        701,
+        701,
+        873,
+        884
+      ],
+      "min_foot_y": 103,
+      "max_foot_y": 115.75,
+      "biome_id": 156,
+      "reason": "Regional deep expedition: Sunchasm"
+    },
+    {
+      "zone_id": 7,
+      "bounds_xz": [
+        463,
+        641,
+        626,
+        910
+      ],
+      "min_foot_y": 103,
+      "max_foot_y": 115.75,
+      "biome_id": 153,
+      "reason": "Regional deep expedition: Emberfall"
+    },
+    {
+      "zone_id": 8,
+      "bounds_xz": [
+        28,
+        828,
+        147,
+        1010
+      ],
+      "min_foot_y": 103,
+      "max_foot_y": 115.75,
+      "biome_id": 155,
+      "reason": "Regional deep expedition: Gloamfen"
+    },
+    {
+      "zone_id": 9,
+      "bounds_xz": [
+        87,
+        506,
+        225,
+        721
+      ],
+      "min_foot_y": 103,
+      "max_foot_y": 115.75,
+      "biome_id": 152,
+      "reason": "Regional deep expedition: Duskwater"
+    },
+    {
+      "zone_id": 10,
+      "bounds_xz": [
+        424,
+        162,
+        480,
+        214
+      ],
+      "min_foot_y": 96,
+      "max_foot_y": 255,
+      "reason": "Atomic authored package: Alderfall Log Crossing"
+    },
+    {
+      "zone_id": 10,
+      "bounds_xz": [
+        674,
+        180,
+        712,
+        216
+      ],
+      "min_foot_y": 96,
+      "max_foot_y": 255,
+      "reason": "Atomic authored package: The Splitstone Arch"
+    },
+    {
+      "zone_id": 2,
+      "bounds_xz": [
+        288,
+        252,
+        316,
+        292
+      ],
+      "min_foot_y": 96,
+      "max_foot_y": 255,
+      "reason": "Atomic authored package: The Old Ropewell"
+    },
+    {
+      "zone_id": 8,
+      "bounds_xz": [
+        200,
+        840,
+        228,
+        880
+      ],
+      "min_foot_y": 96,
+      "max_foot_y": 255,
+      "reason": "Atomic authored package: The Rootwash Cellar"
+    },
+    {
+      "zone_id": 9,
+      "bounds_xz": [
+        164,
+        466,
+        192,
+        506
+      ],
+      "min_foot_y": 96,
+      "max_foot_y": 255,
+      "reason": "Atomic authored package: Saltwind Rock Recess"
+    },
+    {
+      "zone_id": 10,
+      "bounds_xz": [
+        675,
+        146,
+        731,
+        190
+      ],
+      "min_foot_y": 96,
+      "max_foot_y": 255,
+      "reason": "Atomic authored package: Kitegrass Leaps"
+    },
+    {
+      "zone_id": 11,
+      "bounds_xz": [
+        914,
+        352,
+        970,
+        396
+      ],
+      "min_foot_y": 96,
+      "max_foot_y": 255,
+      "reason": "Atomic authored package: The Broken Meridian Crossing"
+    },
+    {
+      "zone_id": 12,
+      "bounds_xz": [
+        564,
+        927,
+        620,
+        971
+      ],
+      "min_foot_y": 96,
+      "max_foot_y": 255,
+      "reason": "Atomic authored package: Cinder Coast Stepping Stones"
+    },
+    {
+      "zone_id": 2,
+      "bounds_xz": [
+        222,
+        301,
+        261,
+        333
+      ],
+      "min_foot_y": 96,
+      "max_foot_y": 255,
+      "reason": "Atomic authored package: Rootcut Ravine"
+    },
+    {
+      "zone_id": 12,
+      "bounds_xz": [
+        737,
+        664,
+        776,
+        696
+      ],
+      "min_foot_y": 96,
+      "max_foot_y": 255,
+      "reason": "Atomic authored package: Splitbank Cleft"
+    },
+    {
+      "zone_id": 13,
+      "bounds_xz": [
+        201,
+        719,
+        232,
+        743
+      ],
+      "min_foot_y": 96,
+      "max_foot_y": 255,
+      "reason": "Atomic authored package: Reedbank Cut"
+    },
+    {
+      "zone_id": 13,
+      "bounds_xz": [
+        260,
+        561,
+        299,
+        593
+      ],
+      "min_foot_y": 96,
+      "max_foot_y": 255,
+      "reason": "Atomic authored package: Saltwind Runoff"
+    }
+  ],
+  "links": [
+    {
+      "id": "GaiaNorth_A",
+      "pair_id": "GaiaNorth",
+      "npc_key": "HS_Zone_GaiaNorth_A",
+      "reverse_npc_key": "HS_Zone_GaiaNorth_B",
+      "from_zone_id": 0,
+      "to_zone_id": 10,
+      "source": [
+        530,
+        133,
+        548
+      ],
+      "arrival": [
+        552,
+        133,
+        467
+      ],
+      "facing": 2,
+      "trigger_bounds": {
+        "XNeg": 528,
+        "XPos": 533,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 547,
+        "ZPos": 550
+      },
+      "arrival_pad_bounds": [
+        549,
+        464,
+        555,
+        470
+      ]
+    },
+    {
+      "id": "GaiaNorth_B",
+      "pair_id": "GaiaNorth",
+      "npc_key": "HS_Zone_GaiaNorth_B",
+      "reverse_npc_key": "HS_Zone_GaiaNorth_A",
+      "from_zone_id": 10,
+      "to_zone_id": 0,
+      "source": [
+        550,
+        133,
+        477
+      ],
+      "arrival": [
+        530,
+        133,
+        558
+      ],
+      "facing": 5,
+      "trigger_bounds": {
+        "XNeg": 548,
+        "XPos": 553,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 476,
+        "ZPos": 479
+      },
+      "arrival_pad_bounds": [
+        527,
+        555,
+        533,
+        561
+      ]
+    },
+    {
+      "id": "GaiaEast_A",
+      "pair_id": "GaiaEast",
+      "npc_key": "HS_Zone_GaiaEast_A",
+      "reverse_npc_key": "HS_Zone_GaiaEast_B",
+      "from_zone_id": 0,
+      "to_zone_id": 11,
+      "source": [
+        542,
+        133,
+        556
+      ],
+      "arrival": [
+        630,
+        133,
+        587
+      ],
+      "facing": 3,
+      "trigger_bounds": {
+        "XNeg": 540,
+        "XPos": 545,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 555,
+        "ZPos": 558
+      },
+      "arrival_pad_bounds": [
+        627,
+        584,
+        633,
+        590
+      ]
+    },
+    {
+      "id": "GaiaEast_B",
+      "pair_id": "GaiaEast",
+      "npc_key": "HS_Zone_GaiaEast_B",
+      "reverse_npc_key": "HS_Zone_GaiaEast_A",
+      "from_zone_id": 11,
+      "to_zone_id": 0,
+      "source": [
+        620,
+        133,
+        585
+      ],
+      "arrival": [
+        532,
+        133,
+        558
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 618,
+        "XPos": 623,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 584,
+        "ZPos": 587
+      },
+      "arrival_pad_bounds": [
+        529,
+        555,
+        535,
+        561
+      ]
+    },
+    {
+      "id": "GaiaSouth_A",
+      "pair_id": "GaiaSouth",
+      "npc_key": "HS_Zone_GaiaSouth_A",
+      "reverse_npc_key": "HS_Zone_GaiaSouth_B",
+      "from_zone_id": 0,
+      "to_zone_id": 12,
+      "source": [
+        483,
+        133,
+        566
+      ],
+      "arrival": [
+        566,
+        133,
+        600
+      ],
+      "facing": 3,
+      "trigger_bounds": {
+        "XNeg": 485,
+        "XPos": 490,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 567,
+        "ZPos": 570
+      },
+      "arrival_pad_bounds": [
+        563,
+        597,
+        569,
+        603
+      ],
+      "approach_point": [
+        487,
+        133,
+        568
+      ]
+    },
+    {
+      "id": "GaiaSouth_B",
+      "pair_id": "GaiaSouth",
+      "npc_key": "HS_Zone_GaiaSouth_B",
+      "reverse_npc_key": "HS_Zone_GaiaSouth_A",
+      "from_zone_id": 12,
+      "to_zone_id": 0,
+      "source": [
+        552,
+        133,
+        598
+      ],
+      "arrival": [
+        485,
+        133,
+        556
+      ],
+      "facing": 2,
+      "trigger_bounds": {
+        "XNeg": 550,
+        "XPos": 555,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 597,
+        "ZPos": 600
+      },
+      "arrival_pad_bounds": [
+        482,
+        553,
+        488,
+        559
+      ]
+    },
+    {
+      "id": "GaiaWest_A",
+      "pair_id": "GaiaWest",
+      "npc_key": "HS_Zone_GaiaWest_A",
+      "reverse_npc_key": "HS_Zone_GaiaWest_B",
+      "from_zone_id": 0,
+      "to_zone_id": 13,
+      "source": [
+        466,
+        133,
+        556
+      ],
+      "arrival": [
+        452,
+        133,
+        592
+      ],
+      "facing": 5,
+      "trigger_bounds": {
+        "XNeg": 464,
+        "XPos": 469,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 555,
+        "ZPos": 558
+      },
+      "arrival_pad_bounds": [
+        449,
+        589,
+        455,
+        595
+      ]
+    },
+    {
+      "id": "GaiaWest_B",
+      "pair_id": "GaiaWest",
+      "npc_key": "HS_Zone_GaiaWest_B",
+      "reverse_npc_key": "HS_Zone_GaiaWest_A",
+      "from_zone_id": 13,
+      "to_zone_id": 0,
+      "source": [
+        452,
+        133,
+        580
+      ],
+      "arrival": [
+        482,
+        133,
+        552
+      ],
+      "facing": 3,
+      "trigger_bounds": {
+        "XNeg": 450,
+        "XPos": 455,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 579,
+        "ZPos": 582
+      },
+      "arrival_pad_bounds": [
+        479,
+        549,
+        485,
+        555
+      ]
+    },
+    {
+      "id": "Region2Gate1_A",
+      "pair_id": "Region2Gate1",
+      "npc_key": "HS_Zone_Region2Gate1_A",
+      "reverse_npc_key": "HS_Zone_Region2Gate1_B",
+      "from_zone_id": 2,
+      "to_zone_id": 10,
+      "source": [
+        340,
+        133,
+        353
+      ],
+      "arrival": [
+        333,
+        133,
+        378
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 338,
+        "XPos": 343,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 352,
+        "ZPos": 355
+      },
+      "arrival_pad_bounds": [
+        330,
+        375,
+        336,
+        381
+      ]
+    },
+    {
+      "id": "Region2Gate1_B",
+      "pair_id": "Region2Gate1",
+      "npc_key": "HS_Zone_Region2Gate1_B",
+      "reverse_npc_key": "HS_Zone_Region2Gate1_A",
+      "from_zone_id": 10,
+      "to_zone_id": 2,
+      "source": [
+        343,
+        133,
+        378
+      ],
+      "arrival": [
+        330,
+        133,
+        353
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 341,
+        "XPos": 346,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 377,
+        "ZPos": 380
+      },
+      "arrival_pad_bounds": [
+        327,
+        350,
+        333,
+        356
+      ]
+    },
+    {
+      "id": "Region2Gate2_A",
+      "pair_id": "Region2Gate2",
+      "npc_key": "HS_Zone_Region2Gate2_A",
+      "reverse_npc_key": "HS_Zone_Region2Gate2_B",
+      "from_zone_id": 2,
+      "to_zone_id": 10,
+      "source": [
+        336,
+        133,
+        257
+      ],
+      "arrival": [
+        347,
+        133,
+        242
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 334,
+        "XPos": 339,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 256,
+        "ZPos": 259
+      },
+      "arrival_pad_bounds": [
+        344,
+        239,
+        350,
+        245
+      ]
+    },
+    {
+      "id": "Region2Gate2_B",
+      "pair_id": "Region2Gate2",
+      "npc_key": "HS_Zone_Region2Gate2_B",
+      "reverse_npc_key": "HS_Zone_Region2Gate2_A",
+      "from_zone_id": 10,
+      "to_zone_id": 2,
+      "source": [
+        357,
+        133,
+        242
+      ],
+      "arrival": [
+        326,
+        133,
+        257
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 355,
+        "XPos": 360,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 241,
+        "ZPos": 244
+      },
+      "arrival_pad_bounds": [
+        323,
+        254,
+        329,
+        260
+      ]
+    },
+    {
+      "id": "Region3Gate1_A",
+      "pair_id": "Region3Gate1",
+      "npc_key": "HS_Zone_Region3Gate1_A",
+      "reverse_npc_key": "HS_Zone_Region3Gate1_B",
+      "from_zone_id": 3,
+      "to_zone_id": 10,
+      "source": [
+        616,
+        133,
+        202
+      ],
+      "arrival": [
+        632,
+        133,
+        206
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 614,
+        "XPos": 619,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 201,
+        "ZPos": 204
+      },
+      "arrival_pad_bounds": [
+        629,
+        203,
+        635,
+        209
+      ]
+    },
+    {
+      "id": "Region3Gate1_B",
+      "pair_id": "Region3Gate1",
+      "npc_key": "HS_Zone_Region3Gate1_B",
+      "reverse_npc_key": "HS_Zone_Region3Gate1_A",
+      "from_zone_id": 10,
+      "to_zone_id": 3,
+      "source": [
+        642,
+        133,
+        206
+      ],
+      "arrival": [
+        606,
+        133,
+        202
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 640,
+        "XPos": 645,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 205,
+        "ZPos": 208
+      },
+      "arrival_pad_bounds": [
+        603,
+        199,
+        609,
+        205
+      ]
+    },
+    {
+      "id": "Region3Gate2_A",
+      "pair_id": "Region3Gate2",
+      "npc_key": "HS_Zone_Region3Gate2_A",
+      "reverse_npc_key": "HS_Zone_Region3Gate2_B",
+      "from_zone_id": 3,
+      "to_zone_id": 10,
+      "source": [
+        626,
+        133,
+        131
+      ],
+      "arrival": [
+        642,
+        133,
+        134
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 624,
+        "XPos": 629,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 130,
+        "ZPos": 133
+      },
+      "arrival_pad_bounds": [
+        639,
+        131,
+        645,
+        137
+      ]
+    },
+    {
+      "id": "Region3Gate2_B",
+      "pair_id": "Region3Gate2",
+      "npc_key": "HS_Zone_Region3Gate2_B",
+      "reverse_npc_key": "HS_Zone_Region3Gate2_A",
+      "from_zone_id": 10,
+      "to_zone_id": 3,
+      "source": [
+        652,
+        133,
+        134
+      ],
+      "arrival": [
+        616,
+        133,
+        131
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 650,
+        "XPos": 655,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 133,
+        "ZPos": 136
+      },
+      "arrival_pad_bounds": [
+        613,
+        128,
+        619,
+        134
+      ]
+    },
+    {
+      "id": "Region4Gate1_A",
+      "pair_id": "Region4Gate1",
+      "npc_key": "HS_Zone_Region4Gate1_A",
+      "reverse_npc_key": "HS_Zone_Region4Gate1_B",
+      "from_zone_id": 4,
+      "to_zone_id": 11,
+      "source": [
+        781,
+        133,
+        254
+      ],
+      "arrival": [
+        752,
+        133,
+        237
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 779,
+        "XPos": 784,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 253,
+        "ZPos": 256
+      },
+      "arrival_pad_bounds": [
+        749,
+        234,
+        755,
+        240
+      ]
+    },
+    {
+      "id": "Region4Gate1_B",
+      "pair_id": "Region4Gate1",
+      "npc_key": "HS_Zone_Region4Gate1_B",
+      "reverse_npc_key": "HS_Zone_Region4Gate1_A",
+      "from_zone_id": 11,
+      "to_zone_id": 4,
+      "source": [
+        762,
+        133,
+        237
+      ],
+      "arrival": [
+        771,
+        133,
+        254
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 760,
+        "XPos": 765,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 236,
+        "ZPos": 239
+      },
+      "arrival_pad_bounds": [
+        768,
+        251,
+        774,
+        257
+      ]
+    },
+    {
+      "id": "Region4Gate2_A",
+      "pair_id": "Region4Gate2",
+      "npc_key": "HS_Zone_Region4Gate2_A",
+      "reverse_npc_key": "HS_Zone_Region4Gate2_B",
+      "from_zone_id": 4,
+      "to_zone_id": 11,
+      "source": [
+        758,
+        133,
+        318
+      ],
+      "arrival": [
+        722,
+        133,
+        316
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 756,
+        "XPos": 761,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 317,
+        "ZPos": 320
+      },
+      "arrival_pad_bounds": [
+        719,
+        313,
+        725,
+        319
+      ]
+    },
+    {
+      "id": "Region4Gate2_B",
+      "pair_id": "Region4Gate2",
+      "npc_key": "HS_Zone_Region4Gate2_B",
+      "reverse_npc_key": "HS_Zone_Region4Gate2_A",
+      "from_zone_id": 11,
+      "to_zone_id": 4,
+      "source": [
+        732,
+        133,
+        316
+      ],
+      "arrival": [
+        748,
+        133,
+        318
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 730,
+        "XPos": 735,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 315,
+        "ZPos": 318
+      },
+      "arrival_pad_bounds": [
+        745,
+        315,
+        751,
+        321
+      ]
+    },
+    {
+      "id": "Region5Gate1_A",
+      "pair_id": "Region5Gate1",
+      "npc_key": "HS_Zone_Region5Gate1_A",
+      "reverse_npc_key": "HS_Zone_Region5Gate1_B",
+      "from_zone_id": 5,
+      "to_zone_id": 11,
+      "source": [
+        920,
+        133,
+        635
+      ],
+      "arrival": [
+        912,
+        133,
+        661
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 918,
+        "XPos": 923,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 634,
+        "ZPos": 637
+      },
+      "arrival_pad_bounds": [
+        909,
+        658,
+        915,
+        664
+      ]
+    },
+    {
+      "id": "Region5Gate1_B",
+      "pair_id": "Region5Gate1",
+      "npc_key": "HS_Zone_Region5Gate1_B",
+      "reverse_npc_key": "HS_Zone_Region5Gate1_A",
+      "from_zone_id": 11,
+      "to_zone_id": 5,
+      "source": [
+        922,
+        133,
+        661
+      ],
+      "arrival": [
+        910,
+        133,
+        635
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 920,
+        "XPos": 925,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 660,
+        "ZPos": 663
+      },
+      "arrival_pad_bounds": [
+        907,
+        632,
+        913,
+        638
+      ]
+    },
+    {
+      "id": "Region5Gate2_A",
+      "pair_id": "Region5Gate2",
+      "npc_key": "HS_Zone_Region5Gate2_A",
+      "reverse_npc_key": "HS_Zone_Region5Gate2_B",
+      "from_zone_id": 5,
+      "to_zone_id": 11,
+      "source": [
+        871,
+        133,
+        555
+      ],
+      "arrival": [
+        868,
+        133,
+        530
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 869,
+        "XPos": 874,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 554,
+        "ZPos": 557
+      },
+      "arrival_pad_bounds": [
+        865,
+        527,
+        871,
+        533
+      ]
+    },
+    {
+      "id": "Region5Gate2_B",
+      "pair_id": "Region5Gate2",
+      "npc_key": "HS_Zone_Region5Gate2_B",
+      "reverse_npc_key": "HS_Zone_Region5Gate2_A",
+      "from_zone_id": 11,
+      "to_zone_id": 5,
+      "source": [
+        878,
+        133,
+        530
+      ],
+      "arrival": [
+        861,
+        133,
+        555
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 876,
+        "XPos": 881,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 529,
+        "ZPos": 532
+      },
+      "arrival_pad_bounds": [
+        858,
+        552,
+        864,
+        558
+      ]
+    },
+    {
+      "id": "Region6Gate1_A",
+      "pair_id": "Region6Gate1",
+      "npc_key": "HS_Zone_Region6Gate1_A",
+      "reverse_npc_key": "HS_Zone_Region6Gate1_B",
+      "from_zone_id": 6,
+      "to_zone_id": 12,
+      "source": [
+        742,
+        133,
+        821
+      ],
+      "arrival": [
+        706,
+        133,
+        819
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 740,
+        "XPos": 745,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 820,
+        "ZPos": 823
+      },
+      "arrival_pad_bounds": [
+        703,
+        816,
+        709,
+        822
+      ]
+    },
+    {
+      "id": "Region6Gate1_B",
+      "pair_id": "Region6Gate1",
+      "npc_key": "HS_Zone_Region6Gate1_B",
+      "reverse_npc_key": "HS_Zone_Region6Gate1_A",
+      "from_zone_id": 12,
+      "to_zone_id": 6,
+      "source": [
+        716,
+        133,
+        819
+      ],
+      "arrival": [
+        732,
+        133,
+        821
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 714,
+        "XPos": 719,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 818,
+        "ZPos": 821
+      },
+      "arrival_pad_bounds": [
+        729,
+        818,
+        735,
+        824
+      ]
+    },
+    {
+      "id": "Region6Gate2_A",
+      "pair_id": "Region6Gate2",
+      "npc_key": "HS_Zone_Region6Gate2_A",
+      "reverse_npc_key": "HS_Zone_Region6Gate2_B",
+      "from_zone_id": 6,
+      "to_zone_id": 12,
+      "source": [
+        849,
+        133,
+        796
+      ],
+      "arrival": [
+        854,
+        133,
+        775
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 847,
+        "XPos": 852,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 795,
+        "ZPos": 798
+      },
+      "arrival_pad_bounds": [
+        851,
+        772,
+        857,
+        778
+      ]
+    },
+    {
+      "id": "Region6Gate2_B",
+      "pair_id": "Region6Gate2",
+      "npc_key": "HS_Zone_Region6Gate2_B",
+      "reverse_npc_key": "HS_Zone_Region6Gate2_A",
+      "from_zone_id": 12,
+      "to_zone_id": 6,
+      "source": [
+        864,
+        133,
+        775
+      ],
+      "arrival": [
+        839,
+        133,
+        796
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 862,
+        "XPos": 867,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 774,
+        "ZPos": 777
+      },
+      "arrival_pad_bounds": [
+        836,
+        793,
+        842,
+        799
+      ]
+    },
+    {
+      "id": "Region7Gate1_A",
+      "pair_id": "Region7Gate1",
+      "npc_key": "HS_Zone_Region7Gate1_A",
+      "reverse_npc_key": "HS_Zone_Region7Gate1_B",
+      "from_zone_id": 7,
+      "to_zone_id": 12,
+      "source": [
+        498,
+        133,
+        936
+      ],
+      "arrival": [
+        507,
+        133,
+        953
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 496,
+        "XPos": 501,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 935,
+        "ZPos": 938
+      },
+      "arrival_pad_bounds": [
+        504,
+        950,
+        510,
+        956
+      ]
+    },
+    {
+      "id": "Region7Gate1_B",
+      "pair_id": "Region7Gate1",
+      "npc_key": "HS_Zone_Region7Gate1_B",
+      "reverse_npc_key": "HS_Zone_Region7Gate1_A",
+      "from_zone_id": 12,
+      "to_zone_id": 7,
+      "source": [
+        517,
+        133,
+        953
+      ],
+      "arrival": [
+        498,
+        133,
+        926
+      ],
+      "facing": 2,
+      "trigger_bounds": {
+        "XNeg": 515,
+        "XPos": 520,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 952,
+        "ZPos": 955
+      },
+      "arrival_pad_bounds": [
+        495,
+        923,
+        501,
+        929
+      ]
+    },
+    {
+      "id": "Region7Gate2_A",
+      "pair_id": "Region7Gate2",
+      "npc_key": "HS_Zone_Region7Gate2_A",
+      "reverse_npc_key": "HS_Zone_Region7Gate2_B",
+      "from_zone_id": 7,
+      "to_zone_id": 12,
+      "source": [
+        549,
+        133,
+        812
+      ],
+      "arrival": [
+        565,
+        133,
+        812
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 547,
+        "XPos": 552,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 811,
+        "ZPos": 814
+      },
+      "arrival_pad_bounds": [
+        562,
+        809,
+        568,
+        815
+      ]
+    },
+    {
+      "id": "Region7Gate2_B",
+      "pair_id": "Region7Gate2",
+      "npc_key": "HS_Zone_Region7Gate2_B",
+      "reverse_npc_key": "HS_Zone_Region7Gate2_A",
+      "from_zone_id": 12,
+      "to_zone_id": 7,
+      "source": [
+        575,
+        133,
+        812
+      ],
+      "arrival": [
+        539,
+        133,
+        812
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 573,
+        "XPos": 578,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 811,
+        "ZPos": 814
+      },
+      "arrival_pad_bounds": [
+        536,
+        809,
+        542,
+        815
+      ]
+    },
+    {
+      "id": "Region8Gate1_A",
+      "pair_id": "Region8Gate1",
+      "npc_key": "HS_Zone_Region8Gate1_A",
+      "reverse_npc_key": "HS_Zone_Region8Gate1_B",
+      "from_zone_id": 8,
+      "to_zone_id": 13,
+      "source": [
+        244,
+        133,
+        842
+      ],
+      "arrival": [
+        245,
+        133,
+        865
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 242,
+        "XPos": 247,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 841,
+        "ZPos": 844
+      },
+      "arrival_pad_bounds": [
+        242,
+        862,
+        248,
+        868
+      ]
+    },
+    {
+      "id": "Region8Gate1_B",
+      "pair_id": "Region8Gate1",
+      "npc_key": "HS_Zone_Region8Gate1_B",
+      "reverse_npc_key": "HS_Zone_Region8Gate1_A",
+      "from_zone_id": 13,
+      "to_zone_id": 8,
+      "source": [
+        255,
+        133,
+        865
+      ],
+      "arrival": [
+        234,
+        133,
+        842
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 253,
+        "XPos": 258,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 864,
+        "ZPos": 867
+      },
+      "arrival_pad_bounds": [
+        231,
+        839,
+        237,
+        845
+      ]
+    },
+    {
+      "id": "Region8Gate2_A",
+      "pair_id": "Region8Gate2",
+      "npc_key": "HS_Zone_Region8Gate2_A",
+      "reverse_npc_key": "HS_Zone_Region8Gate2_B",
+      "from_zone_id": 8,
+      "to_zone_id": 13,
+      "source": [
+        238,
+        133,
+        744
+      ],
+      "arrival": [
+        252,
+        133,
+        726
+      ],
+      "facing": 3,
+      "trigger_bounds": {
+        "XNeg": 236,
+        "XPos": 241,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 743,
+        "ZPos": 746
+      },
+      "arrival_pad_bounds": [
+        249,
+        723,
+        255,
+        729
+      ]
+    },
+    {
+      "id": "Region8Gate2_B",
+      "pair_id": "Region8Gate2",
+      "npc_key": "HS_Zone_Region8Gate2_B",
+      "reverse_npc_key": "HS_Zone_Region8Gate2_A",
+      "from_zone_id": 13,
+      "to_zone_id": 8,
+      "source": [
+        238,
+        133,
+        718
+      ],
+      "arrival": [
+        238,
+        133,
+        734
+      ],
+      "facing": 2,
+      "trigger_bounds": {
+        "XNeg": 236,
+        "XPos": 241,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 717,
+        "ZPos": 720
+      },
+      "arrival_pad_bounds": [
+        235,
+        731,
+        241,
+        737
+      ]
+    },
+    {
+      "id": "Region9Gate1_A",
+      "pair_id": "Region9Gate1",
+      "npc_key": "HS_Zone_Region9Gate1_A",
+      "reverse_npc_key": "HS_Zone_Region9Gate1_B",
+      "from_zone_id": 9,
+      "to_zone_id": 13,
+      "source": [
+        229,
+        133,
+        509
+      ],
+      "arrival": [
+        225,
+        133,
+        484
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 227,
+        "XPos": 232,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 508,
+        "ZPos": 511
+      },
+      "arrival_pad_bounds": [
+        222,
+        481,
+        228,
+        487
+      ]
+    },
+    {
+      "id": "Region9Gate1_B",
+      "pair_id": "Region9Gate1",
+      "npc_key": "HS_Zone_Region9Gate1_B",
+      "reverse_npc_key": "HS_Zone_Region9Gate1_A",
+      "from_zone_id": 13,
+      "to_zone_id": 9,
+      "source": [
+        235,
+        133,
+        484
+      ],
+      "arrival": [
+        229,
+        133,
+        499
+      ],
+      "facing": 2,
+      "trigger_bounds": {
+        "XNeg": 233,
+        "XPos": 238,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 483,
+        "ZPos": 486
+      },
+      "arrival_pad_bounds": [
+        226,
+        496,
+        232,
+        502
+      ]
+    },
+    {
+      "id": "Region9Gate2_A",
+      "pair_id": "Region9Gate2",
+      "npc_key": "HS_Zone_Region9Gate2_A",
+      "reverse_npc_key": "HS_Zone_Region9Gate2_B",
+      "from_zone_id": 9,
+      "to_zone_id": 13,
+      "source": [
+        129,
+        133,
+        576
+      ],
+      "arrival": [
+        112,
+        133,
+        601
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 127,
+        "XPos": 132,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 575,
+        "ZPos": 578
+      },
+      "arrival_pad_bounds": [
+        109,
+        598,
+        115,
+        604
+      ]
+    },
+    {
+      "id": "Region9Gate2_B",
+      "pair_id": "Region9Gate2",
+      "npc_key": "HS_Zone_Region9Gate2_B",
+      "reverse_npc_key": "HS_Zone_Region9Gate2_A",
+      "from_zone_id": 13,
+      "to_zone_id": 9,
+      "source": [
+        122,
+        133,
+        601
+      ],
+      "arrival": [
+        119,
+        133,
+        576
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 120,
+        "XPos": 125,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 600,
+        "ZPos": 603
+      },
+      "arrival_pad_bounds": [
+        116,
+        573,
+        122,
+        579
+      ]
+    },
+    {
+      "id": "RingNE_A",
+      "pair_id": "RingNE",
+      "npc_key": "HS_Zone_RingNE_A",
+      "reverse_npc_key": "HS_Zone_RingNE_B",
+      "from_zone_id": 10,
+      "to_zone_id": 11,
+      "source": [
+        625,
+        133,
+        400
+      ],
+      "arrival": [
+        645,
+        133,
+        400
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 623,
+        "XPos": 628,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 399,
+        "ZPos": 402
+      },
+      "arrival_pad_bounds": [
+        642,
+        397,
+        648,
+        403
+      ]
+    },
+    {
+      "id": "RingNE_B",
+      "pair_id": "RingNE",
+      "npc_key": "HS_Zone_RingNE_B",
+      "reverse_npc_key": "HS_Zone_RingNE_A",
+      "from_zone_id": 11,
+      "to_zone_id": 10,
+      "source": [
+        655,
+        133,
+        400
+      ],
+      "arrival": [
+        615,
+        133,
+        400
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 653,
+        "XPos": 658,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 399,
+        "ZPos": 402
+      },
+      "arrival_pad_bounds": [
+        612,
+        397,
+        618,
+        403
+      ]
+    },
+    {
+      "id": "RingES_A",
+      "pair_id": "RingES",
+      "npc_key": "HS_Zone_RingES_A",
+      "reverse_npc_key": "HS_Zone_RingES_B",
+      "from_zone_id": 11,
+      "to_zone_id": 12,
+      "source": [
+        650,
+        133,
+        590
+      ],
+      "arrival": [
+        650,
+        133,
+        631
+      ],
+      "facing": 5,
+      "trigger_bounds": {
+        "XNeg": 648,
+        "XPos": 653,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 589,
+        "ZPos": 592
+      },
+      "arrival_pad_bounds": [
+        647,
+        628,
+        653,
+        634
+      ]
+    },
+    {
+      "id": "RingES_B",
+      "pair_id": "RingES",
+      "npc_key": "HS_Zone_RingES_B",
+      "reverse_npc_key": "HS_Zone_RingES_A",
+      "from_zone_id": 12,
+      "to_zone_id": 11,
+      "source": [
+        650,
+        133,
+        621
+      ],
+      "arrival": [
+        640,
+        133,
+        590
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 648,
+        "XPos": 653,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 620,
+        "ZPos": 623
+      },
+      "arrival_pad_bounds": [
+        637,
+        587,
+        643,
+        593
+      ]
+    },
+    {
+      "id": "RingSW_A",
+      "pair_id": "RingSW",
+      "npc_key": "HS_Zone_RingSW_A",
+      "reverse_npc_key": "HS_Zone_RingSW_B",
+      "from_zone_id": 12,
+      "to_zone_id": 13,
+      "source": [
+        491,
+        133,
+        691
+      ],
+      "arrival": [
+        450,
+        133,
+        691
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 489,
+        "XPos": 494,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 690,
+        "ZPos": 693
+      },
+      "arrival_pad_bounds": [
+        447,
+        688,
+        453,
+        694
+      ]
+    },
+    {
+      "id": "RingSW_B",
+      "pair_id": "RingSW",
+      "npc_key": "HS_Zone_RingSW_B",
+      "reverse_npc_key": "HS_Zone_RingSW_A",
+      "from_zone_id": 13,
+      "to_zone_id": 12,
+      "source": [
+        460,
+        133,
+        691
+      ],
+      "arrival": [
+        501,
+        133,
+        693
+      ],
+      "facing": 3,
+      "trigger_bounds": {
+        "XNeg": 458,
+        "XPos": 463,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 690,
+        "ZPos": 693
+      },
+      "arrival_pad_bounds": [
+        498,
+        690,
+        504,
+        696
+      ]
+    },
+    {
+      "id": "RingWN_A",
+      "pair_id": "RingWN",
+      "npc_key": "HS_Zone_RingWN_A",
+      "reverse_npc_key": "HS_Zone_RingWN_B",
+      "from_zone_id": 13,
+      "to_zone_id": 10,
+      "source": [
+        393,
+        133,
+        494
+      ],
+      "arrival": [
+        415,
+        133,
+        462
+      ],
+      "facing": 5,
+      "trigger_bounds": {
+        "XNeg": 391,
+        "XPos": 396,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 493,
+        "ZPos": 496
+      },
+      "arrival_pad_bounds": [
+        412,
+        459,
+        418,
+        465
+      ]
+    },
+    {
+      "id": "RingWN_B",
+      "pair_id": "RingWN",
+      "npc_key": "HS_Zone_RingWN_B",
+      "reverse_npc_key": "HS_Zone_RingWN_A",
+      "from_zone_id": 10,
+      "to_zone_id": 13,
+      "source": [
+        409,
+        133,
+        452
+      ],
+      "arrival": [
+        415,
+        133,
+        488
+      ],
+      "facing": 3,
+      "trigger_bounds": {
+        "XNeg": 407,
+        "XPos": 412,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 451,
+        "ZPos": 454
+      },
+      "arrival_pad_bounds": [
+        412,
+        485,
+        418,
+        491
+      ]
+    },
+    {
+      "id": "LanternWest_A",
+      "pair_id": "LanternWest",
+      "npc_key": "HS_Zone_LanternWest_A",
+      "reverse_npc_key": "HS_Zone_LanternWest_B",
+      "from_zone_id": 1,
+      "to_zone_id": 13,
+      "source": [
+        354,
+        133,
+        580
+      ],
+      "arrival": [
+        320,
+        133,
+        612
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 352,
+        "XPos": 357,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 579,
+        "ZPos": 582
+      },
+      "arrival_pad_bounds": [
+        317,
+        609,
+        323,
+        615
+      ]
+    },
+    {
+      "id": "LanternWest_B",
+      "pair_id": "LanternWest",
+      "npc_key": "HS_Zone_LanternWest_B",
+      "reverse_npc_key": "HS_Zone_LanternWest_A",
+      "from_zone_id": 13,
+      "to_zone_id": 1,
+      "source": [
+        330,
+        133,
+        612
+      ],
+      "arrival": [
+        354,
+        133,
+        570
+      ],
+      "facing": 2,
+      "trigger_bounds": {
+        "XNeg": 328,
+        "XPos": 333,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 611,
+        "ZPos": 614
+      },
+      "arrival_pad_bounds": [
+        351,
+        567,
+        357,
+        573
+      ]
+    },
+    {
+      "id": "LanternGaia_A",
+      "pair_id": "LanternGaia",
+      "npc_key": "HS_Zone_LanternGaia_A",
+      "reverse_npc_key": "HS_Zone_LanternGaia_B",
+      "from_zone_id": 1,
+      "to_zone_id": 0,
+      "source": [
+        440,
+        133,
+        580
+      ],
+      "arrival": [
+        448,
+        133,
+        546
+      ],
+      "facing": 2,
+      "trigger_bounds": {
+        "XNeg": 438,
+        "XPos": 443,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 579,
+        "ZPos": 582
+      },
+      "arrival_pad_bounds": [
+        445,
+        543,
+        451,
+        549
+      ]
+    },
+    {
+      "id": "LanternGaia_B",
+      "pair_id": "LanternGaia",
+      "npc_key": "HS_Zone_LanternGaia_B",
+      "reverse_npc_key": "HS_Zone_LanternGaia_A",
+      "from_zone_id": 0,
+      "to_zone_id": 1,
+      "source": [
+        448,
+        133,
+        556
+      ],
+      "arrival": [
+        430,
+        133,
+        580
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 446,
+        "XPos": 451,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 555,
+        "ZPos": 558
+      },
+      "arrival_pad_bounds": [
+        427,
+        577,
+        433,
+        583
+      ]
+    },
+    {
+      "id": "CastleNorth_A",
+      "pair_id": "CastleNorth",
+      "npc_key": "HS_Zone_CastleNorth_A",
+      "reverse_npc_key": "HS_Zone_CastleNorth_B",
+      "from_zone_id": 14,
+      "to_zone_id": 10,
+      "source": [
+        545,
+        133,
+        416
+      ],
+      "arrival": [
+        530,
+        133,
+        450
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 543,
+        "XPos": 548,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 415,
+        "ZPos": 418
+      },
+      "arrival_pad_bounds": [
+        527,
+        447,
+        533,
+        453
+      ]
+    },
+    {
+      "id": "CastleNorth_B",
+      "pair_id": "CastleNorth",
+      "npc_key": "HS_Zone_CastleNorth_B",
+      "reverse_npc_key": "HS_Zone_CastleNorth_A",
+      "from_zone_id": 10,
+      "to_zone_id": 14,
+      "source": [
+        540,
+        133,
+        450
+      ],
+      "arrival": [
+        535,
+        133,
+        416
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 538,
+        "XPos": 543,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 449,
+        "ZPos": 452
+      },
+      "arrival_pad_bounds": [
+        532,
+        413,
+        538,
+        419
+      ]
+    },
+    {
+      "id": "CastleEast_A",
+      "pair_id": "CastleEast",
+      "npc_key": "HS_Zone_CastleEast_A",
+      "reverse_npc_key": "HS_Zone_CastleEast_B",
+      "from_zone_id": 14,
+      "to_zone_id": 11,
+      "source": [
+        507,
+        133,
+        416
+      ],
+      "arrival": [
+        640,
+        133,
+        440
+      ],
+      "facing": 0,
+      "trigger_bounds": {
+        "XNeg": 505,
+        "XPos": 510,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 415,
+        "ZPos": 418
+      },
+      "arrival_pad_bounds": [
+        637,
+        437,
+        643,
+        443
+      ]
+    },
+    {
+      "id": "CastleEast_B",
+      "pair_id": "CastleEast",
+      "npc_key": "HS_Zone_CastleEast_B",
+      "reverse_npc_key": "HS_Zone_CastleEast_A",
+      "from_zone_id": 11,
+      "to_zone_id": 14,
+      "source": [
+        650,
+        133,
+        440
+      ],
+      "arrival": [
+        517,
+        133,
+        416
+      ],
+      "facing": 3,
+      "trigger_bounds": {
+        "XNeg": 648,
+        "XPos": 653,
+        "YNeg": 132.75,
+        "YPos": 136,
+        "ZNeg": 439,
+        "ZPos": 442
+      },
+      "arrival_pad_bounds": [
+        514,
+        413,
+        520,
+        419
+      ]
+    }
+  ],
+  "transition": {
+    "fade_out_ticks": 12,
+    "black_ticks": 1,
+    "fade_in_ticks": 12,
+    "cooldown_ticks": 120,
+    "arrival_grace_ticks": 120,
+    "arrival_grace_marker": "HS_ZoneArrivalGrace",
+    "road_mode": "continuous_mask"
+  },
+  "facing_semantics": "Actual nativeCommon.Dir:West0,North2,East3,South5; vertical1/4are forbidden."
+}

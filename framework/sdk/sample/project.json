@@ -1,0 +1,20 @@
+{
+  "campaignId": "1d48b0c9-10a1-4e26-9902-03d88a2c6a7d",
+  "packageType": "plugin",
+  "title": "Hello Framework",
+  "version": "1.0.0",
+  "sequence": 1,
+  "baseFiles": [],
+  "dependencies": [],
+  "conflicts": [],
+  "supportedCampaigns": [],
+  "entryAssembly": "Plugins/1d48b0c9-10a1-4e26-9902-03d88a2c6a7d/HelloMod.dll",
+  "entryType": "ExampleHello.HelloMod",
+  "outputs": [
+    {
+      "path": "Plugins/1d48b0c9-10a1-4e26-9902-03d88a2c6a7d/HelloMod.dll",
+      "file": "build/HelloMod.dll",
+      "kind": "file"
+    }
+  ]
+}

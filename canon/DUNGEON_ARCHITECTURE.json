@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "author": "By RetchERezzed",
+  "regions": [
+    {
+      "region": "Thornwake",
+      "grammar": 0,
+      "signature": "A root-supported underground nursery: unequal branching side lobes and thick rear root knuckles.",
+      "materials": [
+        29,
+        49,
+        119,
+        201
+      ],
+      "role_fixtures": [
+        "one deep root recess",
+        "paired root sockets at rear corners",
+        "two offset 3x2 seed benches",
+        "three recessed trunk-framed record slots",
+        "one broad empty moss bay",
+        "three uneven root lobes",
+        "dry wheel socket scenery",
+        "one deep canopy-wall hollow",
+        "paired memorial seed niches",
+        "side roots turn back toward entry",
+        "low seed shelf beside preserved camp",
+        "three-root crown behind existing boss"
+      ]
+    },
+    {
+      "region": "Glasswind",
+      "grammar": 1,
+      "signature": "A wind-cut watch complex: long horizontal slot bays, staggered stone fins and an exposed-looking broad central gallery.",
+      "materials": [
+        24,
+        119,
+        215
+      ],
+      "role_fixtures": [
+        "asymmetric windbreak wall",
+        "two unequal stone fin pairs",
+        "long low kitewright work shelf",
+        "recessed bearing-table slots",
+        "single sheltered leeward recess",
+        "compass-court side slots",
+        "dry tarn floor outline inside side pocket",
+        "long horizon slot and two stone teeth",
+        "horizontal weather-register recess",
+        "staggered return-wall fins",
+        "empty leeward camp apron",
+        "split rear horizon wall"
+      ]
+    },
+    {
+      "region": "Astravale",
+      "grammar": 2,
+      "signature": "An observatory cloister: offset crescent apses, nested rear alcoves and paired observation pylons.",
+      "materials": [
+        28,
+        129,
+        119,
+        204
+      ],
+      "role_fixtures": [
+        "offset moon apse",
+        "two unequal meridian wall slots",
+        "side lens socket and low shelf",
+        "nested chart niches",
+        "open dark-sky recess",
+        "paired offset apses",
+        "dry reflector socket in rear bay",
+        "single deep horizon apse",
+        "three star-record recesses",
+        "half-apse points to return exit",
+        "one low alignment bench beside camp",
+        "open-center rear half-orrery"
+      ]
+    },
+    {
+      "region": "Bellsunder",
+      "grammar": 3,
+      "signature": "A silent chapel complex: broad transept bays, buttressed choir walls and recessed organ-pipe profiles.",
+      "materials": [
+        143,
+        122,
+        193,
+        168,
+        215
+      ],
+      "role_fixtures": [
+        "single choir recess",
+        "paired shallow transepts",
+        "three bell-mould sockets in side wall",
+        "recessed choir-register shelves",
+        "single empty side chapel",
+        "broad two-sided transepts",
+        "dry side-font socket",
+        "rear listening recess",
+        "paired name niches with low sills",
+        "return-side buttress rhythm",
+        "low processional bench beside camp",
+        "five-column rear choir wall"
+      ]
+    },
+    {
+      "region": "Sunchasm",
+      "grammar": 4,
+      "signature": "An excavated caravan shrine: unequal stepped stone portals, thick wall masses and broad dry cistern recesses.",
+      "materials": [
+        126,
+        129,
+        2,
+        119,
+        202
+      ],
+      "role_fixtures": [
+        "one unequal stepped shrine face",
+        "two broad low caravan sills",
+        "offset menders work alcove",
+        "three route-register pockets",
+        "deep empty shade recess",
+        "unequal shrine-wall shoulders",
+        "wide dry cistern recess",
+        "one rear cairn mass outside core",
+        "paired travellers-name niches",
+        "stepped wall face aligns return opening",
+        "low caravan shelf beside camp",
+        "asymmetric monumental shrine face"
+      ]
+    },
+    {
+      "region": "Emberfall",
+      "grammar": 5,
+      "signature": "A cold industrial forge: angular service bays, riveted massing and grounded pipe machinery.",
+      "materials": [
+        34,
+        28,
+        129,
+        193,
+        156,
+        202
+      ],
+      "role_fixtures": [
+        "riveted machine recess",
+        "two offset grounded pipe risers",
+        "two unequal cold forge sockets",
+        "recessed makers-register slots",
+        "empty quench-side rest bay",
+        "square machine shoulders outside core",
+        "wide dry quench recess",
+        "rear survey slot between pipe masses",
+        "paired maker-name wall plaques",
+        "angular return-side service notch",
+        "low cold crucible beside camp",
+        "asymmetric rear furnace wall"
+      ]
+    },
+    {
+      "region": "Gloamfen",
+      "grammar": 6,
+      "signature": "A willow-root ferry hollow: unequal rounded lobes around a broad dry floor, with low bank edges and root stubs.",
+      "materials": [
+        119,
+        49,
+        143,
+        156,
+        208
+      ],
+      "role_fixtures": [
+        "unequal root-lobe mouth",
+        "two rounded willow wall pockets",
+        "low lantern-work shelf",
+        "three flood-register wall hollows",
+        "wide empty sheltered bank",
+        "three unequal lobed side hollows",
+        "dry basin lobe with low bank",
+        "one deep watch-bank recess",
+        "paired hour-record niches",
+        "grounded ferry ribs in side lobe",
+        "low bank beside preserved camp",
+        "three unequal willow-root shoulders"
+      ]
+    },
+    {
+      "region": "Duskwater",
+      "grammar": 7,
+      "signature": "An underground quay: a one-sided comb of dry dock recesses, grounded boat ribs and a strong continuous promenade.",
+      "materials": [
+        122,
+        119,
+        49,
+        242,
+        195,
+        204
+      ],
+      "role_fixtures": [
+        "single dry harbor mouth",
+        "two rear quay abutments",
+        "low netmender shelf in slip",
+        "three tide-register docking niches",
+        "wide open leeward bay",
+        "three-finger dry dock comb",
+        "dry tidewell recess with two teeth",
+        "one deep lookout slip",
+        "grounded hull ribs in side dock",
+        "continuous promenade with low side ribs",
+        "low lantern jetty beside preserved camp",
+        "broad open-center harbor head"
+      ]
+    }
+  ]
+}

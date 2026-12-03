@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "total_seconds": 65,
+  "voice_source": "canon/PROLOGUE.json",
+  "music_source": "assets/ending/audio/ending-score.mp3",
+  "music_sha256": "a980c8ad7f113f59254c4b877336d91bbaa23f523c2c41a4ec5b0c794f861e71",
+  "output": "assets/ending/voice/ending-narrated.mp3",
+  "duck_db": 6,
+  "lines": [
+    {"key":"restoration","text":"The names came back. So did the stories. We could remember those we’d lost, and begin to live again.","start_seconds":8.6,"max_seconds":11.8,"panel_start_seconds":8,"panel_end_seconds":21,"seed":2026120201},
+    {"key":"nan-homecoming","text":"You heard a little girl’s prayer. Now, after everything you’ve carried… come inside, my dear. You’re home.","start_seconds":34.6,"max_seconds":13,"panel_start_seconds":34,"panel_end_seconds":49,"seed":2026120202}
+  ]
+}

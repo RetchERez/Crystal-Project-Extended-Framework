@@ -1,0 +1,218 @@
+[
+  {
+    "cast_index": 1,
+    "job": "Hunter",
+    "name": "Kael",
+    "realm": "Thornwake",
+    "title": "Pathfinder Of The Green Border",
+    "job_id": 7,
+    "gender_id": 0
+  },
+  {
+    "cast_index": 2,
+    "job": "Beastmaster",
+    "name": "Mira",
+    "realm": "Thornwake",
+    "title": "Keeper Of Unlikely Friends",
+    "job_id": 23,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 3,
+    "job": "Shaman",
+    "name": "Orren",
+    "realm": "Thornwake",
+    "title": "Listener To The Roots",
+    "job_id": 8,
+    "gender_id": 0
+  },
+  {
+    "cast_index": 4,
+    "job": "Fencer",
+    "name": "Seren",
+    "realm": "Glasswind",
+    "title": "The Unfinished Duel",
+    "job_id": 1,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 5,
+    "job": "Monk",
+    "name": "Tovan",
+    "realm": "Glasswind",
+    "title": "The Laughing Ascetic",
+    "job_id": 5,
+    "gender_id": 0
+  },
+  {
+    "cast_index": 6,
+    "job": "Valkyrie",
+    "name": "Elowen",
+    "realm": "Glasswind",
+    "title": "The Skybound Oath",
+    "job_id": 15,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 7,
+    "job": "Rogue",
+    "name": "Finn",
+    "realm": "Duskwater",
+    "title": "An Honest Smuggler",
+    "job_id": 2,
+    "gender_id": 0
+  },
+  {
+    "cast_index": 8,
+    "job": "Nomad",
+    "name": "Saela",
+    "realm": "Duskwater",
+    "title": "The Wayfinder Without A Map",
+    "job_id": 12,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 9,
+    "job": "Warlock",
+    "name": "Vesper",
+    "realm": "Duskwater",
+    "title": "Debtor To The Deep",
+    "job_id": 14,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 10,
+    "job": "Warrior",
+    "name": "Brann",
+    "realm": "Emberfall",
+    "title": "Captain Without A Banner",
+    "job_id": 0,
+    "gender_id": 0
+  },
+  {
+    "cast_index": 11,
+    "job": "Samurai",
+    "name": "Ren",
+    "realm": "Emberfall",
+    "title": "The Blade That Waited",
+    "job_id": 20,
+    "gender_id": 0
+  },
+  {
+    "cast_index": 12,
+    "job": "Aegis",
+    "name": "Dara",
+    "realm": "Emberfall",
+    "title": "The Unbroken Shield",
+    "job_id": 10,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 13,
+    "job": "Wizard",
+    "name": "Lysandra",
+    "realm": "Astravale",
+    "title": "Astronomer Of False Dawn",
+    "job_id": 3,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 14,
+    "job": "Summoner",
+    "name": "Auri",
+    "realm": "Astravale",
+    "title": "Friend Of The Unseen",
+    "job_id": 21,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 15,
+    "job": "Scholar",
+    "name": "Ilyra",
+    "realm": "Astravale",
+    "title": "Keeper Of Impossible Records",
+    "job_id": 13,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 16,
+    "job": "Reaper",
+    "name": "Selene",
+    "realm": "Gloamfen",
+    "title": "A Friend To The Departed",
+    "job_id": 6,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 17,
+    "job": "Assassin",
+    "name": "Kerris",
+    "realm": "Gloamfen",
+    "title": "Knife In The Lamplight",
+    "job_id": 19,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 18,
+    "job": "Weaver",
+    "name": "Eira",
+    "realm": "Gloamfen",
+    "title": "Mender Of Unlived Days",
+    "job_id": 16,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 19,
+    "job": "Dervish",
+    "name": "Zahra",
+    "realm": "Sunchasm",
+    "title": "Keeper Of Oasis Winds",
+    "job_id": 11,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 20,
+    "job": "Chemist",
+    "name": "Petra",
+    "realm": "Sunchasm",
+    "title": "Alchemist Of The Last Spring",
+    "job_id": 17,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 21,
+    "job": "Mimic",
+    "name": "Rill",
+    "realm": "Sunchasm",
+    "title": "The Actor Without A Face",
+    "job_id": 22,
+    "gender_id": 0
+  },
+  {
+    "cast_index": 22,
+    "job": "Beatsmith",
+    "name": "Cato",
+    "realm": "Bellsunder",
+    "title": "Forger Of Songs",
+    "job_id": 9,
+    "gender_id": 0
+  },
+  {
+    "cast_index": 23,
+    "job": "Cleric",
+    "name": "Maris",
+    "realm": "Bellsunder",
+    "title": "Healer Of The Unheard",
+    "job_id": 4,
+    "gender_id": 1
+  },
+  {
+    "cast_index": 24,
+    "job": "Ninja",
+    "name": "Nyx",
+    "realm": "Bellsunder",
+    "title": "The Nameless Messenger",
+    "job_id": 18,
+    "gender_id": 1
+  }
+]

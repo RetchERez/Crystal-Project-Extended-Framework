@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "author": "By RetchERezzed",
+  "void_voxel_id": 249,
+  "damage_percent": 8,
+  "route_budget": {
+    "authored_routes": 35,
+    "routes_with_jumps": 7,
+    "ratio": 0.2,
+    "definition": "8 exploration loops +8 return shortcuts +16 main/secondary routes +3 formalcourses;4 loops contain one natural hop and3 formalcourses contain jumps. This is a route proportion, not a playtime or terrain-area claim."
+  },
+  "hops": [
+    {
+      "id": 100,
+      "region": "Thornwake",
+      "name": "Rootcut Ravine",
+      "route_kind": "loop",
+      "bounds_xz": [
+        234,
+        313,
+        249,
+        321
+      ],
+      "floor_y": 132,
+      "plane_y": 130,
+      "recovery_y": 130,
+      "platform_rectangles": [
+        [
+          243,
+          314,
+          249,
+          320
+        ],
+        [
+          234,
+          314,
+          240,
+          320
+        ]
+      ],
+      "gap_rect": [
+        241,
+        313,
+        242,
+        321
+      ],
+      "entry": [
+        246,
+        133,
+        317
+      ],
+      "takeoff": [
+        243,
+        133,
+        317
+      ],
+      "landing": [
+        240,
+        133,
+        317
+      ],
+      "exit": [
+        237,
+        133,
+        317
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "loop_gap_indices": [
+        58,
+        59
+      ]
+    },
+    {
+      "id": 101,
+      "region": "Bellsunder",
+      "name": "Splitbank Cleft",
+      "route_kind": "loop",
+      "bounds_xz": [
+        749,
+        676,
+        764,
+        684
+      ],
+      "floor_y": 132,
+      "plane_y": 130,
+      "recovery_y": 130,
+      "platform_rectangles": [
+        [
+          758,
+          677,
+          764,
+          683
+        ],
+        [
+          749,
+          677,
+          755,
+          683
+        ]
+      ],
+      "gap_rect": [
+        756,
+        676,
+        757,
+        684
+      ],
+      "entry": [
+        761,
+        133,
+        680
+      ],
+      "takeoff": [
+        758,
+        133,
+        680
+      ],
+      "landing": [
+        755,
+        133,
+        680
+      ],
+      "exit": [
+        752,
+        133,
+        680
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "loop_gap_indices": [
+        687,
+        688
+      ]
+    },
+    {
+      "id": 102,
+      "region": "Gloamfen",
+      "name": "Reedbank Cut",
+      "route_kind": "loop",
+      "bounds_xz": [
+        209,
+        727,
+        224,
+        735
+      ],
+      "floor_y": 132,
+      "plane_y": 130,
+      "recovery_y": 130,
+      "platform_rectangles": [
+        [
+          209,
+          728,
+          215,
+          734
+        ],
+        [
+          218,
+          728,
+          224,
+          734
+        ]
+      ],
+      "gap_rect": [
+        216,
+        727,
+        217,
+        735
+      ],
+      "entry": [
+        212,
+        133,
+        731
+      ],
+      "takeoff": [
+        215,
+        133,
+        731
+      ],
+      "landing": [
+        218,
+        133,
+        731
+      ],
+      "exit": [
+        221,
+        133,
+        731
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "loop_gap_indices": [
+        141,
+        142
+      ]
+    },
+    {
+      "id": 103,
+      "region": "Duskwater",
+      "name": "Saltwind Runoff",
+      "route_kind": "loop",
+      "bounds_xz": [
+        272,
+        573,
+        287,
+        581
+      ],
+      "floor_y": 132,
+      "plane_y": 130,
+      "recovery_y": 130,
+      "platform_rectangles": [
+        [
+          281,
+          574,
+          287,
+          580
+        ],
+        [
+          272,
+          574,
+          278,
+          580
+        ]
+      ],
+      "gap_rect": [
+        279,
+        573,
+        280,
+        581
+      ],
+      "entry": [
+        284,
+        133,
+        577
+      ],
+      "takeoff": [
+        281,
+        133,
+        577
+      ],
+      "landing": [
+        278,
+        133,
+        577
+      ],
+      "exit": [
+        275,
+        133,
+        577
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "loop_gap_indices": [
+        700,
+        701
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "Thornwake": {
+    "title":"A Door for Everyone","kind":"evidence","giver":"Mapkeeper Heska","giver_building":"The Pathkeepers' Rest","site":"The Deer King's Hollow","site_name":"Fallen Doorstone","site_role":"worker","gold":25,"supply":0,"count":1,
+    "offer":"Two neighbors each remember owning the little path at the Deer King's Hollow. Neither is lying; both remember their grandfather's fence. Follow the signed level road from Brackenmeet to the hollow. A fallen doorstone beside the public path has the old dedication cut into its face. Will you read it for me?",
+    "accepted":"Thank you. The Fallen Doorstone stands beside the marked walking path at the Deer King's Hollow. Come back to Mapkeeper Heska at the Pathkeepers' Rest in Brackenmeet after reading it.",
+    "declined":"That's all right. A path argument can wait until after lunch. The map will stay here.",
+    "evidence":"The stone reads: THIS WAY LEFT OPEN, FOR NEIGHBOR AND STRANGER. Two family marks share the bottom edge. You copy the words without moving the stone. Return to Mapkeeper Heska at the Pathkeepers' Rest in Brackenmeet.",
+    "report":"Both families gave the way together. I'll put both names on the map, and leave the path open. Neither grandfather needs to lose the argument.",
+    "completed":"The path is marked for everyone. I'm putting the quarrel in a drawer until someone needs a story over tea."
+  },
+  "Glasswind": {
+    "title":"The Flour Cart's Road","kind":"survey","giver":"Surveyor Neme","giver_building":"The Survey Room","site":"The Bluefeather Roost","site_name":"North Route Post","site_role":"guard","site2":"The Upside-Down Reservoir","site2_name":"Sheltered Route Post","site2_role":"worker","gold":35,"supply":0,"count":2,
+    "offer":"The flour cart needs a level road that stays broad enough for its wheels. Follow the signed walking tracks to the North Route Post at the Bluefeather Roost and the Sheltered Route Post at the Upside-Down Reservoir. Read both clearance plates, then help me choose a route. No high bridge is needed. Will you survey them?",
+    "accepted":"Read both posts from the level paths: Bluefeather Roost first or the Upside-Down Reservoir first. Then return to Surveyor Neme at the Survey Room in Bellstep Monastery.",
+    "declined":"Of course. The flour can wait on its shelf, though the baker will ask it why.",
+    "evidence":"NORTH ROUTE: level, narrow gate, exposed loading shelf. A cart's wheels fit, but its flour sacks have no sheltered unloading space. Read the other post at the Upside-Down Reservoir, then return to Surveyor Neme at the Survey Room in Bellstep.",
+    "evidence2":"SHELTERED ROUTE: level, broad gate, covered unloading bay. The posts mark a continuous walking road back to Bellstep. Read the other post at Bluefeather Roost if needed, then return to Surveyor Neme at the Survey Room.",
+    "prompt":"Which plate describes a route with room to unload flour under cover?",
+    "choices":["The sheltered reservoir road","The exposed north road"],
+    "report":"Covered bay, broad gate. That's a route the baker can use without sweeping half the delivery off the cliff. I'll mark it in ink.",
+    "retry":"The north plate gives us a narrow gate and an exposed shelf. Compare that with the covered unloading bay on the reservoir plate. You can choose again whenever you're ready.",
+    "completed":"The baker wants me to survey the route to his kitchen next. It is twelve steps. I may charge him in rolls."
+  },
+  "Astravale": {
+    "title":"Yesterday's Rain","kind":"comparison","giver":"Weather Clerk Junia","giver_building":"The Rain Ledger","site":"The Falling Archive","site_name":"Rain Gauge Plate","site_role":"scholar","site2":"The Dreamglass Basin","site2_name":"Basin Gauge","site2_role":"woman","gold":30,"supply":1,"count":1,
+    "offer":"My rain ledger says twelve cups yesterday. The gardeners say three. Take the signed walking road to the Rain Gauge Plate at the Falling Archive and the Basin Gauge at Dreamglass Basin. Read the units on both. Would you help me find the mistake before I order twelve cups' worth of watering cans?",
+    "accepted":"Read the two gauge labels, not the sky: Falling Archive and Dreamglass Basin. Return to Weather Clerk Junia at the Rain Ledger in Luminrest with both readings.",
+    "declined":"Fair enough. I'll keep the watering-can order under a very heavy paperweight.",
+    "evidence":"The Archive plate records TWELVE QUARTER-CUPS. Below it someone has scratched: FOUR QUARTERS MAKE ONE CUP. Return to Junia at the Rain Ledger in Luminrest after checking the Basin Gauge at Dreamglass Basin.",
+    "evidence2":"The Basin Gauge reads THREE WHOLE CUPS. Its label is clean and the jar is upright. Return to Junia at the Rain Ledger in Luminrest after checking the Rain Gauge Plate at the Falling Archive.",
+    "prompt":"How much rain should Junia enter in whole cups?",
+    "choices":["Three cups; the units agree","Twelve cups; copy the larger number"],
+    "report":"Three cups in both places. I copied the number and left its units behind. I'll correct the ledger and put the units at the top in larger writing.",
+    "retry":"Four quarter-cups make one whole cup. The archive's twelve quarters and the basin's three wholes should give the same total. We can work it out again.",
+    "completed":"Taben wrote CUPS on every page. He even labeled my tea. I have decided to deserve it."
+  },
+  "Bellsunder": {
+    "title":"A Bell Small Enough","kind":"repair","giver":"Tutor Relda","giver_building":"The Small Bell School","site":"Underbell Passage","site_name":"Practice Bell Bench","site_role":"artisan","gold":25,"supply":2,"count":1,
+    "offer":"Perlo's practice bell has a loose handle. The repairer left a short wedge and a long nail at the Practice Bell Bench in Underbell Passage, beside the signed level entrance. Would you secure the handle? Read the repair note first; nobody needs to ring the big bells.",
+    "accepted":"Take the level road to Underbell Passage and use the marked Practice Bell Bench. Its repair note says which fitting belongs in the handle. Return to Tutor Relda at the Small Bell School in Hymnfall.",
+    "declined":"Then we'll practice the lunch call with a spoon and a cup. Education has survived worse.",
+    "evidence":"The repair note reads: TAPERED SLOT, WOODEN WEDGE. NO NAIL THROUGH THE GRIP. A short wedge and a long nail lie on the bench.",
+    "prompt":"How will you secure the little bell's handle?","choices":["Press the wooden wedge into the slot","Try the long nail"],
+    "work_done":"The wedge seats firmly without splitting the grip. The little bell can be carried safely. Return to Tutor Relda at the Small Bell School in Hymnfall.",
+    "retry":"The nail will split this grip. You set it down before doing any damage. The note calls for the wooden wedge; you can try again.",
+    "report":"That fits his hand. He can call lunch without needing another child to help carry it. Here, the school keeps a small repair fund.",
+    "completed":"Perlo rang the lunch call six times. We are now learning the equally valuable skill of stopping."
+  },
+  "Sunchasm": {
+    "title":"Room for Lunch","kind":"delivery_choice","giver":"Cook Nasrin","giver_building":"The Cooljar House","site":"Cooljar Cellar","site_name":"Cellar Keeper Imra","site_role":"elder_woman","gold":30,"supply":0,"count":2,
+    "offer":"Lunch spoils while the roofers work. I've packed a sealed crock. Follow the signed level path to Cooljar Cellar, the broad cave entrance with the blue jar sign. Imra has two cool shelves and will let you pick a place. Would you carry it there?",
+    "accepted":"The sealed crock is wrapped for carrying. Take it to Cellar Keeper Imra inside Cooljar Cellar, down the walking ramp beneath the blue jar sign. Return to Cook Nasrin at the Cooljar House in Manywells afterward.",
+    "declined":"No trouble. It is still in the shade, and Isham will eventually remember he's hungry.",
+    "evidence":"Imra checks the crock's seal. 'We can keep it on the low shelf for the roofers to collect, or by my table and I'll take portions out. Both stay just as cool.'",
+    "prompt":"Where should Imra keep the roofers' lunch?","choices":["On the low collection shelf","By Imra's serving table"],
+    "work_done":"Imra sets the crock on the low shelf and ties a clear label to it. Return to Cook Nasrin at the Cooljar House in Manywells.",
+    "work_done2":"Imra sets the crock by her table and lays out clean bowls. Return to Cook Nasrin at the Cooljar House in Manywells.",
+    "report":"A cool lunch and nobody climbing down with a hot pan. That is an excellent day's work. Your pay is the same whichever shelf you chose.",
+    "completed":"The roofers returned every bowl. One came back washed. I have my suspicions about whose it was."
+  },
+  "Emberfall": {
+    "title":"The Last Pay Envelope","kind":"evidence_choice","giver":"Pay Clerk Teren","giver_building":"The Shift Office","site":"Sootfall Adit","site_name":"Pay Ledger Tin","site_role":"worker","gold":40,"supply":1,"count":1,
+    "offer":"A copied wage ledger was left in Sootfall Adit when the crew moved stores. The broad entrance has a red tin sign; the marked walking ramp goes to the dry shelf. I need the two names on the last page so their envelopes reach them. Would you copy the page? Leave the original dry.",
+    "accepted":"Read the Pay Ledger Tin on the dry shelf inside Sootfall Adit. Follow the red tin signs and the level walking ramp. Return to Pay Clerk Teren at the Shift Office in Cinderhold with the two names.",
+    "declined":"All right. The envelopes stay sealed here. Nobody loses their wages because an errand takes a day.",
+    "evidence":"The tin contains a dry ledger. The final page reads: VESSA AND ORLO, TWO SHIFTS, PAID IN FULL TO BE COLLECTED. You copy both names and close the lid. Return to Pay Clerk Teren at the Shift Office in Cinderhold.",
+    "prompt":"How should Teren let Vessa and Orlo know their envelopes are ready?","choices":["Send each a sealed note","Put their names on the collection board"],
+    "report":"Two sealed notes, then. They can collect without answering questions in the queue. Thank you for keeping the old page dry.",
+    "report2":"I'll put only their names and 'ready for collection' on the board. The amounts stay private. Thank you for checking the old page.",
+    "completed":"Both envelopes have gone. Orlo left the pencil he borrowed last winter. I may frame it."
+  },
+  "Gloamfen": {
+    "title":"Eight Candles on Paper","kind":"visit_choice","giver":"Merrit","giver_building":"The Birthday House","site":"The Everbefore Fens","site_name":"Velde's Birthday Shelter","site_role":"elder_woman","gold":20,"supply":0,"count":1,
+    "offer":"Aunt Velde is at the Birthday Shelter beside the marked boardwalk in the Everbefore Fens. Pip drew an invitation with eight candles; she has forbidden him to count further. Would you take it? She can come to tea or we can take tea to her. Both are fine.",
+    "accepted":"Take Pip's invitation along the signed walking boardwalk to Velde's Birthday Shelter in the Everbefore Fens. Ask what she would enjoy, then return to Merrit at the Birthday House in Stillhour.",
+    "declined":"That's fine. Pip has a second invitation ready in case the first recipient turns out to be a frog.",
+    "evidence":"Velde reads the invitation twice. 'Eight candles. A tactful child. I'd enjoy tea here, or I could walk back with you. Let us pick what suits today.'",
+    "prompt":"What would you suggest for Velde's birthday tea?","choices":["Bring tea to the shelter","Invite Velde home to tea"],
+    "work_done":"Velde asks for the lemon cake and promises to set out cups here. Return to Merrit at the Birthday House in Stillhour.",
+    "work_done2":"Velde folds the invitation safely into her pocket and says she'll follow the boardwalk home after collecting her shawl. Return to Merrit at the Birthday House in Stillhour.",
+    "report":"We'll bring the cake and cups to her. Pip has been hoping for a picnic. Thank you for asking her instead of deciding for her.",
+    "report2":"I'll set another place here and put the kettle on. Pip can show her the cake before he starts counting the candles again.",
+    "completed":"Velde asked for the invitation to keep. Pip is making next year's already. It has eight candles too."
+  },
+  "Duskwater": {
+    "title":"The Two-Tide Post","kind":"two_deliveries","giver":"Postkeeper Sella","giver_building":"The Two-Tide Post","site":"The Tidelost Coast","site_name":"Red Post Box","site_role":"sailor","site2":"Saltglass Catacombs","site2_name":"Blue Post Box","site2_role":"guard","gold":35,"supply":2,"count":1,
+    "offer":"Two letters came back marked 'wrong tide.' I've corrected the house names: the Red Post Box on the Tidelost Coast and the Blue Post Box beside the level entrance to Saltglass Catacombs. Follow their signed walking roads. Will you put one sealed letter in each? The letters can stay shut.",
+    "accepted":"Red Post Box at the Tidelost Coast, Blue Post Box at the level Saltglass Catacombs entrance. Either order is fine. Return to Postkeeper Sella at the Two-Tide Post in Mirelight Quay when both are posted.",
+    "declined":"Of course. I'll keep them dry. Bramble has volunteered, but his handwriting is terrible.",
+    "evidence":"The red letter's corrected house name matches the brass label. You slide it into the Red Post Box without opening it. The other letter belongs in the Blue Post Box beside the level Saltglass Catacombs entrance. When both are posted, return to Sella at the Two-Tide Post in Mirelight Quay.",
+    "evidence2":"The blue letter's corrected house name matches the painted label. You slide it into the Blue Post Box without opening it. The other letter belongs in the Red Post Box at the Tidelost Coast. When both are posted, return to Sella at the Two-Tide Post in Mirelight Quay.",
+    "report":"Both posted, neither soaked. That's the service I aspire to. Next time I'll ask for the house names before I ask whether the tide was in.",
+    "completed":"A reply arrived already. Proper address, dry paper. I'm putting it where Bramble can't sit on it."
+  }
+}

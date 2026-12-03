@@ -1,0 +1,2 @@
+# World-section authoring and diagnostic source maps. No game runtime dependency.
+Pillow>=11,<14

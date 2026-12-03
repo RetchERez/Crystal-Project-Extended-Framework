@@ -1,0 +1,290 @@
+[
+  {
+    "job_id": 7,
+    "name": "Kael",
+    "realm": "Thornwake",
+    "site": "the rootbound border trail",
+    "paragraph": "You are Kael, pathfinder of the green border. Your story begins at the rootbound border trail in Thornwake, with a road that is yours to choose.",
+    "coord": {
+      "X": 8,
+      "Y": 133,
+      "Z": 40
+    }
+  },
+  {
+    "job_id": 23,
+    "name": "Mira",
+    "realm": "Thornwake",
+    "site": "a clearing where wild creatures gather",
+    "paragraph": "You are Mira, keeper of unlikely friends. Your story begins at a clearing where wild creatures gather in Thornwake, with a road that is yours to choose.",
+    "coord": {
+      "X": 23,
+      "Y": 133,
+      "Z": 40
+    }
+  },
+  {
+    "job_id": 8,
+    "name": "Orren",
+    "realm": "Thornwake",
+    "site": "the old listening grove",
+    "paragraph": "You are Orren, listener to the roots. Your story begins at the old listening grove in Thornwake, with a road that is yours to choose.",
+    "coord": {
+      "X": 16,
+      "Y": 133,
+      "Z": 56
+    }
+  },
+  {
+    "job_id": 1,
+    "name": "Seren",
+    "realm": "Glasswind",
+    "site": "the glasswind dueling terrace",
+    "paragraph": "You are Seren, the unfinished duel. Your story begins at the glasswind dueling terrace in Glasswind, with a road that is yours to choose.",
+    "coord": {
+      "X": 8,
+      "Y": 133,
+      "Z": 72
+    }
+  },
+  {
+    "job_id": 5,
+    "name": "Tovan",
+    "realm": "Glasswind",
+    "site": "a windswept training step",
+    "paragraph": "You are Tovan, the laughing ascetic. Your story begins at a windswept training step in Glasswind, with a road that is yours to choose.",
+    "coord": {
+      "X": 23,
+      "Y": 133,
+      "Z": 72
+    }
+  },
+  {
+    "job_id": 15,
+    "name": "Elowen",
+    "realm": "Glasswind",
+    "site": "the skyward watch",
+    "paragraph": "You are Elowen, the skybound oath. Your story begins at the skyward watch in Glasswind, with a road that is yours to choose.",
+    "coord": {
+      "X": 16,
+      "Y": 133,
+      "Z": 88
+    }
+  },
+  {
+    "job_id": 2,
+    "name": "Finn",
+    "realm": "Duskwater",
+    "site": "the duskwater landing",
+    "paragraph": "You are Finn, an honest smuggler. Your story begins at the duskwater landing in Duskwater, with a road that is yours to choose.",
+    "coord": {
+      "X": 40,
+      "Y": 133,
+      "Z": 8
+    }
+  },
+  {
+    "job_id": 12,
+    "name": "Saela",
+    "realm": "Duskwater",
+    "site": "the caravan rest on the dark shore",
+    "paragraph": "You are Saela, the wayfinder without a map. Your story begins at the caravan rest on the dark shore in Duskwater, with a road that is yours to choose.",
+    "coord": {
+      "X": 55,
+      "Y": 133,
+      "Z": 8
+    }
+  },
+  {
+    "job_id": 14,
+    "name": "Vesper",
+    "realm": "Duskwater",
+    "site": "the tide-worn pact stone",
+    "paragraph": "You are Vesper, debtor to the deep. Your story begins at the tide-worn pact stone in Duskwater, with a road that is yours to choose.",
+    "coord": {
+      "X": 48,
+      "Y": 133,
+      "Z": 24
+    }
+  },
+  {
+    "job_id": 0,
+    "name": "Brann",
+    "realm": "Emberfall",
+    "site": "the emberfall guard road",
+    "paragraph": "You are Brann, captain without a banner. Your story begins at the emberfall guard road in Emberfall, with a road that is yours to choose.",
+    "coord": {
+      "X": 40,
+      "Y": 133,
+      "Z": 40
+    }
+  },
+  {
+    "job_id": 20,
+    "name": "Ren",
+    "realm": "Emberfall",
+    "site": "the quiet blade shrine",
+    "paragraph": "You are Ren, the blade that waited. Your story begins at the quiet blade shrine in Emberfall, with a road that is yours to choose.",
+    "coord": {
+      "X": 55,
+      "Y": 133,
+      "Z": 40
+    }
+  },
+  {
+    "job_id": 10,
+    "name": "Dara",
+    "realm": "Emberfall",
+    "site": "the broken shield gate",
+    "paragraph": "You are Dara, the unbroken shield. Your story begins at the broken shield gate in Emberfall, with a road that is yours to choose.",
+    "coord": {
+      "X": 48,
+      "Y": 133,
+      "Z": 56
+    }
+  },
+  {
+    "job_id": 3,
+    "name": "Lysandra",
+    "realm": "Astravale",
+    "site": "the astronomer's observation deck",
+    "paragraph": "You are Lysandra, astronomer of false dawn. Your story begins at the astronomer's observation deck in Astravale, with a road that is yours to choose.",
+    "coord": {
+      "X": 40,
+      "Y": 133,
+      "Z": 72
+    }
+  },
+  {
+    "job_id": 21,
+    "name": "Auri",
+    "realm": "Astravale",
+    "site": "the unseen friends' crossing",
+    "paragraph": "You are Auri, friend of the unseen. Your story begins at the unseen friends' crossing in Astravale, with a road that is yours to choose.",
+    "coord": {
+      "X": 55,
+      "Y": 133,
+      "Z": 72
+    }
+  },
+  {
+    "job_id": 13,
+    "name": "Ilyra",
+    "realm": "Astravale",
+    "site": "the impossible archive steps",
+    "paragraph": "You are Ilyra, keeper of impossible records. Your story begins at the impossible archive steps in Astravale, with a road that is yours to choose.",
+    "coord": {
+      "X": 48,
+      "Y": 133,
+      "Z": 88
+    }
+  },
+  {
+    "job_id": 6,
+    "name": "Selene",
+    "realm": "Gloamfen",
+    "site": "the gloamfen memorial path",
+    "paragraph": "You are Selene, a friend to the departed. Your story begins at the gloamfen memorial path in Gloamfen, with a road that is yours to choose.",
+    "coord": {
+      "X": 72,
+      "Y": 133,
+      "Z": 8
+    }
+  },
+  {
+    "job_id": 19,
+    "name": "Kerris",
+    "realm": "Gloamfen",
+    "site": "the lamplit ambush lane",
+    "paragraph": "You are Kerris, knife in the lamplight. Your story begins at the lamplit ambush lane in Gloamfen, with a road that is yours to choose.",
+    "coord": {
+      "X": 87,
+      "Y": 133,
+      "Z": 8
+    }
+  },
+  {
+    "job_id": 16,
+    "name": "Eira",
+    "realm": "Gloamfen",
+    "site": "the mender's bridge",
+    "paragraph": "You are Eira, mender of unlived days. Your story begins at the mender's bridge in Gloamfen, with a road that is yours to choose.",
+    "coord": {
+      "X": 80,
+      "Y": 133,
+      "Z": 24
+    }
+  },
+  {
+    "job_id": 11,
+    "name": "Zahra",
+    "realm": "Sunchasm",
+    "site": "the oasis wind court",
+    "paragraph": "You are Zahra, keeper of oasis winds. Your story begins at the oasis wind court in Sunchasm, with a road that is yours to choose.",
+    "coord": {
+      "X": 72,
+      "Y": 133,
+      "Z": 40
+    }
+  },
+  {
+    "job_id": 17,
+    "name": "Petra",
+    "realm": "Sunchasm",
+    "site": "the last spring workshop",
+    "paragraph": "You are Petra, alchemist of the last spring. Your story begins at the last spring workshop in Sunchasm, with a road that is yours to choose.",
+    "coord": {
+      "X": 87,
+      "Y": 133,
+      "Z": 40
+    }
+  },
+  {
+    "job_id": 22,
+    "name": "Rill",
+    "realm": "Sunchasm",
+    "site": "the faceless actor's stage",
+    "paragraph": "You are Rill, the actor without a face. Your story begins at the faceless actor's stage in Sunchasm, with a road that is yours to choose.",
+    "coord": {
+      "X": 80,
+      "Y": 133,
+      "Z": 56
+    }
+  },
+  {
+    "job_id": 9,
+    "name": "Cato",
+    "realm": "Bellsunder",
+    "site": "the bellfoundry approach",
+    "paragraph": "You are Cato, forger of songs. Your story begins at the bellfoundry approach in Bellsunder, with a road that is yours to choose.",
+    "coord": {
+      "X": 72,
+      "Y": 133,
+      "Z": 72
+    }
+  },
+  {
+    "job_id": 4,
+    "name": "Maris",
+    "realm": "Bellsunder",
+    "site": "the unheard chapel path",
+    "paragraph": "You are Maris, healer of the unheard. Your story begins at the unheard chapel path in Bellsunder, with a road that is yours to choose.",
+    "coord": {
+      "X": 87,
+      "Y": 133,
+      "Z": 72
+    }
+  },
+  {
+    "job_id": 18,
+    "name": "Nyx",
+    "realm": "Bellsunder",
+    "site": "the messenger's upper track",
+    "paragraph": "You are Nyx, the nameless messenger. Your story begins at the messenger's upper track in Bellsunder, with a road that is yours to choose.",
+    "coord": {
+      "X": 80,
+      "Y": 133,
+      "Z": 88
+    }
+  }
+]

@@ -1,0 +1,1082 @@
+[
+  {
+    "id": 3,
+    "family": "shore",
+    "mask": 1,
+    "u": 2,
+    "v": 6,
+    "base": 2
+  },
+  {
+    "id": 10,
+    "family": "shore",
+    "mask": 2,
+    "u": 3,
+    "v": 6,
+    "base": 2
+  },
+  {
+    "id": 11,
+    "family": "shore",
+    "mask": 3,
+    "u": 4,
+    "v": 6,
+    "base": 2
+  },
+  {
+    "id": 25,
+    "family": "shore",
+    "mask": 4,
+    "u": 5,
+    "v": 6,
+    "base": 2
+  },
+  {
+    "id": 27,
+    "family": "shore",
+    "mask": 5,
+    "u": 6,
+    "v": 6,
+    "base": 2
+  },
+  {
+    "id": 30,
+    "family": "shore",
+    "mask": 6,
+    "u": 7,
+    "v": 6,
+    "base": 2
+  },
+  {
+    "id": 38,
+    "family": "shore",
+    "mask": 7,
+    "u": 8,
+    "v": 6,
+    "base": 2
+  },
+  {
+    "id": 41,
+    "family": "shore",
+    "mask": 8,
+    "u": 9,
+    "v": 6,
+    "base": 2
+  },
+  {
+    "id": 51,
+    "family": "shore",
+    "mask": 9,
+    "u": 10,
+    "v": 6,
+    "base": 2
+  },
+  {
+    "id": 52,
+    "family": "shore",
+    "mask": 10,
+    "u": 11,
+    "v": 6,
+    "base": 2
+  },
+  {
+    "id": 53,
+    "family": "shore",
+    "mask": 11,
+    "u": 2,
+    "v": 7,
+    "base": 2
+  },
+  {
+    "id": 54,
+    "family": "shore",
+    "mask": 12,
+    "u": 3,
+    "v": 7,
+    "base": 2
+  },
+  {
+    "id": 55,
+    "family": "shore",
+    "mask": 13,
+    "u": 4,
+    "v": 7,
+    "base": 2
+  },
+  {
+    "id": 57,
+    "family": "shore",
+    "mask": 14,
+    "u": 5,
+    "v": 7,
+    "base": 2
+  },
+  {
+    "id": 59,
+    "family": "shore",
+    "mask": 15,
+    "u": 6,
+    "v": 7,
+    "base": 2
+  },
+  {
+    "id": 60,
+    "family": "trail",
+    "mask": 1,
+    "u": 7,
+    "v": 7,
+    "base": 17
+  },
+  {
+    "id": 66,
+    "family": "trail",
+    "mask": 2,
+    "u": 8,
+    "v": 7,
+    "base": 17
+  },
+  {
+    "id": 67,
+    "family": "trail",
+    "mask": 3,
+    "u": 9,
+    "v": 7,
+    "base": 17
+  },
+  {
+    "id": 69,
+    "family": "trail",
+    "mask": 4,
+    "u": 10,
+    "v": 7,
+    "base": 17
+  },
+  {
+    "id": 75,
+    "family": "trail",
+    "mask": 5,
+    "u": 11,
+    "v": 7,
+    "base": 17
+  },
+  {
+    "id": 103,
+    "family": "trail",
+    "mask": 6,
+    "u": 6,
+    "v": 8,
+    "base": 17
+  },
+  {
+    "id": 105,
+    "family": "trail",
+    "mask": 7,
+    "u": 7,
+    "v": 8,
+    "base": 17
+  },
+  {
+    "id": 106,
+    "family": "trail",
+    "mask": 8,
+    "u": 8,
+    "v": 8,
+    "base": 17
+  },
+  {
+    "id": 107,
+    "family": "trail",
+    "mask": 9,
+    "u": 9,
+    "v": 8,
+    "base": 17
+  },
+  {
+    "id": 109,
+    "family": "trail",
+    "mask": 10,
+    "u": 10,
+    "v": 8,
+    "base": 17
+  },
+  {
+    "id": 111,
+    "family": "trail",
+    "mask": 11,
+    "u": 11,
+    "v": 8,
+    "base": 17
+  },
+  {
+    "id": 113,
+    "family": "trail",
+    "mask": 12,
+    "u": 14,
+    "v": 8,
+    "base": 17
+  },
+  {
+    "id": 114,
+    "family": "trail",
+    "mask": 13,
+    "u": 15,
+    "v": 8,
+    "base": 17
+  },
+  {
+    "id": 115,
+    "family": "trail",
+    "mask": 14,
+    "u": 16,
+    "v": 8,
+    "base": 17
+  },
+  {
+    "id": 117,
+    "family": "trail",
+    "mask": 15,
+    "u": 17,
+    "v": 8,
+    "base": 17
+  },
+  {
+    "id": 118,
+    "family": "woodland",
+    "mask": 1,
+    "u": 18,
+    "v": 8,
+    "base": 17
+  },
+  {
+    "id": 120,
+    "family": "woodland",
+    "mask": 2,
+    "u": 6,
+    "v": 9,
+    "base": 17
+  },
+  {
+    "id": 123,
+    "family": "woodland",
+    "mask": 3,
+    "u": 7,
+    "v": 9,
+    "base": 17
+  },
+  {
+    "id": 124,
+    "family": "woodland",
+    "mask": 4,
+    "u": 8,
+    "v": 9,
+    "base": 17
+  },
+  {
+    "id": 125,
+    "family": "woodland",
+    "mask": 5,
+    "u": 9,
+    "v": 9,
+    "base": 17
+  },
+  {
+    "id": 127,
+    "family": "woodland",
+    "mask": 6,
+    "u": 10,
+    "v": 9,
+    "base": 17
+  },
+  {
+    "id": 128,
+    "family": "woodland",
+    "mask": 7,
+    "u": 11,
+    "v": 9,
+    "base": 17
+  },
+  {
+    "id": 131,
+    "family": "woodland",
+    "mask": 8,
+    "u": 16,
+    "v": 9,
+    "base": 17
+  },
+  {
+    "id": 135,
+    "family": "woodland",
+    "mask": 9,
+    "u": 17,
+    "v": 9,
+    "base": 17
+  },
+  {
+    "id": 137,
+    "family": "woodland",
+    "mask": 10,
+    "u": 18,
+    "v": 9,
+    "base": 17
+  },
+  {
+    "id": 138,
+    "family": "woodland",
+    "mask": 11,
+    "u": 0,
+    "v": 10,
+    "base": 17
+  },
+  {
+    "id": 139,
+    "family": "woodland",
+    "mask": 12,
+    "u": 1,
+    "v": 10,
+    "base": 17
+  },
+  {
+    "id": 144,
+    "family": "woodland",
+    "mask": 13,
+    "u": 2,
+    "v": 10,
+    "base": 17
+  },
+  {
+    "id": 145,
+    "family": "woodland",
+    "mask": 14,
+    "u": 3,
+    "v": 10,
+    "base": 17
+  },
+  {
+    "id": 148,
+    "family": "woodland",
+    "mask": 15,
+    "u": 4,
+    "v": 10,
+    "base": 17
+  },
+  {
+    "id": 166,
+    "family": "basalt",
+    "mask": 0,
+    "u": 11,
+    "v": 0,
+    "base": 9,
+    "base_uv": [
+      4,
+      0
+    ],
+    "tint": [
+      0.52,
+      0.49,
+      0.52
+    ],
+    "color": "#555159",
+    "all_faces": true
+  },
+  {
+    "id": 199,
+    "family": "sandstone",
+    "mask": 0,
+    "u": 11,
+    "v": 1,
+    "base": 9,
+    "base_uv": [
+      4,
+      0
+    ],
+    "tint": [
+      1.1,
+      0.93,
+      0.72
+    ],
+    "color": "#c1a674",
+    "all_faces": true
+  },
+  {
+    "id": 200,
+    "family": "starstone",
+    "mask": 0,
+    "u": 11,
+    "v": 2,
+    "base": 9,
+    "base_uv": [
+      4,
+      0
+    ],
+    "tint": [
+      0.91,
+      0.86,
+      1.06
+    ],
+    "color": "#9d95af",
+    "all_faces": true
+  },
+  {
+    "id": 219,
+    "family": "tidalstone",
+    "mask": 0,
+    "u": 11,
+    "v": 3,
+    "base": 9,
+    "base_uv": [
+      4,
+      0
+    ],
+    "tint": [
+      0.72,
+      0.92,
+      0.96
+    ],
+    "color": "#7c9da5",
+    "all_faces": true
+  },
+  {
+    "id": 220,
+    "family": "snowline",
+    "mask": 1,
+    "u": 3,
+    "v": 4,
+    "base": 19,
+    "base_uv": [
+      2,
+      2
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      24
+    ],
+    "blend_tint": [
+      1,
+      1,
+      1
+    ],
+    "color": "#c6cbc6"
+  },
+  {
+    "id": 221,
+    "family": "snowline",
+    "mask": 2,
+    "u": 6,
+    "v": 4,
+    "base": 19,
+    "base_uv": [
+      2,
+      2
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      24
+    ],
+    "blend_tint": [
+      1,
+      1,
+      1
+    ],
+    "color": "#c6cbc6"
+  },
+  {
+    "id": 222,
+    "family": "snowline",
+    "mask": 4,
+    "u": 7,
+    "v": 4,
+    "base": 19,
+    "base_uv": [
+      2,
+      2
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      24
+    ],
+    "blend_tint": [
+      1,
+      1,
+      1
+    ],
+    "color": "#c6cbc6"
+  },
+  {
+    "id": 223,
+    "family": "snowline",
+    "mask": 8,
+    "u": 8,
+    "v": 4,
+    "base": 19,
+    "base_uv": [
+      2,
+      2
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      24
+    ],
+    "blend_tint": [
+      1,
+      1,
+      1
+    ],
+    "color": "#c6cbc6"
+  },
+  {
+    "id": 224,
+    "family": "dune",
+    "mask": 1,
+    "u": 9,
+    "v": 4,
+    "base": 2,
+    "base_uv": [
+      0,
+      4
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      24,
+      199,
+      21
+    ],
+    "blend_tint": [
+      1.1,
+      0.93,
+      0.72
+    ],
+    "color": "#cbb581"
+  },
+  {
+    "id": 225,
+    "family": "dune",
+    "mask": 2,
+    "u": 10,
+    "v": 4,
+    "base": 2,
+    "base_uv": [
+      0,
+      4
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      24,
+      199,
+      21
+    ],
+    "blend_tint": [
+      1.1,
+      0.93,
+      0.72
+    ],
+    "color": "#cbb581"
+  },
+  {
+    "id": 226,
+    "family": "dune",
+    "mask": 4,
+    "u": 11,
+    "v": 4,
+    "base": 2,
+    "base_uv": [
+      0,
+      4
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      24,
+      199,
+      21
+    ],
+    "blend_tint": [
+      1.1,
+      0.93,
+      0.72
+    ],
+    "color": "#cbb581"
+  },
+  {
+    "id": 227,
+    "family": "dune",
+    "mask": 8,
+    "u": 14,
+    "v": 4,
+    "base": 2,
+    "base_uv": [
+      0,
+      4
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      24,
+      199,
+      21
+    ],
+    "blend_tint": [
+      1.1,
+      0.93,
+      0.72
+    ],
+    "color": "#cbb581"
+  },
+  {
+    "id": 228,
+    "family": "ashline",
+    "mask": 1,
+    "u": 3,
+    "v": 5,
+    "base": 34,
+    "base_uv": [
+      0,
+      8
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      166
+    ],
+    "blend_tint": [
+      0.52,
+      0.49,
+      0.52
+    ],
+    "color": "#655d54"
+  },
+  {
+    "id": 229,
+    "family": "ashline",
+    "mask": 2,
+    "u": 6,
+    "v": 5,
+    "base": 34,
+    "base_uv": [
+      0,
+      8
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      166
+    ],
+    "blend_tint": [
+      0.52,
+      0.49,
+      0.52
+    ],
+    "color": "#655d54"
+  },
+  {
+    "id": 230,
+    "family": "ashline",
+    "mask": 4,
+    "u": 7,
+    "v": 5,
+    "base": 34,
+    "base_uv": [
+      0,
+      8
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      166
+    ],
+    "blend_tint": [
+      0.52,
+      0.49,
+      0.52
+    ],
+    "color": "#655d54"
+  },
+  {
+    "id": 231,
+    "family": "ashline",
+    "mask": 8,
+    "u": 8,
+    "v": 5,
+    "base": 34,
+    "base_uv": [
+      0,
+      8
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      166
+    ],
+    "blend_tint": [
+      0.52,
+      0.49,
+      0.52
+    ],
+    "color": "#655d54"
+  },
+  {
+    "id": 232,
+    "family": "starlight",
+    "mask": 1,
+    "u": 9,
+    "v": 5,
+    "base": 68,
+    "base_uv": [
+      8,
+      2
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      200
+    ],
+    "blend_tint": [
+      0.91,
+      0.86,
+      1.06
+    ],
+    "color": "#a58f9f"
+  },
+  {
+    "id": 233,
+    "family": "starlight",
+    "mask": 2,
+    "u": 10,
+    "v": 5,
+    "base": 68,
+    "base_uv": [
+      8,
+      2
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      200
+    ],
+    "blend_tint": [
+      0.91,
+      0.86,
+      1.06
+    ],
+    "color": "#a58f9f"
+  },
+  {
+    "id": 234,
+    "family": "starlight",
+    "mask": 4,
+    "u": 11,
+    "v": 5,
+    "base": 68,
+    "base_uv": [
+      8,
+      2
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      200
+    ],
+    "blend_tint": [
+      0.91,
+      0.86,
+      1.06
+    ],
+    "color": "#a58f9f"
+  },
+  {
+    "id": 235,
+    "family": "starlight",
+    "mask": 8,
+    "u": 19,
+    "v": 8,
+    "base": 68,
+    "base_uv": [
+      8,
+      2
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      200
+    ],
+    "blend_tint": [
+      0.91,
+      0.86,
+      1.06
+    ],
+    "color": "#a58f9f"
+  },
+  {
+    "id": 236,
+    "family": "mossbank",
+    "mask": 1,
+    "u": 19,
+    "v": 9,
+    "base": 20,
+    "base_uv": [
+      3,
+      2
+    ],
+    "blend_uv": [
+      1,
+      6
+    ],
+    "targets": [
+      29,
+      1
+    ],
+    "blend_tint": [
+      1,
+      1,
+      1
+    ],
+    "color": "#557a43"
+  },
+  {
+    "id": 237,
+    "family": "mossbank",
+    "mask": 2,
+    "u": 20,
+    "v": 9,
+    "base": 20,
+    "base_uv": [
+      3,
+      2
+    ],
+    "blend_uv": [
+      1,
+      6
+    ],
+    "targets": [
+      29,
+      1
+    ],
+    "blend_tint": [
+      1,
+      1,
+      1
+    ],
+    "color": "#557a43"
+  },
+  {
+    "id": 238,
+    "family": "mossbank",
+    "mask": 4,
+    "u": 21,
+    "v": 9,
+    "base": 20,
+    "base_uv": [
+      3,
+      2
+    ],
+    "blend_uv": [
+      1,
+      6
+    ],
+    "targets": [
+      29,
+      1
+    ],
+    "blend_tint": [
+      1,
+      1,
+      1
+    ],
+    "color": "#557a43"
+  },
+  {
+    "id": 239,
+    "family": "mossbank",
+    "mask": 8,
+    "u": 22,
+    "v": 9,
+    "base": 20,
+    "base_uv": [
+      3,
+      2
+    ],
+    "blend_uv": [
+      1,
+      6
+    ],
+    "targets": [
+      29,
+      1
+    ],
+    "blend_tint": [
+      1,
+      1,
+      1
+    ],
+    "color": "#557a43"
+  },
+  {
+    "id": 240,
+    "family": "meadowstone",
+    "mask": 1,
+    "u": 23,
+    "v": 9,
+    "base": 17,
+    "base_uv": [
+      0,
+      2
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      24,
+      166,
+      199,
+      200,
+      219
+    ],
+    "blend_tint": [
+      1,
+      1,
+      1
+    ],
+    "color": "#889568"
+  },
+  {
+    "id": 241,
+    "family": "meadowstone",
+    "mask": 2,
+    "u": 5,
+    "v": 10,
+    "base": 17,
+    "base_uv": [
+      0,
+      2
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      24,
+      166,
+      199,
+      200,
+      219
+    ],
+    "blend_tint": [
+      1,
+      1,
+      1
+    ],
+    "color": "#889568"
+  },
+  {
+    "id": 243,
+    "family": "meadowstone",
+    "mask": 4,
+    "u": 6,
+    "v": 10,
+    "base": 17,
+    "base_uv": [
+      0,
+      2
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      24,
+      166,
+      199,
+      200,
+      219
+    ],
+    "blend_tint": [
+      1,
+      1,
+      1
+    ],
+    "color": "#889568"
+  },
+  {
+    "id": 244,
+    "family": "meadowstone",
+    "mask": 8,
+    "u": 7,
+    "v": 10,
+    "base": 17,
+    "base_uv": [
+      0,
+      2
+    ],
+    "blend_uv": [
+      4,
+      0
+    ],
+    "targets": [
+      9,
+      24,
+      166,
+      199,
+      200,
+      219
+    ],
+    "blend_tint": [
+      1,
+      1,
+      1
+    ],
+    "color": "#889568"
+  }
+]

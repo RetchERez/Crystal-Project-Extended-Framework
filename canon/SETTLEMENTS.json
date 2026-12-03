@@ -1,0 +1,664 @@
+{
+  "Thornwake": [
+    [
+      "The Split-Oak Store",
+      "trade",
+      [
+        "Tiller Mae",
+        "farmer",
+        "We used to price our seed by last autumn's harvest. Now the roots are taking it straight out of the sacks.",
+        "Veyra's gone. The roots let go of a whole wall of seed sacks this morning.",
+        "I'll sell the seed at the old price. Folks need a season to catch up."
+      ],
+      [
+        "Hobb",
+        "worker",
+        "If the trail is choked with new roots, go by the cut stone. That road was laid to hold.",
+        "We cleared a cart's width all the way to Heartroot. If you bring back more roots, you're carrying them yourself."
+      ]
+    ],
+    [
+      "The Moth & Ladle",
+      "rest",
+      [
+        "Marta",
+        "woman",
+        "Soup's on. Take the good bench if it's free. Anyone arguing over the last carrot can wash the pot.",
+        "Soup's on. Take the good bench if it's free. Anyone arguing over the last carrot can wash the pot."
+      ],
+      [
+        "Perrin",
+        "boy",
+        "I leave the latch loose at night. My sister knows it means she can come in late.",
+        "My sister came back with wood chips in her hair. I told her it was too late for soup, then got another bowl."
+      ]
+    ],
+    [
+      "Seed House",
+      "",
+      [
+        "Edda",
+        "elder_woman",
+        "I keep seeds in pairs. One for the ground, one for the year the ground refuses them.",
+        "The bean shoots are all different heights. That is exactly what I had hoped for."
+      ],
+      [
+        "Ivo",
+        "farmer",
+        "Veyra sends up roots faster than I can cut them. They're young and rotten at the same time.",
+        "I found a grub in the compost. Nothing I planted has lived long enough to feed a grub in months."
+      ]
+    ],
+    [
+      "Trailwright's Shed",
+      "",
+      [
+        "Olin",
+        "worker",
+        "Kael follows tracks. I cut the markers so he can still find his way back after rain. He says he doesn't need them. They're staying.",
+        "Kael follows tracks. I cut the markers so he can still find his way back after rain. He says he doesn't need them. They're staying."
+      ],
+      [
+        "Fenn",
+        "guard",
+        "At Heartroot, the second threshold opens when Veyra falls. Keep supplies for both sides of that door.",
+        "I'm checking the markers tomorrow. Kael says I can stop numbering every tree. Kael is welcome to carry the paint."
+      ]
+    ],
+    [
+      "The Weaver's House",
+      "",
+      [
+        "Nell",
+        "woman",
+        "Mira used to bring me cocoons. She always waited until the moth had left.",
+        "The moths are back in the kitchen. I moved my work outdoors and gave them the room."
+      ],
+      [
+        "Cole",
+        "boy",
+        "I made a blanket for three people. It's for the inn bench. Four people can fit if everybody keeps their elbows in.",
+        "I made a blanket for three people. It's for the inn bench. Four people can fit if everybody keeps their elbows in."
+      ]
+    ],
+    [
+      "Rootwater Pump",
+      "",
+      [
+        "Siv",
+        "woman",
+        "Orren hears a change in the water before I can see one. Today he told me to close the sluice.",
+        "The pump's water tastes of rain again. Now I have to remember how to brew tea properly."
+      ],
+      [
+        "Bram",
+        "farmer",
+        "Somebody keeps sending pails up empty. I learned to count the winch clicks so I can tell before I look.",
+        "The winch pulled two full pails in a row. I called the whole street out to watch the third."
+      ]
+    ]
+  ],
+  "Astravale": [
+    [
+      "The Prism Counter",
+      "trade",
+      [
+        "Keeper Venn",
+        "mage",
+        "I sell plain lenses now. The fancy ones show Serephos even when the lamp is out.",
+        "The true stars are faint again. It takes patience to see the small ones beside the bright.",
+        "I can grind a proper navigational lens again. Nothing clever in the glass, just a clear view. I used to think that sounded dull."
+      ],
+      [
+        "Tessa",
+        "woman",
+        "I keep the cracked lenses in case they might be useful. They show twice as much sky, if you can stand it.",
+        "I keep the cracked lenses in case they might be useful. They show twice as much sky, if you can stand it."
+      ]
+    ],
+    [
+      "The Open Shutter",
+      "rest",
+      [
+        "Maren",
+        "elder_woman",
+        "Close the inside shutter if the light keeps you up. Leave the outside one open for travelers.",
+        "I gave the night watch their first full night's sleep. The stars can look after themselves for a while."
+      ],
+      [
+        "Rafe",
+        "sailor",
+        "I'm a harbor pilot. Of course I can read the sky. I just can't persuade it to hold still.",
+        "I can take a bearing for Mirelight again. If the captain blames my charts for being late this time, I'll make him row."
+      ]
+    ],
+    [
+      "Borrowed Light Archive",
+      "",
+      [
+        "Archivist Sen",
+        "elder_man",
+        "Ilyra taught me to write the witness's name beside every account. Yesterday I found my own name in a book from fifty years ago.",
+        "I corrected the dates in the book and left the strange account where it was. It belongs in the record."
+      ],
+      [
+        "Una",
+        "girl",
+        "I draw a line through things I can't prove. This page was beginning to look like a fence.",
+        "I drew a map of the sky without crossing anything out. Then I asked someone else to check it."
+      ]
+    ],
+    [
+      "The Listening Room",
+      "",
+      [
+        "Aven",
+        "warden",
+        "Auri leaves the chair by the door empty for a visitor I cannot see. I moved it away from the draft. Invisible or not, a guest is a guest.",
+        "There was a small knock after sunset. I opened the door before I asked who it was."
+      ],
+      [
+        "Eli",
+        "worker",
+        "When the false star shines, every shadow points toward the Orrery. Even at noon.",
+        "I put a sundial outside. It gave the wrong hour for all the ordinary reasons."
+      ]
+    ],
+    [
+      "West Lens House",
+      "",
+      [
+        "Dema",
+        "woman",
+        "Lysandra marked tonight's sky on my worktable. Serephos is in the one gap where a star could never hold its place.",
+        "Someone at Manywells asked when they could trust their own reflection again. I sent a plain mirror and wrote down exactly how I made it."
+      ],
+      [
+        "Lark",
+        "girl",
+        "One lens makes a star look bigger than a house. Another makes me look taller. Neither tells me how tall anything is.",
+        "One lens makes a star look bigger than a house. Another makes me look taller. Neither tells me how tall anything is."
+      ]
+    ],
+    [
+      "The Night Class",
+      "",
+      [
+        "Teacher Runa",
+        "mage",
+        "Serephos keeps the true sky hidden. Tell me you're frightened if you are. I can teach a frightened student. I can't teach an empty chair.",
+        "We held class outside. The youngest found the evening star and spent the rest of the lesson helping the others."
+      ],
+      [
+        "Nim",
+        "boy",
+        "My sister always gets one more star in her drawing. I think she adds it after I go to bed.",
+        "My sister always gets one more star in her drawing. I think she adds it after I go to bed."
+      ]
+    ]
+  ],
+  "Bellsunder": [
+    [
+      "The Brass Measure",
+      "trade",
+      [
+        "Bellkeeper Oda",
+        "elder_woman",
+        "Threnody has all the town bells answering in the same note. I can sell you a spear, but I can't call supper.",
+        "The bell founders heard a note of their own at last.",
+        "We can hang the smallest bell first. The children have forgotten what the noon call sounded like."
+      ],
+      [
+        "Caro",
+        "woman",
+        "I cast a hundred little bells. They all ring at the pitch of a much bigger bell I never made.",
+        "I was going to throw out the cracked casting. Then I heard its note. Nobody else could have made that one, even if they tried."
+      ]
+    ],
+    [
+      "The Quiet Inn",
+      "rest",
+      [
+        "Aunt Nessa",
+        "artisan",
+        "Write your order if you're tired of talking. I've fed half this town from scraps of paper. Clear handwriting gets you fed sooner.",
+        "Write your order if you're tired of talking. I've fed half this town from scraps of paper. Clear handwriting gets you fed sooner."
+      ],
+      [
+        "Bel",
+        "girl",
+        "I know my dad's boots against the stairs. I can tell which night he's had by the third step. He's not nearly as quiet as he thinks.",
+        "I know my dad's boots against the stairs. I can tell which night he's had by the third step. He's not nearly as quiet as he thinks."
+      ]
+    ],
+    [
+      "Foundry Cottage",
+      "",
+      [
+        "Mikkel",
+        "worker",
+        "We stuffed the last bell with straw. The note came up through the floorboards anyway.",
+        "I took the straw out and kept it for the hens. The hens don't care what key you work in."
+      ],
+      [
+        "Hett",
+        "farmer",
+        "Cinderhold sent us iron and asked for a bell. I haven't had the heart to write back.",
+        "The iron made our first clear bell. We sent it back to Cinderhold with a short letter."
+      ]
+    ],
+    [
+      "Choir House",
+      "",
+      [
+        "Reeve Leda",
+        "woman",
+        "We practice the opening and stop before Threnody's note. Everyone wants to finish the song. I promised we'd finish it together.",
+        "We got the last chorus wrong twice. Then we got it right, and nobody wanted to go home."
+      ],
+      [
+        "Jonas",
+        "boy",
+        "Threnody has one note left. My teacher says an echo can lie about how far away it is.",
+        "I heard our last note echo all the way up the valley. We waited for it to come back."
+      ]
+    ],
+    [
+      "Valley Clinic",
+      "",
+      [
+        "Sister Vela",
+        "healer",
+        "Maris leaves mint at the bedside because patients can smell it when they can't hear her. I change it before the stems go brown. Small things are still my job.",
+        "I heard a patient ask to go outside. That was the first request I didn't have to read from the slate."
+      ],
+      [
+        "Ansel",
+        "scholar",
+        "The bells move the water in these cups. The shortest cup shows it first.",
+        "The water sits still now. I've retired the cups from research. They can finally hold tea."
+      ]
+    ],
+    [
+      "The Bell-Rope Loft",
+      "",
+      [
+        "Sable",
+        "woman",
+        "I can splice a bell rope blind. Still check every strand before I let someone pull it. Being clever isn't much use if the bell lands on you.",
+        "The old rope is going on a peg. I've spent thirty years getting it to stop rubbing my hands raw. I'm allowed to be a little fond of it."
+      ],
+      [
+        "Timo",
+        "boy",
+        "I count people by the coats on the wall. My uncle once left two coats to get a second bowl. Aunt Nessa counted the spoons.",
+        "I count people by the coats on the wall. My uncle once left two coats to get a second bowl. Aunt Nessa counted the spoons."
+      ]
+    ]
+  ],
+  "Sunchasm": [
+    [
+      "The Copper Ladle",
+      "trade",
+      [
+        "Waterkeeper Nessa",
+        "artisan",
+        "I weigh water in front of everyone now. Namaris has made even an honest measure look suspicious.",
+        "The cistern shows the copper marks again.",
+        "We still weigh water in public. Turns out people like knowing how much is left."
+      ],
+      [
+        "Hakim",
+        "farmer",
+        "If you're taking the road to the Palace, fill up here. That first gleam in the sand belongs to a mirror.",
+        "I took the Palace road without pouring half my water away for a mirage. Felt wasteful bringing so much home."
+      ]
+    ],
+    [
+      "Shade & Salt",
+      "rest",
+      [
+        "Idra",
+        "elder_woman",
+        "You can take the shaded bed. Anyone coming in after you can share my room.",
+        "You can take the shaded bed. Anyone coming in after you can share my room."
+      ],
+      [
+        "Sami",
+        "boy",
+        "Namaris's face was in the wash basin. I told it it could pay rent if it meant to stay.",
+        "My own face came back crooked. I never thought it was so nice before."
+      ]
+    ],
+    [
+      "Spring Dispensary",
+      "",
+      [
+        "Apothecary Lale",
+        "healer",
+        "Petra labels the vials twice, once before she pours and once after. The spring can make one color look like another.",
+        "We tasted clean water in a spoon. Petra said to write down the result. I wrote 'water' and underlined it twice."
+      ],
+      [
+        "Fara",
+        "woman",
+        "I leave the spare jars empty. If someone else finds a spring, I want them to have what they need to carry it.",
+        "Zahra brought a whole train of empty jars. We carried them to the spring together."
+      ]
+    ],
+    [
+      "The Canvas Stage",
+      "",
+      [
+        "Rill's understudy, Fenna",
+        "girl",
+        "Rill taught me to keep going if the audience goes quiet. Nobody said what to do when they keep eating. I'm learning to speak over soup.",
+        "Rill taught me to keep going if the audience goes quiet. Nobody said what to do when they keep eating. I'm learning to speak over soup."
+      ],
+      [
+        "Yusef",
+        "artisan",
+        "I made a mask with no mouth. If Namaris wants to wear it, at least I won't have to listen.",
+        "A child asked why there was a tear in the lead mask. I told her I'd put it there from memory."
+      ]
+    ],
+    [
+      "Caravan Office",
+      "",
+      [
+        "Jale",
+        "sailor",
+        "I keep one route to the Palace marked by stakes. Follow the stakes you can touch. Looking foolish beats going missing.",
+        "The route stays marked. There are enough real mistakes a traveler can make in this sand."
+      ],
+      [
+        "Sohra",
+        "woman",
+        "Namaris waits in the Palace. Stay together if reflections try to lead you different ways.",
+        "The surviving drivers came to check their names in the ledger. I had kept their places for them."
+      ]
+    ],
+    [
+      "Cistern Keep",
+      "",
+      [
+        "Tala",
+        "woman",
+        "Two families draw here at dawn. I put the small bucket out first so the children can help.",
+        "Two families draw here at dawn. I put the small bucket out first so the children can help."
+      ],
+      [
+        "Rashad",
+        "guard",
+        "A stranger asked where the brightest road led. I pointed at the worn road and said that was the one worth taking.",
+        "I posted the storage marks low enough for the children to read. They check my sums. Loudly."
+      ]
+    ]
+  ],
+  "Emberfall": [
+    [
+      "Hammer & Rivet",
+      "trade",
+      [
+        "Smith Garrick",
+        "worker",
+        "The Crownforge was built to make tools. Now the first things people ask me to make are shields.",
+        "I drew the first plowshare since Azrakar took the forge.",
+        "We sold three plowshares before a single sword. I counted them twice."
+      ],
+      [
+        "Ina",
+        "woman",
+        "I can temper steel in a bucket. You want the big furnace when you start repairing whole gates.",
+        "I sent a bag of hinge pins to Hymnfall. They sent back a bell. I hung it by the forge."
+      ]
+    ],
+    [
+      "The Second Shift",
+      "rest",
+      [
+        "Proprietor Roan",
+        "elder_man",
+        "The night shift stopped coming in. I keep their table clear because the day shift asked me to.",
+        "The two shifts ate together. This is going to be a very expensive week for the kitchen."
+      ],
+      [
+        "Esme",
+        "woman",
+        "Brann sat at the door the night the captain quit. He made room any time somebody came in wet.",
+        "Brann sat at the door the night the captain quit. He made room any time somebody came in wet."
+      ]
+    ],
+    [
+      "Pass Watch",
+      "",
+      [
+        "Corporal Deren",
+        "guard",
+        "Dara asked me who a closed gate helps. I told her I had my orders. She asked again.",
+        "We opened the pass this morning. The first travelers had been at the gate every day for a week."
+      ],
+      [
+        "Nori",
+        "girl",
+        "I know the old signal for a wagon in trouble. Nobody taught me what to do if the guard never answers.",
+        "They gave me a whistle and a partner. I'm learning the calls that bring people home."
+      ]
+    ],
+    [
+      "The Quench House",
+      "",
+      [
+        "Ossa",
+        "woman",
+        "Azrakar keeps the iron from cooling. See how the rim of that pail has warped?",
+        "I put an iron spoon in the cooling trough. It came out with its shape and none of the glow."
+      ],
+      [
+        "Firth",
+        "scholar",
+        "The old cooling rooms have their own stair from the field road. I study armor; I don't get to be embarrassed about wearing it.",
+        "I'm drawing the furnace so we can build one that gives its heat to people again."
+      ]
+    ],
+    [
+      "The Road Shrine",
+      "",
+      [
+        "Brother Evin",
+        "healer",
+        "Ren sweeps the shrine before he sits down. I've told him the broom isn't part of the prayers. He says it helps him listen.",
+        "Ren sweeps the shrine before he sits down. I've told him the broom isn't part of the prayers. He says it helps him listen."
+      ],
+      [
+        "Miri",
+        "woman",
+        "I light one candle for each traveler we turn back. The shelf is getting crowded.",
+        "I extinguished them one at a time as the travelers came through. I left two for the ones who stayed."
+      ]
+    ],
+    [
+      "The Kiln Yard",
+      "",
+      [
+        "Tamsin",
+        "woman",
+        "A whole batch of bowls fused together. We put it by the gate so the children could guess what it used to be.",
+        "All six bowls came out whole. I sent the children to get the ones that were meant for their families."
+      ],
+      [
+        "Berto",
+        "worker",
+        "I brush my boots before I go indoors. Then I brush the floor. Roan says I could start by taking the boots off. That seems like surrender.",
+        "I brush my boots before I go indoors. Then I brush the floor. Roan says I could start by taking the boots off. That seems like surrender."
+      ]
+    ]
+  ],
+  "Duskwater": [
+    [
+      "The Sounding Counter",
+      "trade",
+      [
+        "Captain Merrow",
+        "sailor",
+        "The tide chart is older than the quay. Mournwake's been reading it aloud through the fog, wrong each time.",
+        "I can read my own chart in the lantern light again.",
+        "We chalked the low tide on the quay. The boats came in within an inch of it."
+      ],
+      [
+        "Neris",
+        "woman",
+        "I put the traveling supplies nearest the door. Wet crews don't want to browse. They want dry hands and a list.",
+        "A pilot from Luminrest checked our bearings. For once the sea and the sky told the same story."
+      ]
+    ],
+    [
+      "The Bent Oar",
+      "rest",
+      [
+        "Innkeeper Del",
+        "elder_man",
+        "I put the stew up high in case the tide comes through the door again. Sit while your boots dry. I'll worry about the floor.",
+        "I put the stew up high in case the tide comes through the door again. Sit while your boots dry. I'll worry about the floor."
+      ],
+      [
+        "Gull",
+        "boy",
+        "Finn used to bring flour on the late boat. I save the window table so I'll see it first.",
+        "We baked with Finn's old recipe. It looks like a boot, but it tastes the way I remember."
+      ]
+    ],
+    [
+      "Net-Mender's House",
+      "",
+      [
+        "Ora",
+        "woman",
+        "The nets keep coming up full of dry leaves. I mend them anyway. When the fish return, I mean to be ready.",
+        "There was a fish in the first net. I threw it back before anyone thought to weigh it."
+      ],
+      [
+        "Len",
+        "worker",
+        "If you hear a voice from below the pier, ask it for a word the drowned person couldn't say. Then listen close.",
+        "The pier sounded like a pier in the wind. Some of us stood there a long time anyway."
+      ]
+    ],
+    [
+      "The Tide Ledger",
+      "",
+      [
+        "Pilot Ysra",
+        "elder_woman",
+        "Saela used to check my star line against the water marks. Either one alone can fool you.",
+        "Saela used to check my star line against the water marks. Either one alone can fool you."
+      ],
+      [
+        "Cal",
+        "guard",
+        "Mournwake has been keeping the last words of people who never came back. I want to bring those words home.",
+        "I carried the recovered names to the families. I didn't read their words aloud unless they asked."
+      ]
+    ],
+    [
+      "The Salt Chapel",
+      "",
+      [
+        "Deacon Moss",
+        "healer",
+        "Vesper asked what the sea was owed. All I could think to tell her was that a rescue shouldn't come with a bill.",
+        "I rang the little chapel bell. People stopped what they were doing long enough to hear it finish."
+      ],
+      [
+        "Leah",
+        "woman",
+        "Some families kept an empty plate at supper. I made copies of the lost names if anyone wanted one.",
+        "Some put the plates away. Some left them. I helped wash whichever ones they handed me."
+      ]
+    ],
+    [
+      "Harbor Signal House",
+      "",
+      [
+        "Rook",
+        "guard",
+        "Three lanterns mean there is a safe berth. If you see four, stop where you are.",
+        "We hung three lanterns and someone answered from outside the harbor. I had forgotten that part."
+      ],
+      [
+        "Pike",
+        "sailor",
+        "We keep the last berth clear for storm boats. Merrow calls it wasted space until the first storm. Then it's 'Captain's foresight'.",
+        "We keep the last berth clear for storm boats. Merrow calls it wasted space until the first storm. Then it's 'Captain's foresight'."
+      ]
+    ]
+  ],
+  "Glasswind": [
+    [
+      "Bellstep Guest Room",
+      "",
+      [
+        "Sister Sola",
+        "healer",
+        "Tovan's pupil leaves their practice mat by the door. I shake it out on clear mornings. They always remember to thank me, even when they forget the mat.",
+        "Tovan's pupil leaves their practice mat by the door. I shake it out on clear mornings. They always remember to thank me, even when they forget the mat."
+      ],
+      [
+        "Wayfarer Fen",
+        "worker",
+        "Take the level track to the citadel. Elowen sent me down that way with two broken straps and I made it.",
+        "I took the plain track home even after the high bridge reopened. I'd grown fond of the view."
+      ]
+    ],
+    [
+      "The Wind Readers' Lodge",
+      "",
+      [
+        "Reader Kyte",
+        "scholar",
+        "Korvane has the vents locked open. The wind hasn't changed its mind in weeks.",
+        "We made a wind vane with a bent nail. I've spent my life reading the wind, and I still went outside to watch it turn."
+      ],
+      [
+        "Pela",
+        "woman",
+        "Seren used to practice saluting both sides on the dueling terrace. I can't tell a good lunge from a bad one, but I know good manners.",
+        "Seren used to practice saluting both sides on the dueling terrace. I can't tell a good lunge from a bad one, but I know good manners."
+      ]
+    ]
+  ],
+  "Gloamfen": [
+    [
+      "Stillhour Watch",
+      "",
+      [
+        "Lamplighter Olwen",
+        "elder_woman",
+        "Eira told me to leave the lamp burning after dawn. I understand now. Dawn hasn't reached every house.",
+        "I blew the lamp out in full daylight. Went back twice to check it. On the third trip I brought the washing instead."
+      ],
+      [
+        "Warden Cett",
+        "guard",
+        "Eidra's gate is on the level road. Kerris took the trail by the lamps and came back without a drop of mud.",
+        "I walked the road to take down the night signs. Someone had already hung ordinary directions in their places."
+      ]
+    ],
+    [
+      "The Funeral Kitchens",
+      "",
+      [
+        "Cook Adra",
+        "woman",
+        "I count bowls before I count chairs. People who don't want to sit still need to eat. Selene remembers that without being told.",
+        "I count bowls before I count chairs. People who don't want to sit still need to eat. Selene remembers that without being told."
+      ],
+      [
+        "Mournkeeper Jori",
+        "warden",
+        "People ask me what they ought to say at a wake. Tell a small, true thing. The time someone fixed a chair counts. You don't have to make them a saint.",
+        "People ask me what they ought to say at a wake. Tell a small, true thing. The time someone fixed a chair counts. You don't have to make them a saint."
+      ]
+    ]
+  ]
+}

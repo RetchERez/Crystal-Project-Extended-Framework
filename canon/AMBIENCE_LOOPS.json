@@ -1,0 +1,122 @@
+[
+  {
+    "key": "forest",
+    "title": "Thornwake canopy",
+    "cue": 112,
+    "enum": "HS_Forest",
+    "prompt": "A lush temperate forest canopy heard from a footpath. Soft layered leaf rustling, a few scattered distant small birds and subtle insect texture. A restful living forest, gentle open air, no strong gusts. Seamless continuous environmental ambience loop, steady perspective and level, no introduction or fade-out, no melody, no instruments, no speech, no sudden loud events. Suitable as a quiet background under RPG dialogue and occasional music.",
+    "volume": 0.38
+  },
+  {
+    "key": "heights",
+    "title": "Glasswind highlands",
+    "cue": 113,
+    "enum": "HS_Heights",
+    "prompt": "A high mountain monastery footpath. Steady airy wind through old stone arches, very subtle rope bridge tension creaks and occasional distant tiny chime movement, spacious clear air. No storm, no sharp ringing. Seamless continuous environmental ambience loop, steady perspective and level, no introduction or fade-out, no melody, no instruments, no speech, no sudden loud events. Suitable as a quiet background under RPG dialogue and occasional music.",
+    "volume": 0.32
+  },
+  {
+    "key": "coast",
+    "title": "Duskwater harbor",
+    "cue": 114,
+    "enum": "HS_Coast",
+    "prompt": "A quiet old wooden harbor beside the sea. Gentle small waves against pilings, sparse distant gulls, restrained rigging taps and soft timber movement. Close sheltered water and open coastal air, no large crashing surf. Seamless steady loop, no intro or fade, no melody, speech or loud events. Quiet environmental background for dialogue.",
+    "volume": 0.35
+  },
+  {
+    "key": "forge",
+    "title": "Emberfall volcanic forge",
+    "cue": 115,
+    "enum": "HS_Forge",
+    "prompt": "A fantasy volcanic mining district heard at a safe distance. Low textured geological rumble, dry ash breeze and very faint distant irregular forge work. Restrained and warm, no explosions, no loud sub bass, no combat-like impacts. Seamless steady loop, no intro or fade, no melody, speech or loud events. Quiet environmental background for dialogue.",
+    "volume": 0.3
+  },
+  {
+    "key": "astral",
+    "title": "Astravale night air",
+    "cue": 116,
+    "enum": "HS_Astral",
+    "prompt": "A very quiet fantasy observatory on a clear night. Thin outdoor air, subtle nonmusical glass resonance as wind brushes crystal fixtures, tiny sparse mechanical settling sounds. Grounded environmental sound with much breathing room, no drones that form a musical note. Seamless steady loop, no intro or fade, no melody, speech or loud events. Quiet environmental background for dialogue.",
+    "volume": 0.3
+  },
+  {
+    "key": "marsh",
+    "title": "Gloamfen marsh",
+    "cue": 117,
+    "enum": "HS_Marsh",
+    "prompt": "An atmospheric freshwater marsh at dusk. A soft irregular bed of insects, occasional distant low frogs, reeds moving and tiny scattered water bubbles. Reflective rather than frightening, sparse natural sound sources, no loud close croaks. Seamless steady loop, no intro or fade, no melody, speech or loud events. Quiet environmental background for dialogue.",
+    "volume": 0.34
+  },
+  {
+    "key": "desert",
+    "title": "Sunchasm dry wind",
+    "cue": 118,
+    "enum": "HS_Desert",
+    "prompt": "A quiet desert settlement edge. Dry grains of sand moving gently over sandstone, light dry wind and subtle canvas awning movement at a distance. Warm spacious and restrained, no powerful storm or loud flapping. Seamless steady loop, no intro or fade, no melody, speech or loud events. Quiet environmental background for dialogue.",
+    "volume": 0.3
+  },
+  {
+    "key": "bells",
+    "title": "Bellsunder restored vale",
+    "cue": 119,
+    "enum": "HS_Bells",
+    "prompt": "An open grassy valley near restored ancient bell towers. A soft breeze through grass with very sparse distant mellow bell resonance, irregular and widely separated single bell sounds. No tune, no rhythmic ringing, no pealing or loud bells. Seamless steady loop, no intro or fade, no melody, speech or loud events. Quiet environmental background for dialogue.",
+    "volume": 0.3
+  },
+  {
+    "key": "roots",
+    "title": "Living root caverns",
+    "cue": 120,
+    "enum": "HS_Roots",
+    "prompt": "A sheltered cavern among enormous old tree roots. Soft infrequent low wood settling creaks, delicate isolated water drops and muted earthy air. Natural and spacious, no threatening growls or sudden snaps. Seamless steady loop, no intro or fade, no melody, speech or loud events. Quiet environmental background for dialogue.",
+    "volume": 0.3
+  },
+  {
+    "key": "tidal",
+    "title": "Tidal ruin chambers",
+    "cue": 121,
+    "enum": "HS_Tidal",
+    "prompt": "A sheltered tidal cave containing old stone ruins. Small gentle water laps, occasional droplets and distant muffled sea pressure with a short stone echo. No huge waves, no constant loud water roar. Seamless steady loop, no intro or fade, no melody, speech or loud events. Quiet environmental background for dialogue.",
+    "volume": 0.34
+  },
+  {
+    "key": "stone",
+    "title": "Ancient stone halls",
+    "cue": 122,
+    "enum": "HS_Stone",
+    "prompt": "A quiet abandoned stone hall. Low air moving through narrow stone joints, extremely subtle structural settling, a rare small distant drip with spacious natural room resonance. Understated, no ominous musical drone, no creatures or jump scares. Seamless steady loop, no intro or fade, no melody, speech or loud events. Quiet environmental background for dialogue.",
+    "volume": 0.3
+  },
+  {
+    "key": "mechanisms",
+    "title": "Observatory mechanisms",
+    "cue": 123,
+    "enum": "HS_Mechanisms",
+    "prompt": "An ancient fantasy observatory chamber with slowly moving instruments. Very soft irregular old brass gear movement, delicate glass settling and quiet room air. No regular clock rhythm, no loud machinery, no tones forming a melody. Seamless steady loop, no intro or fade, no melody, speech or loud events. Quiet environmental background for dialogue.",
+    "volume": 0.28
+  },
+  {
+    "key": "village",
+    "title": "Lantern Court village",
+    "cue": 124,
+    "enum": "HS_Village",
+    "prompt": "A peaceful small fantasy village courtyard in daylight. Gentle breeze, occasional distant small birds, indistinct very distant everyday village movement and soft footsteps far away. Welcoming and restful, no intelligible conversation, no close voices. Seamless steady loop, no intro or fade, no melody, speech or loud events. Quiet environmental background for dialogue.",
+    "volume": 0.24
+  },
+  {
+    "key": "spear",
+    "title": "Gaia's Spear living tree",
+    "cue": 125,
+    "enum": "HS_Spear",
+    "prompt": "Inside a huge hollow living tree serving as a welcoming fantasy refuge. Soft wooden structure creaks, diffuse leaves rustling overhead and subtle very distant everyday household work. Warm sheltered room air, quiet and comforting, no voices or music. Seamless steady loop, no intro or fade, no melody, speech or loud events. Quiet environmental background for dialogue.",
+    "volume": 0.28
+  },
+  {
+    "key": "castle",
+    "title": "Hollow Crown Castle",
+    "cue": 126,
+    "enum": "HS_Castle",
+    "prompt": "A ruined dark stone castle with open battlements and empty halls. Soft cold air through broken masonry, very distant loose chain movement and restrained deep structural creaks. Lonely solemn space, not a horror sting, no loud chain rattles or musical bass drone. Seamless steady loop, no intro or fade, no melody, speech or loud events. Quiet environmental background for dialogue.",
+    "volume": 0.31
+  }
+]

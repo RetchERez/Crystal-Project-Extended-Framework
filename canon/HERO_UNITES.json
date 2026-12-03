@@ -1,0 +1,220 @@
+[
+  {
+    "slot": 0,
+    "name": "Common Bell",
+    "heroes": [
+      "Cato",
+      "Maris"
+    ],
+    "realm": "Bellsunder",
+    "requires": "THS_Activity_Bellsunder_Done",
+    "tutor": "Accompanist Della",
+    "outfit": "Npc_ShrineMan",
+    "profile": "team_heal_cleanse",
+    "participant_mp": 8,
+    "effect": "Heals all living allies and clears their negative statuses.",
+    "hint": "Take Cato's spare pin from Underbell Passage, fit it to the common bell at the Last Chorus, then ring low, high, middle.",
+    "scene": [
+      "I could hear one note all the way from the clinic. Cato and Maris can make a craft of it if they'll try.",
+      "Cato: I can keep the low note going while you cross to the next bed.",
+      "Maris: Give them a breath between beats. They'll find the pulse and take it up themselves."
+    ]
+  },
+  {
+    "slot": 1,
+    "name": "Root and Talon",
+    "heroes": [
+      "Kael",
+      "Mira"
+    ],
+    "realm": "Thornwake",
+    "requires": "THS_Activity_Thornwake_Done",
+    "tutor": "Track Keeper Enna",
+    "outfit": "Npc_FarmerMaleA",
+    "profile": "physical_single",
+    "participant_mp": 6,
+    "effect": "Combines both heroes' attacks into one physical strike against a single enemy.",
+    "hint": "Help Seed Steward Iona reopen either nursery bed outside Brackenmeet.",
+    "scene": [
+      "Someone found claw marks beside the nursery Iona reopened. Kael traced the prints, and Mira recognized the kind of claw.",
+      "Kael: I can mark the opening, but it's away from the blade.",
+      "Mira: Give the call once. The hawk doesn't need to hear it twice."
+    ]
+  },
+  {
+    "slot": 2,
+    "name": "Crosswind Cut",
+    "heroes": [
+      "Seren",
+      "Elowen"
+    ],
+    "realm": "Glasswind",
+    "requires": "THS_Activity_Glasswind_Done",
+    "tutor": "Anchor Keeper Esrin",
+    "outfit": "Npc_WandererMaleC",
+    "profile": "physical_all",
+    "participant_mp": 7,
+    "effect": "Strikes all enemies with physical damage.",
+    "hint": "Check the Bluefeather Roost ribbon and secure Bellstep's supply track at the Aerial Reaches.",
+    "scene": [
+      "Seren and Elowen used the quiet side of the track to practice crossing a high wind together.",
+      "Seren: Come past my shoulder when I lower the blade. I'll clear the far side.",
+      "Elowen: I'll aim for the space you leave me. Nobody has to back into the wind."
+    ]
+  },
+  {
+    "slot": 3,
+    "name": "Sounding Line",
+    "heroes": [
+      "Finn",
+      "Saela"
+    ],
+    "realm": "Duskwater",
+    "requires": "THS_Activity_Duskwater_Done",
+    "tutor": "Quay Surveyor Vian",
+    "outfit": "Npc_SailorCaptain",
+    "profile": "magic_single",
+    "participant_mp": 6,
+    "effect": "Focuses magic on a single enemy.",
+    "hint": "Read the lost boat's marks at the Weeping Wreck and Saltglass Catacombs, then report the dry route to Tide Pilot Maren.",
+    "scene": [
+      "Two soundings are enough if somebody stays to hold the line. That lesson came back with the missing boat.",
+      "Finn: The chalk tells you where the stones were. I can set the next mark while you hold steady.",
+      "Saela: Keep your end loose. I want to feel the instant the line comes true."
+    ]
+  },
+  {
+    "slot": 4,
+    "name": "Shieldbeat",
+    "heroes": [
+      "Brann",
+      "Dara"
+    ],
+    "realm": "Emberfall",
+    "requires": "THS_Activity_Emberfall_Done",
+    "tutor": "Gate Mason Sef",
+    "outfit": "Npc_Blacksmith",
+    "profile": "party_guard",
+    "participant_mp": 7,
+    "effect": "Bolsters the defenses of all living allies.",
+    "hint": "Take the Ashen Marches crew's work order to the Crucible Underpass and finish one of the repairs.",
+    "scene": [
+      "The night crew managed a full shift after the first repair went out. Brann and Dara used an old march count to get everyone lifting together.",
+      "Brann: Three beats. One to plant, one to lift, one to move.",
+      "Dara: I'll take the weight until everyone's planted. Give the call when you see the last foot stop."
+    ]
+  },
+  {
+    "slot": 5,
+    "name": "False Dawn",
+    "heroes": [
+      "Lysandra",
+      "Ilyra"
+    ],
+    "realm": "Astravale",
+    "requires": "THS_Activity_Astravale_Done",
+    "tutor": "Night Reader Nym",
+    "outfit": "Npc_Mage",
+    "profile": "magic_all",
+    "participant_mp": 8,
+    "effect": "Strikes all enemies with magic damage.",
+    "hint": "Compare evidence from the Falling Archive and Dreamglass Basin and deliver it to Reader Halden in Luminrest.",
+    "scene": [
+      "We tried the water and glass again in the classroom. One light looked like three before we covered the panes.",
+      "Lysandra: I can hold the bright image until you find the true point of light.",
+      "Ilyra: I marked it on the glass. On my word, let all its doubles go at once."
+    ]
+  },
+  {
+    "slot": 6,
+    "name": "Wellspring Stitch",
+    "heroes": [
+      "Orren",
+      "Petra",
+      "Eira"
+    ],
+    "realm": "Sunchasm",
+    "requires": "THS_Activity_Sunchasm_Done",
+    "tutor": "Cistern Steward Senna",
+    "outfit": "Npc_ShrineMan",
+    "profile": "team_heal_cleanse",
+    "participant_mp": 10,
+    "effect": "Heals all living allies and clears their negative statuses.",
+    "hint": "Read the Lost Caravan's tally and settle one of its valid cargo claims at Manywells.",
+    "scene": [
+      "After the cargo settlement, the cistern keepers set aside clean water for the dispensary. Three visitors used it to make field dressings.",
+      "Orren: This water has been quiet since dawn. It will carry what you put in it.",
+      "Petra: I have the wash ready. The same measure for every wound.",
+      "Eira: Hold it while I tie the cloth. Leave enough room for the hand underneath to close."
+    ]
+  },
+  {
+    "slot": 7,
+    "name": "Silent Relay",
+    "heroes": [
+      "Tovan",
+      "Ren",
+      "Nyx"
+    ],
+    "realm": "Emberfall",
+    "requires": "THS_BOSS_AZRAKAR",
+    "tutor": "Watch Captain Isen",
+    "outfit": "Npc_WandererMaleC",
+    "profile": "physical_single",
+    "participant_mp": 8,
+    "effect": "Directs a combined physical strike against one enemy.",
+    "hint": "Defeat Azrakar, the Crownforge's Archdemon, then return to Cinderhold.",
+    "scene": [
+      "The Crownforge watch can hear boots from three passages away. After Azrakar's fall, the patrol practiced a way to pass without a call.",
+      "Tovan: I'll draw the weight onto my palm. It'll give a little when they're off balance.",
+      "Ren: I'll wait for that moment.",
+      "Nyx: Watch my left hand for the signal. It'll be the only thing I move."
+    ]
+  },
+  {
+    "slot": 8,
+    "name": "Stillhour Vigil",
+    "heroes": [
+      "Vesper",
+      "Auri",
+      "Selene"
+    ],
+    "realm": "Gloamfen",
+    "requires": "THS_SEAL_GLOAMFEN",
+    "tutor": "Vigil Keeper Neris",
+    "outfit": "Npc_OldWomanA",
+    "profile": "party_power",
+    "participant_mp": 9,
+    "effect": "Strengthens the attacks of all living allies.",
+    "hint": "Restore Gloamfen's Star-Seal in the Clockless Sepulcher, then return to Stillhour.",
+    "scene": [
+      "After the Star-Seal came back, we brought the old lantern out at dawn. Three companions stayed until the others had the nerve to step into the road.",
+      "Vesper: I'll stand on the far bank while they cross. I remember what fear does to the first step.",
+      "Auri: I'll keep the company near enough that they can hear us.",
+      "Selene: Leave the lantern on even after they go. Somebody always comes last."
+    ]
+  },
+  {
+    "slot": 9,
+    "name": "Borrowed Footsteps",
+    "heroes": [
+      "Kerris",
+      "Zahra",
+      "Rill"
+    ],
+    "realm": "Sunchasm",
+    "requires": "THS_BOSS_NAMARIS",
+    "tutor": "Caravan Director Samir",
+    "outfit": "Npc_MerchantArtisan",
+    "profile": "physical_all",
+    "participant_mp": 8,
+    "effect": "Strikes all enemies with a coordinated physical attack.",
+    "hint": "Defeat Namaris, the Palace's Archdemon, then return to Manywells.",
+    "scene": [
+      "Namaris left a whole road of extra footsteps. The caravan used them to rehearse moving as one across an open stretch.",
+      "Kerris: They can follow a print or they can follow a person. Give them only the print.",
+      "Zahra: I'll draw their eyes to the far side of the road.",
+      "Rill: I'll take the bow while you cross. The rest of the company knows when to follow."
+    ]
+  }
+]

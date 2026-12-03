@@ -1,0 +1,25 @@
+cast_index,job_id,job,name,realm,title
+1,7,Hunter,Kael,Thornwake,Pathfinder Of The Green Border
+2,23,Beastmaster,Mira,Thornwake,Keeper Of Unlikely Friends
+3,8,Shaman,Orren,Thornwake,Listener To The Roots
+4,1,Fencer,Seren,Glasswind,The Unfinished Duel
+5,5,Monk,Tovan,Glasswind,The Laughing Ascetic
+6,15,Valkyrie,Elowen,Glasswind,The Skybound Oath
+7,2,Rogue,Finn,Duskwater,An Honest Smuggler
+8,12,Nomad,Saela,Duskwater,The Wayfinder Without A Map
+9,14,Warlock,Vesper,Duskwater,Debtor To The Deep
+10,0,Warrior,Brann,Emberfall,Captain Without A Banner
+11,20,Samurai,Ren,Emberfall,The Blade That Waited
+12,10,Aegis,Dara,Emberfall,The Unbroken Shield
+13,3,Wizard,Lysandra,Astravale,Astronomer Of False Dawn
+14,21,Summoner,Auri,Astravale,Friend Of The Unseen
+15,13,Scholar,Ilyra,Astravale,Keeper Of Impossible Records
+16,6,Reaper,Selene,Gloamfen,A Friend To The Departed
+17,19,Assassin,Kerris,Gloamfen,Knife In The Lamplight
+18,16,Weaver,Eira,Gloamfen,Mender Of Unlived Days
+19,11,Dervish,Zahra,Sunchasm,Keeper Of Oasis Winds
+20,17,Chemist,Petra,Sunchasm,Alchemist Of The Last Spring
+21,22,Mimic,Rill,Sunchasm,The Actor Without A Face
+22,9,Beatsmith,Cato,Bellsunder,Forger Of Songs
+23,4,Cleric,Maris,Bellsunder,Healer Of The Unheard
+24,18,Ninja,Nyx,Bellsunder,The Nameless Messenger

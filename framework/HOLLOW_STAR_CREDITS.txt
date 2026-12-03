@@ -1,0 +1,21 @@
+THE HOLLOW STAR - CREDITS
+By RetchERezzed
+
+Campaign design, authored world, writing, code and production: RetchERezzed.
+Extended Framework and campaign-specific extensions: RetchERezzed.
+
+Created in collaboration with ElevenLabs.
+Nan narration uses the creator-selected Old Lady Anime voice.
+Original cinematic music and ambient sound effects were generated and mixed
+for this project using ElevenLabs. No voice clone was created for this update.
+https://elevenlabs.io/
+
+Cutscene illustrations are AI-assisted artwork produced under the creator's
+direction. AI-assisted production provenance is retained by the creator.
+
+Crystal Project and its original engine/content belong to Andrew Willman and
+their respective rights holders. Native game music and artwork are read from
+the player's owned installation and are not supplied in these patch packages.
+
+Mono.Cecil is used under its accompanying license. See the Framework's
+MONO CECIL LICENSE.txt. Other content retains its applicable rights and terms.

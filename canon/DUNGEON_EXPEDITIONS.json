@@ -1,0 +1,1767 @@
+{
+  "version": 1,
+  "author": "By RetchERezzed",
+  "floor_y": 104,
+  "room_clear_minimum": [
+    23,
+    19
+  ],
+  "corridor_width": 5,
+  "descent_tiles": 8,
+  "encounter_room_indices": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "cache_room_indices": [
+    3,
+    8,
+    9
+  ],
+  "regions": [
+    {
+      "region": "Thornwake",
+      "origin_xz": [
+        155,
+        175
+      ],
+      "column_vector": [
+        -34,
+        0
+      ],
+      "row_vector": [
+        0,
+        -30
+      ],
+      "rooms": [
+        {
+          "id": 0,
+          "name": "Rootward Vestibule",
+          "role": "descent_lobby",
+          "motif": "broken border inlay"
+        },
+        {
+          "id": 1,
+          "name": "The Seed Crossing",
+          "role": "crossing_gallery",
+          "motif": "paired corner piers"
+        },
+        {
+          "id": 2,
+          "name": "Grafting Benches",
+          "role": "workshop",
+          "motif": "offset work alcoves"
+        },
+        {
+          "id": 3,
+          "name": "Foresters Register",
+          "role": "map_archive",
+          "motif": "recessed record niches"
+        },
+        {
+          "id": 4,
+          "name": "Mosslit Refuge",
+          "role": "quiet_sanctuary",
+          "motif": "open resting bay"
+        },
+        {
+          "id": 5,
+          "name": "The Ring of Roots",
+          "role": "branching_court",
+          "motif": "four-way apron"
+        },
+        {
+          "id": 6,
+          "name": "Dry Waterwheel Hall",
+          "role": "reservoir_gallery",
+          "motif": "dry inset basin pattern"
+        },
+        {
+          "id": 7,
+          "name": "Canopy Remembrances",
+          "role": "overlook_alcove",
+          "motif": "deep side recess"
+        },
+        {
+          "id": 8,
+          "name": "The Unforgotten Names",
+          "role": "memory_annex",
+          "motif": "paired memorial alcoves"
+        },
+        {
+          "id": 9,
+          "name": "The Rootward Return",
+          "role": "return_gallery",
+          "motif": "loop-back stone bands"
+        },
+        {
+          "id": 10,
+          "name": "The Last Planting",
+          "role": "procession_hall",
+          "motif": "alternating procession strips"
+        },
+        {
+          "id": 11,
+          "name": "Veyras Deep Root",
+          "role": "seal_chamber",
+          "motif": "broad radial dais inlay"
+        }
+      ],
+      "network_identity": "branching_root_clusters",
+      "main_room_indices": [
+        0,
+        1,
+        2,
+        6,
+        9,
+        10,
+        11
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "inlay_pattern": "branching_roots",
+      "shape_pattern": [
+        "root_bays",
+        "chamfered",
+        "cross_bays",
+        "rectangular"
+      ],
+      "inlay_material_id": 119,
+      "room_centers_xz": [
+        [
+          155,
+          175
+        ],
+        [
+          121,
+          175
+        ],
+        [
+          87,
+          175
+        ],
+        [
+          53,
+          175
+        ],
+        [
+          155,
+          141
+        ],
+        [
+          121,
+          141
+        ],
+        [
+          87,
+          141
+        ],
+        [
+          53,
+          141
+        ],
+        [
+          121,
+          107
+        ],
+        [
+          87,
+          107
+        ],
+        [
+          87,
+          73
+        ],
+        [
+          53,
+          73
+        ]
+      ],
+      "layout_version": 2
+    },
+    {
+      "region": "Glasswind",
+      "origin_xz": [
+        657,
+        88
+      ],
+      "column_vector": [
+        34,
+        0
+      ],
+      "row_vector": [
+        0,
+        28
+      ],
+      "rooms": [
+        {
+          "id": 0,
+          "name": "Windbreak Vestibule",
+          "role": "descent_lobby",
+          "motif": "broken border inlay"
+        },
+        {
+          "id": 1,
+          "name": "The Broken Span",
+          "role": "crossing_gallery",
+          "motif": "paired corner piers"
+        },
+        {
+          "id": 2,
+          "name": "Kitewrights Benches",
+          "role": "workshop",
+          "motif": "offset work alcoves"
+        },
+        {
+          "id": 3,
+          "name": "The Lost Bearings",
+          "role": "map_archive",
+          "motif": "recessed record niches"
+        },
+        {
+          "id": 4,
+          "name": "Still-Air Refuge",
+          "role": "quiet_sanctuary",
+          "motif": "open resting bay"
+        },
+        {
+          "id": 5,
+          "name": "The Compass Court",
+          "role": "branching_court",
+          "motif": "four-way apron"
+        },
+        {
+          "id": 6,
+          "name": "The Dry Tarn",
+          "role": "reservoir_gallery",
+          "motif": "dry inset basin pattern"
+        },
+        {
+          "id": 7,
+          "name": "The Watchers Shelf",
+          "role": "overlook_alcove",
+          "motif": "deep side recess"
+        },
+        {
+          "id": 8,
+          "name": "The Weather Record",
+          "role": "memory_annex",
+          "motif": "paired memorial alcoves"
+        },
+        {
+          "id": 9,
+          "name": "The Returning Draft",
+          "role": "return_gallery",
+          "motif": "loop-back stone bands"
+        },
+        {
+          "id": 10,
+          "name": "The High Procession",
+          "role": "procession_hall",
+          "motif": "alternating procession strips"
+        },
+        {
+          "id": 11,
+          "name": "Korvanes Unmoored Seat",
+          "role": "seal_chamber",
+          "motif": "broad radial dais inlay"
+        }
+      ],
+      "network_identity": "long_split_wind_galleries",
+      "main_room_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        11
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          5,
+          11
+        ]
+      ],
+      "inlay_pattern": "paired_galleries",
+      "shape_pattern": [
+        "rectangular",
+        "long_bays",
+        "chamfered",
+        "rectangular"
+      ],
+      "inlay_material_id": 119,
+      "room_centers_xz": [
+        [
+          657,
+          88
+        ],
+        [
+          691,
+          88
+        ],
+        [
+          725,
+          88
+        ],
+        [
+          759,
+          88
+        ],
+        [
+          793,
+          88
+        ],
+        [
+          827,
+          88
+        ],
+        [
+          657,
+          124
+        ],
+        [
+          691,
+          124
+        ],
+        [
+          725,
+          124
+        ],
+        [
+          759,
+          124
+        ],
+        [
+          793,
+          124
+        ],
+        [
+          827,
+          124
+        ]
+      ],
+      "layout_version": 2
+    },
+    {
+      "region": "Astravale",
+      "origin_xz": [
+        849,
+        175
+      ],
+      "column_vector": [
+        -34,
+        0
+      ],
+      "row_vector": [
+        0,
+        30
+      ],
+      "rooms": [
+        {
+          "id": 0,
+          "name": "Moonward Vestibule",
+          "role": "descent_lobby",
+          "motif": "broken border inlay"
+        },
+        {
+          "id": 1,
+          "name": "The Split Meridian",
+          "role": "crossing_gallery",
+          "motif": "paired corner piers"
+        },
+        {
+          "id": 2,
+          "name": "Lensgrinders Hall",
+          "role": "workshop",
+          "motif": "offset work alcoves"
+        },
+        {
+          "id": 3,
+          "name": "The Night Charts",
+          "role": "map_archive",
+          "motif": "recessed record niches"
+        },
+        {
+          "id": 4,
+          "name": "The Dark-Sky Refuge",
+          "role": "quiet_sanctuary",
+          "motif": "open resting bay"
+        },
+        {
+          "id": 5,
+          "name": "The Turning Court",
+          "role": "branching_court",
+          "motif": "four-way apron"
+        },
+        {
+          "id": 6,
+          "name": "The Empty Reflector",
+          "role": "reservoir_gallery",
+          "motif": "dry inset basin pattern"
+        },
+        {
+          "id": 7,
+          "name": "The Witnessed Horizon",
+          "role": "overlook_alcove",
+          "motif": "deep side recess"
+        },
+        {
+          "id": 8,
+          "name": "The Names of Stars",
+          "role": "memory_annex",
+          "motif": "paired memorial alcoves"
+        },
+        {
+          "id": 9,
+          "name": "The Homeward Meridian",
+          "role": "return_gallery",
+          "motif": "loop-back stone bands"
+        },
+        {
+          "id": 10,
+          "name": "The Last Alignment",
+          "role": "procession_hall",
+          "motif": "alternating procession strips"
+        },
+        {
+          "id": 11,
+          "name": "Serephos Unlit Orrery",
+          "role": "seal_chamber",
+          "motif": "broad radial dais inlay"
+        }
+      ],
+      "network_identity": "hollow_observatory_orbit",
+      "main_room_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        11
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          9,
+          7
+        ]
+      ],
+      "inlay_pattern": "cloister_rings",
+      "shape_pattern": [
+        "cloister_bays",
+        "chamfered",
+        "rectangular",
+        "cloister_bays"
+      ],
+      "inlay_material_id": 119,
+      "room_centers_xz": [
+        [
+          849,
+          175
+        ],
+        [
+          815,
+          175
+        ],
+        [
+          781,
+          175
+        ],
+        [
+          747,
+          175
+        ],
+        [
+          747,
+          205
+        ],
+        [
+          747,
+          235
+        ],
+        [
+          849,
+          205
+        ],
+        [
+          849,
+          235
+        ],
+        [
+          849,
+          265
+        ],
+        [
+          815,
+          265
+        ],
+        [
+          781,
+          265
+        ],
+        [
+          747,
+          265
+        ]
+      ],
+      "layout_version": 2
+    },
+    {
+      "region": "Bellsunder",
+      "origin_xz": [
+        817,
+        645
+      ],
+      "column_vector": [
+        -34,
+        0
+      ],
+      "row_vector": [
+        0,
+        30
+      ],
+      "rooms": [
+        {
+          "id": 0,
+          "name": "Hushed Vestibule",
+          "role": "descent_lobby",
+          "motif": "broken border inlay"
+        },
+        {
+          "id": 1,
+          "name": "The Counterpoint Hall",
+          "role": "crossing_gallery",
+          "motif": "paired corner piers"
+        },
+        {
+          "id": 2,
+          "name": "Bellwrights Workshop",
+          "role": "workshop",
+          "motif": "offset work alcoves"
+        },
+        {
+          "id": 3,
+          "name": "The Choir Register",
+          "role": "map_archive",
+          "motif": "recessed record niches"
+        },
+        {
+          "id": 4,
+          "name": "The Silent Refuge",
+          "role": "quiet_sanctuary",
+          "motif": "open resting bay"
+        },
+        {
+          "id": 5,
+          "name": "The Resonance Court",
+          "role": "branching_court",
+          "motif": "four-way apron"
+        },
+        {
+          "id": 6,
+          "name": "The Empty Font",
+          "role": "reservoir_gallery",
+          "motif": "dry inset basin pattern"
+        },
+        {
+          "id": 7,
+          "name": "The Listening Balcony",
+          "role": "overlook_alcove",
+          "motif": "deep side recess"
+        },
+        {
+          "id": 8,
+          "name": "The Unstruck Names",
+          "role": "memory_annex",
+          "motif": "paired memorial alcoves"
+        },
+        {
+          "id": 9,
+          "name": "The Returning Chord",
+          "role": "return_gallery",
+          "motif": "loop-back stone bands"
+        },
+        {
+          "id": 10,
+          "name": "The Final Procession",
+          "role": "procession_hall",
+          "motif": "alternating procession strips"
+        },
+        {
+          "id": 11,
+          "name": "Threnodys Quiet Seat",
+          "role": "seal_chamber",
+          "motif": "broad radial dais inlay"
+        }
+      ],
+      "network_identity": "nave_transepts_and_cloisters",
+      "main_room_indices": [
+        0,
+        1,
+        2,
+        3,
+        10,
+        11
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "inlay_pattern": "bell_arcs",
+      "shape_pattern": [
+        "cross_bays",
+        "rectangular",
+        "arched_bays",
+        "chamfered"
+      ],
+      "inlay_material_id": 119,
+      "room_centers_xz": [
+        [
+          817,
+          645
+        ],
+        [
+          817,
+          615
+        ],
+        [
+          817,
+          585
+        ],
+        [
+          817,
+          555
+        ],
+        [
+          783,
+          615
+        ],
+        [
+          783,
+          585
+        ],
+        [
+          783,
+          555
+        ],
+        [
+          851,
+          615
+        ],
+        [
+          851,
+          585
+        ],
+        [
+          851,
+          555
+        ],
+        [
+          817,
+          525
+        ],
+        [
+          817,
+          495
+        ]
+      ],
+      "layout_version": 2
+    },
+    {
+      "region": "Sunchasm",
+      "origin_xz": [
+        815,
+        832
+      ],
+      "column_vector": [
+        -34,
+        0
+      ],
+      "row_vector": [
+        0,
+        -30
+      ],
+      "rooms": [
+        {
+          "id": 0,
+          "name": "Shadebound Vestibule",
+          "role": "descent_lobby",
+          "motif": "broken border inlay"
+        },
+        {
+          "id": 1,
+          "name": "The Caravan Crossing",
+          "role": "crossing_gallery",
+          "motif": "paired corner piers"
+        },
+        {
+          "id": 2,
+          "name": "The Menders Hall",
+          "role": "workshop",
+          "motif": "offset work alcoves"
+        },
+        {
+          "id": 3,
+          "name": "The Route Register",
+          "role": "map_archive",
+          "motif": "recessed record niches"
+        },
+        {
+          "id": 4,
+          "name": "The Cool-Stone Refuge",
+          "role": "quiet_sanctuary",
+          "motif": "open resting bay"
+        },
+        {
+          "id": 5,
+          "name": "The Traders Court",
+          "role": "branching_court",
+          "motif": "four-way apron"
+        },
+        {
+          "id": 6,
+          "name": "The Dry Cistern",
+          "role": "reservoir_gallery",
+          "motif": "dry inset basin pattern"
+        },
+        {
+          "id": 7,
+          "name": "The Distant Cairn",
+          "role": "overlook_alcove",
+          "motif": "deep side recess"
+        },
+        {
+          "id": 8,
+          "name": "The Travellers Names",
+          "role": "memory_annex",
+          "motif": "paired memorial alcoves"
+        },
+        {
+          "id": 9,
+          "name": "The Homeward Passage",
+          "role": "return_gallery",
+          "motif": "loop-back stone bands"
+        },
+        {
+          "id": 10,
+          "name": "The Last Caravan",
+          "role": "procession_hall",
+          "motif": "alternating procession strips"
+        },
+        {
+          "id": 11,
+          "name": "Namaris Mirage Seat",
+          "role": "seal_chamber",
+          "motif": "broad radial dais inlay"
+        }
+      ],
+      "network_identity": "offset_caravan_courtyards",
+      "main_room_indices": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        8,
+        11
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "inlay_pattern": "nested_diamonds",
+      "shape_pattern": [
+        "chamfered",
+        "crypt_bays",
+        "chamfered",
+        "rectangular"
+      ],
+      "inlay_material_id": 119,
+      "room_centers_xz": [
+        [
+          815,
+          832
+        ],
+        [
+          781,
+          832
+        ],
+        [
+          781,
+          802
+        ],
+        [
+          815,
+          802
+        ],
+        [
+          747,
+          802
+        ],
+        [
+          713,
+          802
+        ],
+        [
+          713,
+          772
+        ],
+        [
+          747,
+          772
+        ],
+        [
+          747,
+          742
+        ],
+        [
+          781,
+          742
+        ],
+        [
+          781,
+          712
+        ],
+        [
+          747,
+          712
+        ]
+      ],
+      "layout_version": 2
+    },
+    {
+      "region": "Emberfall",
+      "origin_xz": [
+        544,
+        800
+      ],
+      "column_vector": [
+        34,
+        0
+      ],
+      "row_vector": [
+        0,
+        -30
+      ],
+      "rooms": [
+        {
+          "id": 0,
+          "name": "Ashward Vestibule",
+          "role": "descent_lobby",
+          "motif": "broken border inlay"
+        },
+        {
+          "id": 1,
+          "name": "The Riveted Crossing",
+          "role": "crossing_gallery",
+          "motif": "paired corner piers"
+        },
+        {
+          "id": 2,
+          "name": "The Coldsmiths Hall",
+          "role": "workshop",
+          "motif": "offset work alcoves"
+        },
+        {
+          "id": 3,
+          "name": "The Makers Register",
+          "role": "map_archive",
+          "motif": "recessed record niches"
+        },
+        {
+          "id": 4,
+          "name": "The Quenched Refuge",
+          "role": "quiet_sanctuary",
+          "motif": "open resting bay"
+        },
+        {
+          "id": 5,
+          "name": "The Hammer Court",
+          "role": "branching_court",
+          "motif": "four-way apron"
+        },
+        {
+          "id": 6,
+          "name": "The Empty Quench",
+          "role": "reservoir_gallery",
+          "motif": "dry inset basin pattern"
+        },
+        {
+          "id": 7,
+          "name": "The Surveyors Ledge",
+          "role": "overlook_alcove",
+          "motif": "deep side recess"
+        },
+        {
+          "id": 8,
+          "name": "The Forgemasters Names",
+          "role": "memory_annex",
+          "motif": "paired memorial alcoves"
+        },
+        {
+          "id": 9,
+          "name": "The Returning Shift",
+          "role": "return_gallery",
+          "motif": "loop-back stone bands"
+        },
+        {
+          "id": 10,
+          "name": "The Last Crucible",
+          "role": "procession_hall",
+          "motif": "alternating procession strips"
+        },
+        {
+          "id": 11,
+          "name": "Azrakars Iron Seat",
+          "role": "seal_chamber",
+          "motif": "broad radial dais inlay"
+        }
+      ],
+      "network_identity": "machine_spine_and_work_wings",
+      "main_room_indices": [
+        0,
+        1,
+        5,
+        6,
+        10,
+        11
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "inlay_pattern": "forge_cross",
+      "shape_pattern": [
+        "forge_bays",
+        "cross_bays",
+        "rectangular",
+        "forge_bays"
+      ],
+      "inlay_material_id": 119,
+      "room_centers_xz": [
+        [
+          544,
+          800
+        ],
+        [
+          544,
+          770
+        ],
+        [
+          510,
+          770
+        ],
+        [
+          476,
+          770
+        ],
+        [
+          510,
+          740
+        ],
+        [
+          544,
+          740
+        ],
+        [
+          544,
+          710
+        ],
+        [
+          578,
+          740
+        ],
+        [
+          612,
+          740
+        ],
+        [
+          578,
+          710
+        ],
+        [
+          544,
+          680
+        ],
+        [
+          544,
+          650
+        ]
+      ],
+      "layout_version": 2
+    },
+    {
+      "region": "Gloamfen",
+      "origin_xz": [
+        89,
+        842
+      ],
+      "column_vector": [
+        0,
+        -34
+      ],
+      "row_vector": [
+        -30,
+        0
+      ],
+      "rooms": [
+        {
+          "id": 0,
+          "name": "Reedward Vestibule",
+          "role": "descent_lobby",
+          "motif": "broken border inlay"
+        },
+        {
+          "id": 1,
+          "name": "The Hourless Crossing",
+          "role": "crossing_gallery",
+          "motif": "paired corner piers"
+        },
+        {
+          "id": 2,
+          "name": "The Lantern Workshop",
+          "role": "workshop",
+          "motif": "offset work alcoves"
+        },
+        {
+          "id": 3,
+          "name": "The Flood Register",
+          "role": "map_archive",
+          "motif": "recessed record niches"
+        },
+        {
+          "id": 4,
+          "name": "The Stillwater Refuge",
+          "role": "quiet_sanctuary",
+          "motif": "open resting bay"
+        },
+        {
+          "id": 5,
+          "name": "The Willow Court",
+          "role": "branching_court",
+          "motif": "four-way apron"
+        },
+        {
+          "id": 6,
+          "name": "The Drained Basin",
+          "role": "reservoir_gallery",
+          "motif": "dry inset basin pattern"
+        },
+        {
+          "id": 7,
+          "name": "The Watchers Bank",
+          "role": "overlook_alcove",
+          "motif": "deep side recess"
+        },
+        {
+          "id": 8,
+          "name": "The Remembered Hours",
+          "role": "memory_annex",
+          "motif": "paired memorial alcoves"
+        },
+        {
+          "id": 9,
+          "name": "The Returning Ferry",
+          "role": "return_gallery",
+          "motif": "loop-back stone bands"
+        },
+        {
+          "id": 10,
+          "name": "The Last Watch",
+          "role": "procession_hall",
+          "motif": "alternating procession strips"
+        },
+        {
+          "id": 11,
+          "name": "Eidras Waiting Seat",
+          "role": "seal_chamber",
+          "motif": "broad radial dais inlay"
+        }
+      ],
+      "network_identity": "lobed_willow_chain",
+      "main_room_indices": [
+        0,
+        3,
+        4,
+        7,
+        8,
+        11
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "inlay_pattern": "interlocking_roots",
+      "shape_pattern": [
+        "hollow_bays",
+        "root_bays",
+        "cross_bays",
+        "hollow_bays"
+      ],
+      "inlay_material_id": 143,
+      "room_centers_xz": [
+        [
+          89,
+          842
+        ],
+        [
+          55,
+          842
+        ],
+        [
+          55,
+          872
+        ],
+        [
+          89,
+          872
+        ],
+        [
+          72,
+          904
+        ],
+        [
+          38,
+          904
+        ],
+        [
+          38,
+          934
+        ],
+        [
+          72,
+          934
+        ],
+        [
+          89,
+          966
+        ],
+        [
+          55,
+          966
+        ],
+        [
+          55,
+          996
+        ],
+        [
+          89,
+          996
+        ]
+      ],
+      "layout_version": 2
+    },
+    {
+      "region": "Duskwater",
+      "origin_xz": [
+        144,
+        540
+      ],
+      "column_vector": [
+        34,
+        0
+      ],
+      "row_vector": [
+        0,
+        30
+      ],
+      "rooms": [
+        {
+          "id": 0,
+          "name": "Saltward Vestibule",
+          "role": "descent_lobby",
+          "motif": "broken border inlay"
+        },
+        {
+          "id": 1,
+          "name": "The Mariners Crossing",
+          "role": "crossing_gallery",
+          "motif": "paired corner piers"
+        },
+        {
+          "id": 2,
+          "name": "The Netmenders Hall",
+          "role": "workshop",
+          "motif": "offset work alcoves"
+        },
+        {
+          "id": 3,
+          "name": "The Tide Register",
+          "role": "map_archive",
+          "motif": "recessed record niches"
+        },
+        {
+          "id": 4,
+          "name": "The Leeward Refuge",
+          "role": "quiet_sanctuary",
+          "motif": "open resting bay"
+        },
+        {
+          "id": 5,
+          "name": "The Anchorage Court",
+          "role": "branching_court",
+          "motif": "four-way apron"
+        },
+        {
+          "id": 6,
+          "name": "The Empty Tidewell",
+          "role": "reservoir_gallery",
+          "motif": "dry inset basin pattern"
+        },
+        {
+          "id": 7,
+          "name": "The Lookouts Shelf",
+          "role": "overlook_alcove",
+          "motif": "deep side recess"
+        },
+        {
+          "id": 8,
+          "name": "The Boats That Returned",
+          "role": "memory_annex",
+          "motif": "paired memorial alcoves"
+        },
+        {
+          "id": 9,
+          "name": "The Homeward Wake",
+          "role": "return_gallery",
+          "motif": "loop-back stone bands"
+        },
+        {
+          "id": 10,
+          "name": "The Last Lantern",
+          "role": "procession_hall",
+          "motif": "alternating procession strips"
+        },
+        {
+          "id": 11,
+          "name": "Mournwakes Deep Seat",
+          "role": "seal_chamber",
+          "motif": "broad radial dais inlay"
+        }
+      ],
+      "network_identity": "quay_spine_and_dock_teeth",
+      "main_room_indices": [
+        0,
+        1,
+        5,
+        6,
+        10,
+        11
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "inlay_pattern": "quay_planks",
+      "shape_pattern": [
+        "long_bays",
+        "rectangular",
+        "quay_bays",
+        "chamfered"
+      ],
+      "inlay_material_id": 119,
+      "room_centers_xz": [
+        [
+          144,
+          540
+        ],
+        [
+          144,
+          574
+        ],
+        [
+          178,
+          574
+        ],
+        [
+          212,
+          574
+        ],
+        [
+          178,
+          608
+        ],
+        [
+          144,
+          608
+        ],
+        [
+          144,
+          642
+        ],
+        [
+          178,
+          642
+        ],
+        [
+          212,
+          642
+        ],
+        [
+          178,
+          676
+        ],
+        [
+          144,
+          676
+        ],
+        [
+          144,
+          710
+        ]
+      ],
+      "layout_version": 2
+    }
+  ]
+}

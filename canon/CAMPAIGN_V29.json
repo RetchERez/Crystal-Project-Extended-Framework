@@ -1,0 +1,333 @@
+{
+  "nan_quotes": [
+    "Sometimes what you think is unimportant is the most important thing. Life is like that.",
+    "There's another bowl in the cupboard. I put it there for whoever came in last.",
+    "Hang that cloak by the door, dear. You've brought enough of the weather in with you.",
+    "If a friend walks slowly, match their pace. You'll both see more of the road.",
+    "I'll leave the lamp on. Coming home is easier when you can see somebody waited.",
+    "Some mornings the finest thing you can do is put the kettle on for someone else.",
+    "The youngest roots are always thirsty. We were all new at something once.",
+    "If you're worried about tomorrow, help me chop these carrots. Supper comes first.",
+    "Whatever happened out there, you can sit down here. I'll listen while the bread cools.",
+    "Give the birds a minute before you set out. They have a whole song to finish.",
+    "I still have the ribbon. The cloth has worn thin. I cannot bring myself to mend it with another color.",
+    "I remember my mother's hands better than her finest dress. She always warmed the cup before she gave it to me.",
+    "I kept praying after I had no words left for it. Some nights, sitting by the window was all I could manage.",
+    "A name need not belong to a hero to deserve a place in the book. Leave room for the people who baked the bread.",
+    "When someone remembers you at last, give them time. Joy can leave a person quite unable to speak.",
+    "Do not hurry a friend through an old sorrow. Sit beside them. You need not find the right thing to say.",
+    "I have waited a lifetime. I can wait while you finish your supper.",
+    "When the lamps are out, this tree still creaks around us. I find the ordinary sounds comforting.",
+    "You can set that burden down beside the chair. It will still be there when you have had some sleep.",
+    "I used to think an answered prayer would end the waiting. Now I wait to hear your footsteps coming home."
+  ],
+  "nan_first_meeting": [
+    "I'm Nan. I was that little girl with the ribbon. My mother forgot her own child, but I never forgot her.",
+    "I was the only one who never forgot. I kept praying all these years. Tonight, you answered.",
+    "You, our Fallen Star, have come in our time of need."
+  ],
+  "opening": [
+    "Welcome to Gaia's Spear, the Lantern Concord's home inside the First Tree.",
+    "You're the warrior who fell from Heaven. These roots rang when you struck Lantern Hill. I'm glad you found the daylight.",
+    "I was that little girl with the ribbon. I alone have kept every memory. I kept praying all my life. Tonight, you answered.",
+    "When the Hollow Star fell, the Concord caught it in these roots. We asked the tree to shelter the memories our people could no longer bear to carry.",
+    "Now eight Archdemons are taking more than we offered. People lose whole days, loved ones' faces, even the sound of their own voices.",
+    "Gather three companions, then choose any road. Defeat its Archdemon and bring back that region's Star-Seal. Its people will remember, and its smiths can find their finer work again.",
+    "Each town has someone keeping a local record. They can point you to the Archdemon's lair and the other ruins worth exploring. No other demon stands between you and that choice.",
+    "Bring all eight seals to me. Together they can open the gates of Hollow Crown Castle, north of this tree."
+  ],
+  "progress": "Challenge the eight regional Archdemons in any order. Bring their Star-Seals to Gaia's Spear.",
+  "final_intro": [
+    "The seals remember how we made the wound. There was a keeper beneath the tree. We asked it to carry every memory people surrendered, and we never came back for it.",
+    "The old keeper is Vardrek, the Forgotten. It bound eight regions to its hunger. Each Archdemon guarded a different piece of what people had lost.",
+    "The Crown Gate is open. Take the causeway north. The Concord built that castle to guard the roots, and the keeper still waits in the old throne hall. Follow the lamps through the siege court."
+  ],
+  "ending": [
+    "At last, the old keeper opens its hands. The memories still caught beneath the castle find their way home.",
+    "Some memories will be hard to live with. The Concord will open a place at every table for anyone who needs to tell their story.",
+    "You remember the sky opening beneath you. When Nan props the door open, you step out to greet the people coming up the road.",
+    "A leaf has fallen into Nan's empty teacup."
+  ],
+  "final_boss": {
+    "name": "Vardrek",
+    "title": "the Forgotten",
+    "player_trial": "I can hold the moment Heaven fell away from you. Give me that memory. I have room for it.",
+    "greeting": "I held the first name until it stopped hurting. Give me the rest. I can make the roads quiet again."
+  },
+  "realms": {
+    "Thornwake": {
+      "boss": "Veyra",
+      "title": "The Root-Eater",
+      "dungeon_intro": "The Heartroot Labyrinth is choking under fresh roots. Veyra calls this a garden.",
+      "restored": "Thornwake's Star-Seal is yours. The roots loosen, and the earth takes a breath.",
+      "enemies": [
+        {
+          "name": "Strangler Root",
+          "texture_source_id": 188
+        },
+        {
+          "name": "Thorn Creeper",
+          "texture_source_id": 174
+        }
+      ],
+      "boss_texture_source_id": 38,
+      "inner_boss": "Myrgath",
+      "inner_title": "The Endless Spring",
+      "inner_intro": "Myrgath drinks the strength of every old tree to keep this one spring alive.",
+      "inner_texture_source_id": 192,
+      "seal_memory": "The seal remembers the first sapling planted over a grave. Its roots took hold when the gardener finally said the name aloud."
+    },
+    "Glasswind": {
+      "boss": "Korvane",
+      "title": "The Unmoored",
+      "dungeon_intro": "The Skyhook Citadel once kept the islands tethered. Korvane cut the last anchor.",
+      "restored": "Glasswind's Star-Seal is yours. Far below the Citadel, the wind has found its voice again.",
+      "enemies": [
+        {
+          "name": "Roving Gale",
+          "texture_source_id": 108
+        },
+        {
+          "name": "Skyhook Kite",
+          "texture_source_id": 322
+        }
+      ],
+      "boss_texture_source_id": 93,
+      "inner_boss": "Vaelith",
+      "inner_title": "The Chainless Tempest",
+      "inner_intro": "Korvane cut the anchors. Vaelith is the wind that rushed in, tearing loose the bonds that held the sky.",
+      "inner_texture_source_id": 222,
+      "seal_memory": "The seal remembers two bridge keepers cutting the rope to save the village below. Neither ever learned that the other survived."
+    },
+    "Duskwater": {
+      "boss": "Mournwake",
+      "title": "The Drowned Oracle",
+      "dungeon_intro": "The Drowned Observatory keeps its records in water. Mournwake has sealed every name inside.",
+      "restored": "Duskwater's Star-Seal is yours. The tide carries the names of people thought lost.",
+      "enemies": [
+        {
+          "name": "Surf Jelly",
+          "texture_source_id": 21
+        },
+        {
+          "name": "Lantern Jelly",
+          "texture_source_id": 167
+        }
+      ],
+      "boss_texture_source_id": 266,
+      "inner_boss": "Nerith",
+      "inner_title": "The Keeper of Last Words",
+      "inner_intro": "Nerith keeps the last words of the drowned. The whole coast can still hear them.",
+      "inner_texture_source_id": 170,
+      "seal_memory": "The seal remembers a widow who asked the keeper to hold one letter until her hands stopped shaking. She never took it back."
+    },
+    "Emberfall": {
+      "boss": "Azrakar",
+      "title": "The Iron Wyrm",
+      "dungeon_intro": "The Crownforge once made tools for the realm. Azrakar uses it to hammer people into armor.",
+      "restored": "Emberfall's Star-Seal is yours. The forge is quiet enough to hear water cooling the iron.",
+      "enemies": [
+        {
+          "name": "Clinker Salamander",
+          "texture_source_id": 60
+        },
+        {
+          "name": "Cinder Beetle",
+          "texture_source_id": 181
+        }
+      ],
+      "boss_texture_source_id": 319,
+      "inner_boss": "Caldrath",
+      "inner_title": "The Quenched King",
+      "inner_intro": "Azrakar filled the forge with living iron. Caldrath tends the fire that fuses every life into one.",
+      "inner_texture_source_id": 224,
+      "seal_memory": "The seal remembers a founder carrying a bell from the burning forge. His apprentice carried his name home."
+    },
+    "Astravale": {
+      "boss": "Serephos",
+      "title": "The False Star",
+      "dungeon_intro": "The Hollow Orrery fills the heavens with painted stars. Serephos has hidden the real sky.",
+      "restored": "Astravale's Star-Seal is yours. Above the Orrery, the real stars are coming through.",
+      "enemies": [
+        {
+          "name": "Star Shard",
+          "texture_source_id": 185
+        },
+        {
+          "name": "Orrery Keeper",
+          "texture_source_id": 284
+        }
+      ],
+      "boss_texture_source_id": 94,
+      "inner_boss": "Orastra",
+      "inner_title": "The Night Without Stars",
+      "inner_intro": "Serephos hid the true sky. Orastra means to snuff out the stars themselves.",
+      "inner_texture_source_id": 309,
+      "seal_memory": "The seal remembers a teacher drawing an unfamiliar sky for children who had lost their road home."
+    },
+    "Gloamfen": {
+      "boss": "Eidra",
+      "title": "The Hourless Queen",
+      "dungeon_intro": "The Clockless Sepulcher holds the hours Eidra stole. Even a candle here burns the same inch twice.",
+      "restored": "Gloamfen's Star-Seal is yours. The oldest clock in the Sepulcher has begun to tick.",
+      "enemies": [
+        {
+          "name": "Hourless Guard",
+          "texture_source_id": 140
+        },
+        {
+          "name": "Unburied Hour",
+          "texture_source_id": 54
+        }
+      ],
+      "boss_texture_source_id": 200,
+      "inner_boss": "Vhalis",
+      "inner_title": "The Borrowed Tomorrow",
+      "inner_intro": "Eidra stole the marsh's future. Vhalis has gathered every stolen morning into one body.",
+      "inner_texture_source_id": 98,
+      "seal_memory": "The seal remembers a watchkeeper who kept the lamp burning after dawn so a family could finish saying goodbye."
+    },
+    "Sunchasm": {
+      "boss": "Namaris",
+      "title": "The Thousand Faces",
+      "dungeon_intro": "The Palace of a Thousand Mirrors shows one face in every pane. Namaris erased the rest.",
+      "restored": "Sunchasm's Star-Seal is yours. The nearest mirror shows a face you know by heart.",
+      "enemies": [
+        {
+          "name": "Mirror Marionette",
+          "texture_source_id": 147
+        },
+        {
+          "name": "Hollow Mask",
+          "texture_source_id": 113
+        }
+      ],
+      "boss_texture_source_id": 221,
+      "inner_boss": "Istriel",
+      "inner_title": "The Nameless Reflection",
+      "inner_intro": "Namaris gave the mirrors a single face. Istriel has stepped out to fit that face onto everyone.",
+      "inner_texture_source_id": 97,
+      "seal_memory": "The seal remembers a caravan that broke its mirrors for shade and measured out the last water where everyone could see."
+    },
+    "Bellsunder": {
+      "boss": "Threnody",
+      "title": "The Silent Choir",
+      "dungeon_intro": "The Cathedral of Silence once held a hundred songs. Threnody permits only one.",
+      "restored": "Bellsunder's Star-Seal is yours. A cracked bell rings, and another answers in a different key.",
+      "enemies": [
+        {
+          "name": "Hushed Chorister",
+          "texture_source_id": 139
+        },
+        {
+          "name": "Bell Wraith",
+          "texture_source_id": 26
+        }
+      ],
+      "boss_texture_source_id": 63,
+      "inner_boss": "Talchor",
+      "inner_title": "The Last Note",
+      "inner_intro": "Talchor is the note that outlasted Threnody's choir. It still rings loudly enough to drown every voice.",
+      "inner_texture_source_id": 217,
+      "seal_memory": "The seal remembers an empty place in the choir. On the second night the singers left a measure of silence for it."
+    }
+  },
+  "hero_intros": {
+    "Kael": {
+      "selection": "A deer herd vanished into the roots. Show me tracks, and I'll listen to your prophecy. If you're going to find them, I'm coming.",
+      "arrival": "At the rootbound border trail in Thornwake, Kael measures a hoofprint against two fingers, then waves you off the fresh tracks."
+    },
+    "Mira": {
+      "selection": "Mind your boots. There's a nest under that fern. These creatures have lost enough homes; I'm going to find out what's driving them here.",
+      "arrival": "In Thornwake, Mira crouches in a clearing, coaxing a frightened creature out of a travel basket she has left open."
+    },
+    "Orren": {
+      "selection": "I hear a voice in the water under the roots. It knows things I never told anyone. I'd like someone else to hear it before I decide to trust it.",
+      "arrival": "In the old listening grove in Thornwake, Orren lifts his head from the water and checks whether you heard it too."
+    },
+    "Seren": {
+      "selection": "A fair duel? Gladly. A fixed result? I walked out of an entire order over that. Still waiting to feel brave about it.",
+      "arrival": "At the Glasswind dueling terrace, Seren finishes a precise salute, notices you watching, and quickly lowers her blade."
+    },
+    "Tovan": {
+      "selection": "The monks taught me to count my breaths. The wind likes to interrupt at three.",
+      "arrival": "At a windswept training step in Glasswind, Tovan catches his wandering practice mat and leaves space for a second person."
+    },
+    "Elowen": {
+      "selection": "I swore to keep the upper bridges safe. Then I looked down. An oath that leaves half the people stranded needs better wording.",
+      "arrival": "At the skyward watch in Glasswind, Elowen counts the people waiting below before checking the upper bridge."
+    },
+    "Finn": {
+      "selection": "I brought flour through a haunted tunnel once. The dockmaster still thinks I can bake.",
+      "arrival": "At the Duskwater landing, Finn tests a mooring knot while insisting, to nobody in particular, that the boat was borrowed."
+    },
+    "Saela": {
+      "selection": "Give me a clear sky and I'll get us home. We can work out which home on the way.",
+      "arrival": "At the caravan rest on the dark shore, Saela checks the skies over Duskwater, then makes room beside her pack."
+    },
+    "Vesper": {
+      "selection": "A sea spirit saved my village. Someone keeps calling in its debt. I'd like to know who's speaking before I sign away anything else.",
+      "arrival": "At the tide-worn pact stone in Duskwater, Vesper reads an old inscription, her thumb covering the place where she signed."
+    },
+    "Brann": {
+      "selection": "My captain abandoned a pass full of villagers. I stayed. If we're taking that road again, we count who's coming back before anyone starts calling it glory.",
+      "arrival": "On the Emberfall guard road, Brann checks the straps of a discarded pack before looking for its owner."
+    },
+    "Ren": {
+      "selection": "I once obeyed an order to turn a family from our gate. I remember their faces better than the order. I would like to choose differently this time.",
+      "arrival": "At the quiet blade shrine in Emberfall, Ren straightens a stranger's offering, then steps aside to hear what brings you there."
+    },
+    "Dara": {
+      "selection": "Need someone to hold a gate? I can do that. Need someone to ask why it's shut? Even better. I've had practice at both.",
+      "arrival": "At the broken shield gate in Emberfall, Dara tests a hinge and wipes the rust on the hem of her old uniform."
+    },
+    "Lysandra": {
+      "selection": "That star was three fingers west of the lake last night. Stars have better manners than that.",
+      "arrival": "On the astronomer's observation deck in Astravale, Lysandra searches for a pencil already tucked behind her ear."
+    },
+    "Auri": {
+      "selection": "You can sit there. My friend doesn't mind sharing; she just wants you to ask first. Most spirits do. People tend to skip that part.",
+      "arrival": "At the unseen friends' crossing in Astravale, Auri shifts along the bench to make room for someone you cannot see."
+    },
+    "Ilyra": {
+      "selection": "I found nine accounts of yesterday. Three of them disagree on whether it rained indoors.",
+      "arrival": "On the impossible archive steps in Astravale, Ilyra balances two open books and asks you which day you think it is."
+    },
+    "Selene": {
+      "selection": "You needn't whisper. The dead don't mind laughter. It's the families I'm worried about; some have been waiting years to finish one funeral.",
+      "arrival": "On the Gloamfen memorial path, Selene brushes a grave marker clean and waits while a family finishes talking."
+    },
+    "Kerris": {
+      "selection": "The cult sent me after witnesses. I remember every name. If we're going back there, I want to find out who still answers.",
+      "arrival": "In the lamplit ambush lane in Gloamfen, Kerris checks both exits, then moves where you can see her hands."
+    },
+    "Eira": {
+      "selection": "Wait, hold still! I can see two ways this moment could go. Oh. In both of them I forget to introduce myself. Eira. Hello.",
+      "arrival": "On the mender's bridge in Gloamfen, Eira follows two possible moments with one finger, nearly dropping her sewing basket."
+    },
+    "Zahra": {
+      "selection": "I hauled supplies over these canyons before the mirrors came. Tell me whose well ran dry and I'll show you the road. I can carry my own share.",
+      "arrival": "At the oasis wind court in Sunchasm, Zahra tightens a cargo strap and invites you to inspect her very practical dancing shoes."
+    },
+    "Petra": {
+      "selection": "The buried spring does strange things to medicine. Write down what happens, even if it embarrasses me. Especially then.",
+      "arrival": "At the last spring workshop in Sunchasm, Petra relabels a vial, checks her notebook, and relabels it again."
+    },
+    "Rill": {
+      "selection": "My reflection took another booking. I said it could keep the part if it learned its own lines.",
+      "arrival": "At the faceless actor's stage in Sunchasm, Rill bows to you, then glances at a mirror to see whether it bowed too."
+    },
+    "Cato": {
+      "selection": "Hear that bell? Three cracks and still in tune. Lovely work. I can tell you who cast it, but don't ask me to sing over Threnody.",
+      "arrival": "At the bellfoundry approach in Bellsunder, Cato taps a damaged casting and listens until its last vibration fades."
+    },
+    "Maris": {
+      "selection": "The cult took their voices. It didn't take away what they had to say. Sit down if you're hurt; you can tell me the rest while I work.",
+      "arrival": "On the unheard chapel path in Bellsunder, Maris re-ties a child's bandage without interrupting the story the family is telling her."
+    },
+    "Nyx": {
+      "selection": "I deliver letters. No, you don't need my real name for the receipt. Tell me who needs the message, and I'll find them.",
+      "arrival": "On the messenger's upper track in Bellsunder, Nyx checks a letter's seal, then turns it over before you can read the address."
+    }
+  }
+}

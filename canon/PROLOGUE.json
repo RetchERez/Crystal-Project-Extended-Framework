@@ -1,0 +1,119 @@
+{
+  "title": "The Falling Star",
+  "total_seconds": 138,
+  "narration_base_id": 100,
+  "track_base_id": 200,
+  "voice_name": "Old Lady Anime",
+  "voice_model": "eleven_multilingual_v2",
+  "scenes": [
+    {
+      "key": "castle",
+      "text": "We blamed old age. Then a mother forgot her child's face. Beneath Hollow Crown Castle, a star once kept our sorrows. Now it was taking more.",
+      "seconds": 27,
+      "image_index": 0,
+      "voice_delay_seconds": 8,
+      "minimum_sentence_pause_seconds": 0.65,
+      "first_sentence_pause_seconds": 1.1
+    },
+    {
+      "key": "keeper",
+      "text": "Vardrek, the Forgotten, had guarded those sorrows. Now he steals the memories that make us who we are. Eight Archdemons bind the realms to his star. Break their seals, and those memories can return.",
+      "seconds": 21,
+      "image_index": 1,
+      "voice_delay_seconds": 0.5,
+      "minimum_sentence_pause_seconds": 0.65
+    },
+    {
+      "key": "prayer",
+      "text": "One little girl kept her mother's ribbon. Her mother no longer knew her. But the girl remembered. That night, she asked Heaven for one thing. Let her remember me.",
+      "seconds": 19,
+      "image_index": 2,
+      "voice_delay_seconds": 0.5,
+      "minimum_sentence_pause_seconds": 0.65
+    },
+    {
+      "key": "ward",
+      "text": "All her life, she kept praying. You heard her at last, beyond the clouds. You were sworn to guard Heaven's gate. Its ward kept Vardrek's darkness below, and no angel was permitted to cross. Your orders were clear. Hold your post. But her voice was fading.",
+      "seconds": 29,
+      "image_index": 3,
+      "voice_delay_seconds": 0.5,
+      "minimum_sentence_pause_seconds": 0.65
+    },
+    {
+      "key": "fall",
+      "text": "You stepped through. The ward tore away your wings, and with them, Heaven's strength. You fell toward a world that would never know what answering had cost. Through the storm, you held on to that little girl's prayer.",
+      "seconds": 23,
+      "image_index": 4,
+      "voice_delay_seconds": 0.5,
+      "minimum_sentence_pause_seconds": 0.65
+    },
+    {
+      "key": "cavern",
+      "text": "The hillside broke. In the dark, you heard water running toward daylight. The road to Vardrek would need courage, and friends. First, dear heart, you had to stand.",
+      "seconds": 19,
+      "image_index": 5,
+      "voice_delay_seconds": 0,
+      "minimum_sentence_pause_seconds": 0.65
+    }
+  ],
+  "welcome": {
+    "key": "nan",
+    "seconds": 6,
+    "voice_name": "Old Lady Anime",
+    "text": "Easy, dear. You're safe. I'm Nan!",
+    "image_index": 6,
+    "voice_seed": 171925,
+    "voice_delay_seconds": 0.5
+  },
+  "voice_settings": {
+    "stability": 0.6,
+    "similarityBoost": 0.72,
+    "style": 0.28,
+    "useSpeakerBoost": true,
+    "speed": 0.78
+  },
+  "delivery": "Warm animated-fantasy storyteller. Mature female character voice, clear supported speech, gentle expression and unhurried sentence pauses. No frail, breathy, hushed or whispered acting.",
+  "music_prompt": "Original instrumental fantasy JRPG opening overture, exactly 130 seconds, composed as one continuous story. Inspired by the emotional warmth and memorable melodic writing of early CD-era Japanese role-playing adventures, but entirely original music, no existing game melodies. High-quality expressive acoustic ensemble with lyrical flute and oboe, warm sustained strings, harp and acoustic guitar, celesta, rounded bass, restrained orchestral percussion. Romantic, haunting, adventurous, intimate and humane; a clear memorable melody from the opening second and natural musical development. Moderate 76 BPM with generous room for an elderly female storyteller; no vocals, lyrics or choir competing with narration. Story: 0-20 seconds, Hollow Crown Castle and a sorrow-keeping star turning predatory, dark strings and a melancholy oboe theme; 20-42, Vardrek steals identities and eight Archdemons bind the realms, deepen the theme with descending harmony and restrained timpani; 42-63, a little girl holding her forgotten mothers ribbon prays to remember her, tender flute, harp and acoustic guitar, emotionally moving rather than sentimental; 63-86, an angel hears the prayer beyond Heavens gate and defies orders, solemn noble strings rising toward a brave melody; 86-110, the ward tears away the angels wings and strength as they fall through a storm, urgent flowing descending arpeggios, expressive strings and percussion, no abrupt section cut; 110-130, a hillside cavern, water toward daylight and the hope of friendship, the tender flute theme returns with celesta and resolves quietly with fragile courage. Seamless continuous musical flow at every story transition, no silence, no restarts, no per-section fades. Fuller and more expressive sound quality than 16-bit sampled music; avoid thin chiptune bleeps, modern trailer bombast, drones, long ambient introductions and hyper-compression.",
+  "voice_provenance_manifest": "old_lady_anime/voice_metadata.json",
+  "opening": {
+    "text": "~ Prologue ~",
+    "title_start_frame": 30,
+    "title_fade_in_frames": 60,
+    "title_hold_until_frame": 240,
+    "title_end_frame": 330,
+    "music_start_frame": 360,
+    "image_start_frame": 420,
+    "image_fade_frames": 36,
+    "voice_start_frame": 480
+  },
+  "music_length_seconds": 114,
+  "music_source": {
+    "mode": "Restore exact original pre-star-art recording without tempo or pitch change; final fade before impact",
+    "file": "work\\prologue_flow_20261119\\Before\\assets\\prologue\\audio\\score.mp3",
+    "sha256": "fd007a0a27ac0264e5d91ed16f1b19fedabbaa536b8216cbb30e9d60f3d77205",
+    "original_seconds": 130
+  },
+  "lore": {
+    "nan": "Nan is the little girl whose prayer the angel answered. She alone was never robbed of her memories. She reveals her identity after the cave escape, including regular dialogue if the cutscene is skipped.",
+    "memory_restoration": "Every regional Archdemon holds its own region's memories. Victories restore regions individually; Nan is never affected.",
+    "chronology": "Nan prayed as a child and continued praying throughout her life. The angel finally hears and answers her now, and falls recently. No time distortion or prolonged fall."
+  },
+  "landing": {
+    "scene_index": 5,
+    "fade_frames": 60,
+    "black_pause_frames": 60,
+    "crash_frame": 120,
+    "post_crash_pause_frames": 60,
+    "wake_frame": 180,
+    "end_frame": 1140,
+    "native_crash": true,
+    "narrated_wake": true,
+    "visual_wake_frame": 180,
+    "music_silent_from_seconds": 120
+  },
+  "duration_policy": {
+    "max_total_seconds": 210,
+    "user_requested_full_restore": true,
+    "note": "User explicitly chose full older narration over prior90second cap."
+  }
+}

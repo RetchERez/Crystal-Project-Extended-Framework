@@ -1,0 +1,6 @@
+{
+  "prompt": "Original instrumental fantasy JRPG ending theme, exactly 65 seconds, no singing, no speech, no choir, no lyrics. Warm expressive chamber orchestra: flute and oboe, singing strings, harp, acoustic guitar, celesta, rounded bass and a very restrained soft timpani roll only at the first release. 76 BPM. Emotional, humane, hopeful and memorable, sophisticated melodic writing, no existing game melodies. 0-8seconds release the final dark tension as a fallen crown dissolves;8-21 a clear hopeful flute melody as stolen memories return to eight realms;21-34 warm flowing strings and harp as companions help people reopen roads;34-49 tender intimate piano and oboe for an elderly woman whose childhood prayer was finally answered;49-61 the melody rises gently into warm major-key homecoming;61-65 a complete resolved final cadence with a soft natural reverb tail, no abrupt cutoff. One continuous composed piece with graceful transitions and no silence or per-section restarts. No dramatic action section, trailer percussion, sinister drones, battle ostinato, bombast, excessive compression or electronic beats.",
+  "music_length_seconds": 65,
+  "model": "music_v1",
+  "output_format": "mp3_44100_128"
+}

@@ -1,0 +1,22 @@
+{
+  "size": 256,
+  "headquarters": [128, 128],
+  "realms": [
+    {"name": "Thornwake", "center": [68, 65], "outward": [-1, -1], "ground": 17, "wall": 49, "plant": 80,
+     "destinations": ["Brackenmeet", "The Wandering Canopy", "The Heartroot Labyrinth", "The Deer King's Hollow", "The Glass-Pollen Grotto"]},
+    {"name": "Glasswind", "center": [128, 40], "outward": [0, -1], "ground": 24, "wall": 9, "plant": 40, "hub_kind": "Landmark",
+     "destinations": ["Bellstep Monastery", "The Aerial Reaches", "The Skyhook Citadel", "The Bluefeather Roost", "The Upside-Down Reservoir"]},
+    {"name": "Astravale", "center": [193, 62], "outward": [1, -1], "ground": 68, "wall": 28, "plant": 81,
+     "destinations": ["Luminrest", "The Mirror Constellations", "The Hollow Orrery", "The Falling Archive", "The Dreamglass Basin"]},
+    {"name": "Bellsunder", "center": [211, 128], "outward": [1, 0], "ground": 17, "wall": 9, "plant": 81,
+     "destinations": ["Hymnfall", "The Resonant Valleys", "The Cathedral of Silence", "The Last Chorus", "Underbell Passage"]},
+    {"name": "Sunchasm", "center": [192, 194], "outward": [1, 1], "ground": 2, "wall": 9, "plant": 58,
+     "destinations": ["Manywells", "The Sunken Roads", "The Palace of a Thousand Mirrors", "The Salt Titan's Rib", "The Lost Caravan of Glass"]},
+    {"name": "Emberfall", "center": [128, 211], "outward": [0, 1], "ground": 34, "wall": 9, "plant": 86,
+     "destinations": ["Cinderhold", "The Ashen Marches", "The Crownforge", "The Crucible Underpass", "The Dragon's Last Eyrie"]},
+    {"name": "Gloamfen", "center": [63, 193], "outward": [-1, 1], "ground": 20, "wall": 49, "plant": 82, "hub_kind": "Landmark",
+     "destinations": ["Stillhour", "The Everbefore Fens", "The Clockless Sepulcher", "The Lantern Crypt", "The Unfinished Funeral"]},
+    {"name": "Duskwater", "center": [42, 128], "outward": [-1, 0], "ground": 2, "wall": 49, "plant": 37,
+     "destinations": ["Mirelight Quay", "The Tidelost Coast", "The Drowned Observatory", "The Weeping Wreck", "Saltglass Catacombs"]}
+  ]
+}

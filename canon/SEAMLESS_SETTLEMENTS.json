@@ -1,0 +1,819 @@
+{
+  "Thornwake": [
+    {
+      "name": "The Basket House",
+      "kind": "workshop",
+      "residents": [
+        {
+          "name": "Reedworker Dessa",
+          "role": "artisan",
+          "lines": [
+            "I soak the willow before breakfast. By the time I've eaten, it has better manners.",
+            "Leave a basket on its side to dry. Nobody remembers until the bottom goes green."
+          ]
+        },
+        {
+          "name": "Ollie",
+          "role": "boy",
+          "lines": [
+            "I made a basket for a beetle. It walked out between the sticks. Very rude customer."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fernbank Cottage",
+      "kind": "home",
+      "residents": [
+        {
+          "name": "Grandfather Peren",
+          "role": "elder_man",
+          "lines": [
+            "That chair faces the afternoon sun. I moved the house around it. Well, the furniture."
+          ]
+        },
+        {
+          "name": "Lissa",
+          "role": "woman",
+          "lines": [
+            "Father says the roof used to leak over his chair. It leaked over everyone's chair. I fixed the whole roof."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Acorn School",
+      "kind": "school",
+      "residents": [
+        {
+          "name": "Teacher Varda",
+          "role": "scholar",
+          "lines": [
+            "We learn our numbers with acorns. It works until the squirrels arrive."
+          ]
+        },
+        {
+          "name": "Nella Birch",
+          "role": "girl",
+          "lines": [
+            "I can write my name on one leaf now. Next I want to write it on a letter."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Pathkeepers' Rest",
+      "kind": "warehouse",
+      "residents": [
+        {
+          "name": "Pathkeeper Odrik",
+          "role": "worker",
+          "lines": [
+            "We store dry boards here for the footbridges. Please don't light a cooking fire beside them."
+          ]
+        },
+        {
+          "name": "Mapkeeper Heska",
+          "role": "elder_woman",
+          "lines": [
+            "An old doorstone at the Deer King's Hollow may settle an argument about a public path. I'd go, but my knee has filed its own objection."
+          ]
+        }
+      ]
+    }
+  ],
+  "Glasswind": [
+    {
+      "name": "The Lower Hearth",
+      "kind": "inn",
+      "residents": [
+        {
+          "name": "Host Dov",
+          "role": "elder_man",
+          "lines": [
+            "The kettle rattles when the wind turns. I used to mend it. Now it tells me when to bring the washing in."
+          ]
+        },
+        {
+          "name": "Mina",
+          "role": "girl",
+          "lines": [
+            "I put stones in the napkin basket. Guests think it's a decoration until lunch blows away."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cloudstitch Rooms",
+      "kind": "workshop",
+      "residents": [
+        {
+          "name": "Seamster Ulen",
+          "role": "artisan",
+          "lines": [
+            "I mend sleeves while you wait. A whole coat takes longer, even if you stare at it."
+          ]
+        },
+        {
+          "name": "Hara",
+          "role": "woman",
+          "lines": [
+            "The monks asked for curtains that don't flap. I suggested shutters. We are still discussing it."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Flour Store",
+      "kind": "shop",
+      "residents": [
+        {
+          "name": "Storekeeper Bessa",
+          "role": "woman",
+          "lines": [
+            "Sacks go on the slats, never the stone. Damp flour becomes a very expensive brick."
+          ]
+        },
+        {
+          "name": "Tully",
+          "role": "boy",
+          "lines": [
+            "The flour moths are not my pets. That's what I'm meant to tell you."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Three-Cup House",
+      "kind": "home",
+      "residents": [
+        {
+          "name": "Orsa",
+          "role": "elder_woman",
+          "lines": [
+            "Three cups. One for me, one for my sister, one for anyone who can sit through her stories."
+          ]
+        },
+        {
+          "name": "Helvi",
+          "role": "elder_woman",
+          "lines": [
+            "Orsa tells the long stories. Mine have a point. Sometimes two."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bellstep Infirmary",
+      "kind": "clinic",
+      "residents": [
+        {
+          "name": "Medic Avrel",
+          "role": "healer",
+          "lines": [
+            "A sprained wrist needs rest. Turning the bandage into a sling for your shopping does not count."
+          ]
+        },
+        {
+          "name": "Senn",
+          "role": "worker",
+          "lines": [
+            "I came to fix a shelf. Avrel made me sit down until I stopped pretending my ankle was fine."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Survey Room",
+      "kind": "workshop",
+      "residents": [
+        {
+          "name": "Surveyor Neme",
+          "role": "scholar",
+          "lines": [
+            "I'm comparing two level paths for the flour cart. A good map should tell you where to put your feet."
+          ]
+        },
+        {
+          "name": "Pax",
+          "role": "guard",
+          "lines": [
+            "I check the low rail every morning. People remember a guard who catches a falling basket."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Little Vane",
+      "kind": "home",
+      "residents": [
+        {
+          "name": "Fenna Reed",
+          "role": "woman",
+          "lines": [
+            "The weather vane is a fish because my daughter asked for one. A cock would get just as dizzy."
+          ]
+        },
+        {
+          "name": "Tess",
+          "role": "girl",
+          "lines": [
+            "Our fish swims north when the wind comes south. I'm teaching it the other way."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Still Bell Shrine",
+      "kind": "shrine",
+      "residents": [
+        {
+          "name": "Keeper Miren",
+          "role": "healer",
+          "lines": [
+            "You can sit without praying. A quiet bench should not ask questions."
+          ]
+        },
+        {
+          "name": "Brother Osric",
+          "role": "elder_man",
+          "lines": [
+            "I sweep from the back toward the door. For years I did it the other way and wondered why I was cross."
+          ]
+        }
+      ]
+    }
+  ],
+  "Astravale": [
+    {
+      "name": "The Rain Ledger",
+      "kind": "workshop",
+      "residents": [
+        {
+          "name": "Weather Clerk Junia",
+          "role": "scholar",
+          "lines": [
+            "The vegetable growers want rain totals, not an account of how poetic the clouds looked."
+          ]
+        },
+        {
+          "name": "Taben",
+          "role": "boy",
+          "lines": [
+            "I empty the rain jar. Only after someone writes the number down. That rule has my name on it."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lampblack Cottage",
+      "kind": "home",
+      "residents": [
+        {
+          "name": "Printer Ressa",
+          "role": "artisan",
+          "lines": [
+            "Ink finds your elbows even if you're wearing sleeves. Especially then."
+          ]
+        },
+        {
+          "name": "Yorin",
+          "role": "elder_man",
+          "lines": [
+            "Ressa prints my poems in small type. Says it saves paper. I suspect it saves readers."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Night Kitchen",
+      "kind": "bakery",
+      "residents": [
+        {
+          "name": "Baker Som",
+          "role": "worker",
+          "lines": [
+            "Observers want breakfast at midnight. I put the sun-shaped rolls in the evening batch."
+          ]
+        },
+        {
+          "name": "Vivi",
+          "role": "girl",
+          "lines": [
+            "I can tell the moon buns from the sun buns with my eyes shut. The moon ones have raisins."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Lens Wash",
+      "kind": "workshop",
+      "residents": [
+        {
+          "name": "Polisher Edra",
+          "role": "woman",
+          "lines": [
+            "Breathe on your spectacles, use a clean cloth, and stop trying to polish them on your cuff."
+          ]
+        },
+        {
+          "name": "Clem",
+          "role": "worker",
+          "lines": [
+            "I carry the cloudy lenses in the blue tray. The clear ones go in the blue tray too. Edra is buying a second color."
+          ]
+        }
+      ]
+    }
+  ],
+  "Bellsunder": [
+    {
+      "name": "The Small Bell School",
+      "kind": "school",
+      "residents": [
+        {
+          "name": "Tutor Relda",
+          "role": "elder_woman",
+          "lines": [
+            "A practice bell should be small enough for a child to carry. Mine came back from the foundry bigger than the child."
+          ]
+        },
+        {
+          "name": "Perlo",
+          "role": "boy",
+          "lines": [
+            "I'm learning a lunch call. If I practice before lunch, everybody comes early."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Willowgrain Mill",
+      "kind": "workshop",
+      "residents": [
+        {
+          "name": "Miller Voss",
+          "role": "worker",
+          "lines": [
+            "The flour dust shows every handprint. My children call it a security system."
+          ]
+        },
+        {
+          "name": "Amma",
+          "role": "farmer",
+          "lines": [
+            "I trade a sack of grain for milling and one good complaint about the weather. Voss throws the complaint in free."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Blue Apron House",
+      "kind": "home",
+      "residents": [
+        {
+          "name": "Lotte",
+          "role": "woman",
+          "lines": [
+            "My brother dyes everything blue. The apron used to be white. So did the cat's blanket."
+          ]
+        },
+        {
+          "name": "Dyer Renn",
+          "role": "artisan",
+          "lines": [
+            "The cat is entirely its original color. People keep asking."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Common Granary",
+      "kind": "warehouse",
+      "residents": [
+        {
+          "name": "Keeper Morna",
+          "role": "elder_woman",
+          "lines": [
+            "The tallies go low on the wall so everyone can check them. Including the people who grew the grain."
+          ]
+        },
+        {
+          "name": "Ellet",
+          "role": "girl",
+          "lines": [
+            "I count the sacks twice. Last week I counted Grandmother's coat as one. It was very full."
+          ]
+        }
+      ]
+    }
+  ],
+  "Sunchasm": [
+    {
+      "name": "The Cooljar House",
+      "kind": "kitchen",
+      "residents": [
+        {
+          "name": "Cook Nasrin",
+          "role": "woman",
+          "lines": [
+            "The cellar keeps lunch cool. My brother keeps forgetting lunch exists until he's eaten mine."
+          ]
+        },
+        {
+          "name": "Isham",
+          "role": "worker",
+          "lines": [
+            "I carry jars by the handles. Nasrin watches as if I invented dropping things."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Reedshade Workshop",
+      "kind": "workshop",
+      "residents": [
+        {
+          "name": "Matmaker Umi",
+          "role": "artisan",
+          "lines": [
+            "A shade mat needs gaps. The light stays out and the hot air gets somewhere to go."
+          ]
+        },
+        {
+          "name": "Dalia",
+          "role": "girl",
+          "lines": [
+            "I made a mat for my doll. She complains about the heat exactly as much as Mother."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Low Window",
+      "kind": "home",
+      "residents": [
+        {
+          "name": "Grandmother Suri",
+          "role": "elder_woman",
+          "lines": [
+            "The window is low so I can sit and speak to neighbors. It has improved both my knees and the news."
+          ]
+        },
+        {
+          "name": "Kerin",
+          "role": "boy",
+          "lines": [
+            "Grandmother knows who's coming by their sandals. I tried wearing Father's. She knew that too."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Clay Yard",
+      "kind": "workshop",
+      "residents": [
+        {
+          "name": "Potter Emina",
+          "role": "woman",
+          "lines": [
+            "A water jar should have a narrow neck. A biscuit jar should let your whole hand in. Design matters."
+          ]
+        },
+        {
+          "name": "Hadril",
+          "role": "elder_man",
+          "lines": [
+            "I turn the wheel while Emina shapes the clay. We have argued about the speed for thirty years."
+          ]
+        }
+      ]
+    }
+  ],
+  "Emberfall": [
+    {
+      "name": "The Shift Office",
+      "kind": "office",
+      "residents": [
+        {
+          "name": "Pay Clerk Teren",
+          "role": "scholar",
+          "lines": [
+            "If the pay envelope is wrong, tell me. Being embarrassed doesn't put supper on a table."
+          ]
+        },
+        {
+          "name": "Willa",
+          "role": "woman",
+          "lines": [
+            "Teren sharpens every pencil before work. I sharpen one and start. We finish together somehow."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Redbrick Washhouse",
+      "kind": "washhouse",
+      "residents": [
+        {
+          "name": "Washer Huld",
+          "role": "elder_woman",
+          "lines": [
+            "Soot comes out eventually. The person wearing it needs a scrub too, however late their shift."
+          ]
+        },
+        {
+          "name": "Sootie",
+          "role": "dog",
+          "lines": [
+            "Sootie drags a clean towel to the sunny patch, circles twice, and settles down with a sigh."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Cobbler's Step",
+      "kind": "workshop",
+      "residents": [
+        {
+          "name": "Cobbler Teva",
+          "role": "artisan",
+          "lines": [
+            "Show me the sole. Everyone shows me the top of the boot, as if that's the part doing the walking."
+          ]
+        },
+        {
+          "name": "Dinn",
+          "role": "boy",
+          "lines": [
+            "I sort the spare laces by length. My own boots have two different ones. That's research."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Copper Kettle Home",
+      "kind": "home",
+      "residents": [
+        {
+          "name": "Marva",
+          "role": "woman",
+          "lines": [
+            "My sister works the early shift, I work the late. We leave notes in the bread tin."
+          ]
+        },
+        {
+          "name": "Alva",
+          "role": "woman",
+          "lines": [
+            "Marva writes 'eat something' on every note. I write back 'you too.' It seems fair."
+          ]
+        }
+      ]
+    }
+  ],
+  "Gloamfen": [
+    {
+      "name": "The Dry Step",
+      "kind": "inn",
+      "residents": [
+        {
+          "name": "Host Venn",
+          "role": "elder_man",
+          "lines": [
+            "Boots on the rack, socks by the stove. If you confuse the two, the room will tell us."
+          ]
+        },
+        {
+          "name": "Runi",
+          "role": "woman",
+          "lines": [
+            "I mend the sheets before I wash them. It gives me a little more cloth to work with."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Marsh Reed Rooms",
+      "kind": "workshop",
+      "residents": [
+        {
+          "name": "Weaver Pel",
+          "role": "artisan",
+          "lines": [
+            "Reed seats flex. That's how you know they're sound. Tell Venn; he keeps standing up to inspect his."
+          ]
+        },
+        {
+          "name": "Asha",
+          "role": "girl",
+          "lines": [
+            "I can weave a square. If I keep going it becomes a bowl. Pel says that counts."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Covered Market",
+      "kind": "shop",
+      "residents": [
+        {
+          "name": "Stallkeeper Iven",
+          "role": "worker",
+          "lines": [
+            "Everything on the high shelf is dry. Everything on the low shelf was a lesson."
+          ]
+        },
+        {
+          "name": "Sera",
+          "role": "farmer",
+          "lines": [
+            "Turnips like this soil. My boots like it so much they try to stay behind."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Birthday House",
+      "kind": "home",
+      "residents": [
+        {
+          "name": "Merrit",
+          "role": "woman",
+          "lines": [
+            "Aunt Velde says she doesn't need a birthday. She still asks whether I'm making the lemon cake."
+          ]
+        },
+        {
+          "name": "Pip",
+          "role": "boy",
+          "lines": [
+            "I drew eight candles. Aunt Velde says to stop there before I wear out the paper."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Herb Drier",
+      "kind": "clinic",
+      "residents": [
+        {
+          "name": "Herbalist Otta",
+          "role": "healer",
+          "lines": [
+            "The herbs hang high so the damp stays below them. Mind the bunch over the door; it has caught three hats."
+          ]
+        },
+        {
+          "name": "Lorren",
+          "role": "elder_man",
+          "lines": [
+            "I label jars in large letters. Otta says it helps her eyes. It helps mine too."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Punt Shed",
+      "kind": "boathouse",
+      "residents": [
+        {
+          "name": "Boatwright Ceri",
+          "role": "artisan",
+          "lines": [
+            "The flat boats go out with a pole and come back with somebody's washing on them. I charge for the boat."
+          ]
+        },
+        {
+          "name": "Mud",
+          "role": "dog",
+          "lines": [
+            "The dog presents a damp stick with the solemn air of a skilled tradesperson."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Mothlight School",
+      "kind": "school",
+      "residents": [
+        {
+          "name": "Teacher Hessa",
+          "role": "scholar",
+          "lines": [
+            "We take lessons in daylight and stories by the lamp. The children remember which is which better than I do."
+          ]
+        },
+        {
+          "name": "Nima",
+          "role": "girl",
+          "lines": [
+            "My story has a frog that does arithmetic. It eats the flies it carries, so the answer gets smaller."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Willow Cup",
+      "kind": "kitchen",
+      "residents": [
+        {
+          "name": "Tea Maker Fennel",
+          "role": "elder_woman",
+          "lines": [
+            "The kettle makes enough for four. If five arrive, we use smaller cups and nobody minds."
+          ]
+        },
+        {
+          "name": "Orin Moss",
+          "role": "worker",
+          "lines": [
+            "Fennel calls my reed biscuits 'very sturdy.' I am trying less reed."
+          ]
+        }
+      ]
+    }
+  ],
+  "Duskwater": [
+    {
+      "name": "The Two-Tide Post",
+      "kind": "office",
+      "residents": [
+        {
+          "name": "Postkeeper Sella",
+          "role": "woman",
+          "lines": [
+            "Write the quay and the house name. 'The one by the water' leaves me a great deal of scope."
+          ]
+        },
+        {
+          "name": "Bramble",
+          "role": "dog",
+          "lines": [
+            "The post dog sniffs your hand, checks for biscuits, and returns to its round."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Sail Loft",
+      "kind": "workshop",
+      "residents": [
+        {
+          "name": "Sailmaker Veda",
+          "role": "artisan",
+          "lines": [
+            "This needle has its own leather palm guard. Anyone borrowing it borrows the guard too."
+          ]
+        },
+        {
+          "name": "Otis",
+          "role": "boy",
+          "lines": [
+            "The sail covers the whole floor. I asked if we could sleep under it. Veda asked who would do the sewing."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Whitewash Cottage",
+      "kind": "home",
+      "residents": [
+        {
+          "name": "Tolla",
+          "role": "elder_woman",
+          "lines": [
+            "We paint the wall every spring. The salt peels it off every winter. It keeps us both occupied."
+          ]
+        },
+        {
+          "name": "Hew",
+          "role": "elder_man",
+          "lines": [
+            "Tolla paints, I hold the ladder. I was promoted after I painted the window shut."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Smoke Kitchen",
+      "kind": "kitchen",
+      "residents": [
+        {
+          "name": "Fish Smoker Ada",
+          "role": "worker",
+          "lines": [
+            "I smoke the fish, then air my coat. In that order, though the neighbors have their doubts."
+          ]
+        },
+        {
+          "name": "Enna",
+          "role": "girl",
+          "lines": [
+            "I tie the fish bundles. Three knots is enough. Four is what I do when my brother's hungry."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "fps": 60,
+  "opening": {
+    "text": "~ Prologue ~",
+    "title_start_frame": 30,
+    "title_fade_in_frames": 60,
+    "title_hold_until_frame": 240,
+    "title_end_frame": 330,
+    "music_start_frame": 360,
+    "image_start_frame": 420,
+    "image_fade_frames": 36,
+    "voice_start_frame": 480
+  },
+  "landing": {
+    "scene_index": 5,
+    "fade_frames": 60,
+    "black_pause_frames": 60,
+    "crash_frame": 120,
+    "post_crash_pause_frames": 60,
+    "wake_frame": 180,
+    "end_frame": 1140,
+    "native_crash": true,
+    "narrated_wake": true,
+    "visual_wake_frame": 180,
+    "music_silent_from_seconds": 120
+  },
+  "duration_policy": {
+    "max_total_seconds": 210,
+    "user_requested_full_restore": true,
+    "note": "User explicitly chose full older narration over prior90second cap."
+  },
+  "scenes": [
+    {
+      "index": 0,
+      "frames": 1620,
+      "seconds": 27,
+      "cue": 200,
+      "path": "HollowStar/Prologue/intro.mp3",
+      "sha256": "e643331faefbe01f29010d2a118391006f0e5df5129afd4338ec89c2b8e88c40",
+      "cues": [
+        {
+          "start_frame": 480,
+          "spoken_end_frame": 630,
+          "text": "We blamed old age.",
+          "end_frame": 696
+        },
+        {
+          "start_frame": 696,
+          "spoken_end_frame": 898,
+          "text": "Then a mother forgot her child's face.",
+          "end_frame": 937
+        },
+        {
+          "start_frame": 937,
+          "spoken_end_frame": 1294,
+          "text": "Beneath Hollow Crown Castle, a star once kept\nour sorrows.",
+          "end_frame": 1333
+        },
+        {
+          "start_frame": 1333,
+          "spoken_end_frame": 1527,
+          "text": "Now it was taking more.",
+          "end_frame": 1620
+        }
+      ],
+      "voice_end_frame": 1527,
+      "image_index": 0,
+      "audio_cue": 200,
+      "audio_offset_frames": 0
+    },
+    {
+      "index": 1,
+      "frames": 1260,
+      "seconds": 21,
+      "cue": 201,
+      "path": "HollowStar/Prologue/intro.mp3",
+      "sha256": "e643331faefbe01f29010d2a118391006f0e5df5129afd4338ec89c2b8e88c40",
+      "cues": [
+        {
+          "start_frame": 30,
+          "spoken_end_frame": 288,
+          "text": "Vardrek, the Forgotten, had guarded those\nsorrows.",
+          "end_frame": 327
+        },
+        {
+          "start_frame": 327,
+          "spoken_end_frame": 572,
+          "text": "Now he steals the memories that make us who we\nare.",
+          "end_frame": 611
+        },
+        {
+          "start_frame": 611,
+          "spoken_end_frame": 855,
+          "text": "Eight Archdemons bind the realms to his star.",
+          "end_frame": 894
+        },
+        {
+          "start_frame": 894,
+          "spoken_end_frame": 1148,
+          "text": "Break their seals, and those memories can\nreturn.",
+          "end_frame": 1260
+        }
+      ],
+      "voice_end_frame": 1148,
+      "image_index": 1,
+      "audio_cue": 200,
+      "audio_offset_frames": 1620
+    },
+    {
+      "index": 2,
+      "frames": 1140,
+      "seconds": 19,
+      "cue": 202,
+      "path": "HollowStar/Prologue/intro.mp3",
+      "sha256": "e643331faefbe01f29010d2a118391006f0e5df5129afd4338ec89c2b8e88c40",
+      "cues": [
+        {
+          "start_frame": 30,
+          "spoken_end_frame": 219,
+          "text": "One little girl kept her mother's ribbon.",
+          "end_frame": 258
+        },
+        {
+          "start_frame": 258,
+          "spoken_end_frame": 389,
+          "text": "Her mother no longer knew her.",
+          "end_frame": 428
+        },
+        {
+          "start_frame": 428,
+          "spoken_end_frame": 546,
+          "text": "But the girl remembered.",
+          "end_frame": 585
+        },
+        {
+          "start_frame": 585,
+          "spoken_end_frame": 803,
+          "text": "That night, she asked Heaven for one thing.",
+          "end_frame": 842
+        },
+        {
+          "start_frame": 842,
+          "spoken_end_frame": 1037,
+          "text": "Let her remember me.",
+          "end_frame": 1140
+        }
+      ],
+      "voice_end_frame": 1037,
+      "image_index": 2,
+      "audio_cue": 200,
+      "audio_offset_frames": 2880
+    },
+    {
+      "index": 3,
+      "frames": 1740,
+      "seconds": 29,
+      "cue": 203,
+      "path": "HollowStar/Prologue/intro.mp3",
+      "sha256": "e643331faefbe01f29010d2a118391006f0e5df5129afd4338ec89c2b8e88c40",
+      "cues": [
+        {
+          "start_frame": 30,
+          "spoken_end_frame": 182,
+          "text": "All her life, she kept praying.",
+          "end_frame": 221
+        },
+        {
+          "start_frame": 221,
+          "spoken_end_frame": 416,
+          "text": "You heard her at last, beyond the clouds.",
+          "end_frame": 455
+        },
+        {
+          "start_frame": 455,
+          "spoken_end_frame": 635,
+          "text": "You were sworn to guard Heaven's gate.",
+          "end_frame": 674
+        },
+        {
+          "start_frame": 674,
+          "spoken_end_frame": 1115,
+          "text": "Its ward kept Vardrek's darkness below, and no\nangel was permitted to cross.",
+          "end_frame": 1154
+        },
+        {
+          "start_frame": 1154,
+          "spoken_end_frame": 1271,
+          "text": "Your orders were clear.",
+          "end_frame": 1310
+        },
+        {
+          "start_frame": 1310,
+          "spoken_end_frame": 1415,
+          "text": "Hold your post.",
+          "end_frame": 1454
+        },
+        {
+          "start_frame": 1454,
+          "spoken_end_frame": 1623,
+          "text": "But her voice was fading.",
+          "end_frame": 1740
+        }
+      ],
+      "voice_end_frame": 1623,
+      "image_index": 3,
+      "audio_cue": 200,
+      "audio_offset_frames": 4020
+    },
+    {
+      "index": 4,
+      "frames": 1380,
+      "seconds": 23,
+      "cue": 204,
+      "path": "HollowStar/Prologue/intro.mp3",
+      "sha256": "e643331faefbe01f29010d2a118391006f0e5df5129afd4338ec89c2b8e88c40",
+      "cues": [
+        {
+          "start_frame": 30,
+          "spoken_end_frame": 113,
+          "text": "You stepped through.",
+          "end_frame": 152
+        },
+        {
+          "start_frame": 152,
+          "spoken_end_frame": 483,
+          "text": "The ward tore away your wings, and with them,\nHeaven's strength.",
+          "end_frame": 522
+        },
+        {
+          "start_frame": 522,
+          "spoken_end_frame": 868,
+          "text": "You fell toward a world that would never know\nwhat answering had cost.",
+          "end_frame": 907
+        },
+        {
+          "start_frame": 907,
+          "spoken_end_frame": 1272,
+          "text": "Through the storm, you held on to that little\ngirl's prayer.",
+          "end_frame": 1380
+        }
+      ],
+      "voice_end_frame": 1272,
+      "image_index": 4,
+      "audio_cue": 200,
+      "audio_offset_frames": 5760
+    },
+    {
+      "index": 5,
+      "frames": 1140,
+      "seconds": 19,
+      "cue": 205,
+      "path": "HollowStar/Prologue/intro.mp3",
+      "sha256": "e643331faefbe01f29010d2a118391006f0e5df5129afd4338ec89c2b8e88c40",
+      "cues": [
+        {
+          "start_frame": 0,
+          "spoken_end_frame": 134,
+          "text": "The hillside broke.",
+          "end_frame": 173
+        },
+        {
+          "start_frame": 173,
+          "spoken_end_frame": 434,
+          "text": "In the dark, you heard water running toward\ndaylight.",
+          "end_frame": 473
+        },
+        {
+          "start_frame": 473,
+          "spoken_end_frame": 771,
+          "text": "The road to Vardrek would need courage, and\nfriends.",
+          "end_frame": 810
+        },
+        {
+          "start_frame": 810,
+          "spoken_end_frame": 1068,
+          "text": "First, dear heart, you had to stand.",
+          "end_frame": 1140
+        }
+      ],
+      "voice_end_frame": 1068,
+      "image_index": 5,
+      "audio_cue": 200,
+      "audio_offset_frames": 7140
+    },
+    {
+      "index": 6,
+      "frames": 360,
+      "seconds": 6,
+      "cue": 206,
+      "path": "HollowStar/Prologue/welcome.mp3",
+      "sha256": "2e163b5cca1f4cb128a6e2b73ade5da15f6ca2203d247cde9f8117d72e436a1d",
+      "cues": [
+        {
+          "start_frame": 30,
+          "spoken_end_frame": 90,
+          "text": "Easy, dear.",
+          "end_frame": 129
+        },
+        {
+          "start_frame": 129,
+          "spoken_end_frame": 184,
+          "text": "You're safe.",
+          "end_frame": 223
+        },
+        {
+          "start_frame": 223,
+          "spoken_end_frame": 289,
+          "text": "I'm Nan!",
+          "end_frame": 360
+        }
+      ],
+      "voice_end_frame": 289,
+      "image_index": 6,
+      "audio_cue": 206,
+      "audio_offset_frames": 0
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "Thornwake": {
+    "journal": "At Brackenmeet, Seed Steward Iona needs someone to reopen one of two nursery beds. Both roads are on the local chart.",
+    "completed": "Brackenmeet has a nursery bed again. Iona can tell you what survived.",
+    "revisit": "I brought the school out to see the first sprouts. The children found three kinds of hoofprint before I found one shoot.",
+    "restored": "The roots loosened after Heartroot. Next year the moth trees and kitchen beans get water together. I like being able to plan that far ahead.",
+    "familiar": [
+      "Mira",
+      "A moth came out of the basket Mira left me. I brought it straight outside, the way she said."
+    ],
+    "npcs": {
+      "Home": [
+        "Brackenmeet",
+        "Seed Steward Iona",
+        "Npc_WandererFemaleA"
+      ],
+      "Grove": [
+        "The Deer King's Hollow",
+        "Nursery Sluice",
+        "Npc_FarmerMaleA"
+      ],
+      "Grotto": [
+        "The Glass-Pollen Grotto",
+        "Nursery Graft Table",
+        "Npc_WandererFemaleA"
+      ]
+    }
+  },
+  "Glasswind": {
+    "journal": "At Bellstep Monastery, Veya is trying to reopen the supply path. Check the trail ribbon at the Bluefeather Roost before heading to the Aerial Reaches.",
+    "completed": "The level supply track at the Aerial Reaches is marked. The first load is due at Bellstep Monastery.",
+    "revisit": "The first load was onions and a spare mat. I checked both off before Tovan's pupil carried the onions away. Nobody touches my count, even to make supper.",
+    "restored": "The higher bridge is open again. Heavy loads still go by Elowen's level trail. I won't make a porter prove they're brave just to bring us flour.",
+    "familiar": [
+      "Elowen",
+      "The porters kept Elowen's old handline. They'll show any new keeper how she tied it."
+    ],
+    "npcs": {
+      "Home": [
+        "Bellstep Monastery",
+        "Quartermaster Veya",
+        "Npc_ShrineMan"
+      ],
+      "Ribbon": [
+        "The Bluefeather Roost",
+        "Bellstep Wind Ribbon",
+        "Npc_WandererFemaleA"
+      ],
+      "Bridge": [
+        "The Aerial Reaches",
+        "Supply Trail Anchorage",
+        "Npc_WandererMaleC"
+      ]
+    }
+  },
+  "Astravale": {
+    "journal": "Read at the Falling Archive and watch the Dreamglass Basin, then bring both observations to Reader Halden in Luminrest.",
+    "completed": "Luminrest has traced the false star. Reader Halden has a copy of your report.",
+    "revisit": "Auri came by after dark. I gave her a clean copy of the report. She asked for a second copy for her visitor. I had enough paper.",
+    "restored": "The night class prints the old report beside the new sky map. I put my mistakes in the margin. If they can check my work, they can check anyone's.",
+    "familiar": [
+      "Lysandra",
+      "I kept Lysandra's first sketch of the false dawn. It's pinned above the class rolls."
+    ],
+    "npcs": {
+      "Home": [
+        "Luminrest",
+        "Reader Halden",
+        "Npc_Mage"
+      ],
+      "Archive": [
+        "The Falling Archive",
+        "Brass Observer's Plate",
+        "Npc_OldManA"
+      ],
+      "Basin": [
+        "The Dreamglass Basin",
+        "Dreamglass Observer",
+        "Npc_WandererFemaleA"
+      ]
+    }
+  },
+  "Bellsunder": {
+    "journal": "Speak to Bellwright Alis in Hymnfall. Take Cato's pin from Underbell Passage to the bell at the Last Chorus. Sound low, high, then middle.",
+    "gate": "The Cathedral's silence holds. Collect Cato's pin at Underbell Passage, then ring the bell at the Last Chorus: low, high, middle.",
+    "completed": "The common bell rings. The Cathedral of Silence can be challenged. Bellwright Alis waits in Hymnfall.",
+    "revisit": "Maris took a patient outside when the bell rang. It was the first sound she asked to hear again.",
+    "restored": "We agreed to ring the noon bell once a day. Rang it twice when Nyx came home. I'll take the complaint myself.",
+    "familiar": [
+      "Cato",
+      "Cato made that pin at Underbell Passage. The little hammer beside his bench was my mother's. He never lets anyone call it scrap."
+    ],
+    "npcs": {
+      "Home": [
+        "Hymnfall",
+        "Bellwright Alis",
+        "Npc_OldWomanA"
+      ],
+      "Pin": [
+        "Underbell Passage",
+        "Cato's Repair Bench",
+        "Npc_Blacksmith"
+      ],
+      "Bell": [
+        "The Last Chorus",
+        "The Common Bell",
+        "Npc_ShrineMan"
+      ]
+    }
+  },
+  "Sunchasm": {
+    "journal": "At Manywells, tally keeper Imra barters for the cargo note at the Lost Caravan of Glass. The note will tell her which families left goods behind.",
+    "completed": "The Lost Caravan claim has been settled at Manywells. See Imra for word of the delivery.",
+    "revisit": "I sent the driver a copy of the tally. She said it's the first record of that trip she can bear to keep.",
+    "restored": "Zahra brought a train of jars at dawn. Petra filled them, and I counted every one out and back. Nobody should have to plead their case for drinking water.",
+    "familiar": [
+      "Zahra",
+      "The little jar Zahra left at the cistern still goes out first when we fill a caravan."
+    ],
+    "npcs": {
+      "Home": [
+        "Manywells",
+        "Tally Keeper Imra",
+        "Npc_MerchantArtisan"
+      ],
+      "Cargo": [
+        "The Lost Caravan of Glass",
+        "Lost Caravan Tally Board",
+        "Npc_SailorCaptain"
+      ]
+    }
+  },
+  "Emberfall": {
+    "journal": "Cinderhold needs a runner. Check the stranded crew in the Ashen Marches and take their order to the Crucible Underpass.",
+    "completed": "A repair has gone out from the Crucible Underpass. Foreman Sima keeps the crew list in Cinderhold.",
+    "revisit": "The night shift brought its boots back inside the inn door. Brann's chair is there too.",
+    "restored": "The gate's working both ways again. Dara asked for builders before a new watch. I've got the list ready. It's a pleasure to put someone on it who isn't missing.",
+    "familiar": [
+      "Dara",
+      "The crew can still quote what Dara said when the gate shut. They came to ask what it would take to open it."
+    ],
+    "npcs": {
+      "Home": [
+        "Cinderhold",
+        "Foreman Sima",
+        "Npc_Blacksmith"
+      ],
+      "Crew": [
+        "The Ashen Marches",
+        "Shift Caller Iben",
+        "Npc_WandererMaleC"
+      ],
+      "Forge": [
+        "The Crucible Underpass",
+        "Quench Keeper Elsi",
+        "Npc_BlacksmithB"
+      ]
+    }
+  },
+  "Gloamfen": {
+    "journal": "Lamp Tender Neve at Stillhour is keeping a light for the last family. Carry the lamp from the Lantern Crypt to the Unfinished Funeral.",
+    "completed": "The light from the Lantern Crypt has reached the family at the Unfinished Funeral. Lamp Tender Neve is at Stillhour.",
+    "revisit": "Eira mended the cloth underneath the lamp. One tear shows through. The family asked her to keep it that way.",
+    "restored": "Selene came by before daylight. We put two chairs outside and waited for the sun. Afterward I went in and made breakfast. I hadn't planned that part.",
+    "familiar": [
+      "Selene",
+      "They still remember that Selene brought enough bowls for people who had nobody to sit with."
+    ],
+    "npcs": {
+      "Home": [
+        "Stillhour",
+        "Lamp Tender Neve",
+        "Npc_OldWomanA"
+      ],
+      "Lamp": [
+        "The Lantern Crypt",
+        "Crypt Lamplighter",
+        "Npc_ShrineMan"
+      ],
+      "Wake": [
+        "The Unfinished Funeral",
+        "Hettie at the Wake",
+        "Npc_WandererFemaleA"
+      ]
+    }
+  },
+  "Duskwater": {
+    "journal": "Ask Tide Pilot Maren at Mirelight Quay. Follow the lost boat's marks from the Weeping Wreck and Saltglass Catacombs, then report at the quay.",
+    "gate": "The tide is turning. Bring the lost boat's marks from the Weeping Wreck and Saltglass Catacombs to Tide Pilot Maren at Mirelight Quay.",
+    "completed": "Mirelight Quay has the low-water bearing. Follow the dry stone route to the Drowned Observatory.",
+    "revisit": "The rescue skiff is tied up again. Gull has flour for another batch of Finn's bread and keeps asking who'll cut it.",
+    "restored": "Saela's depth line and Vesper's lost names share a page in the new ledger. Bearings above, names below. If I can't account for the crew, the voyage isn't finished.",
+    "familiar": [
+      "Finn",
+      "Gull saves the inn's window table for Finn's flour boat. Says he's watching the weather. Nobody here has the heart to argue."
+    ],
+    "npcs": {
+      "Home": [
+        "Mirelight Quay",
+        "Tide Pilot Maren",
+        "Npc_SailorCaptain"
+      ],
+      "Wreck": [
+        "The Weeping Wreck",
+        "Lost Boat's Stern Marker",
+        "Npc_WandererMaleC"
+      ],
+      "Marks": [
+        "Saltglass Catacombs",
+        "Saltglass Low-Water Post",
+        "Npc_ShrineMan"
+      ]
+    }
+  }
+}

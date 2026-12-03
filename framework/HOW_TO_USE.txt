@@ -1,0 +1,6 @@
+EXTENDED FRAMEWORK
+By RetchERezzed
+
+Use the verified release ZIPs to play. Extract Framework.zip and HollowStar.zip into the same folder and run Extended Framework/Extended Framework.exe. Choose Hollow Star through New Game > Mods > Apply. Fresh New Game is required for v1.0.
+
+For one-time Steam enablement and vanilla fallback, see the repository README.md. Two Workshop items are planned but unpublished.
