@@ -168,7 +168,7 @@ def previews(destination):
 
 def vdf(title, identifier, content, preview, description):
     def quote(value):
-        return str(value).replace('\\','\\\\').replace('"','\\"').replace('\r','').replace('\n','\\n')
+        return str(value).replace('\\','\\\\').replace('"','\\"').replace('\r','')
     values = dict(appid='1637730', publishedfileid=identifier or '0', contentfolder=content.as_posix(),
                   previewfile=preview.as_posix(), visibility='2', title=title,
                   description=description, changenote='Private review candidate; no public release claimed.')

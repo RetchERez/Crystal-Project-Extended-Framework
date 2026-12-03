@@ -15,7 +15,7 @@ def _and(a,b):return dict(ConditionType=2,Data=dict(LHS=a,Op=0,RHS=b),IsNegation
 
 def _record(region,point,key,identifier):
     x,y,z=point
-    row=entity(identifier,(x,y,z),key,'Liftable Pot — lift / throw',[action(78,dict(Value='HS_LiftPot'))],texture=None,biome=STYLES[region][5])
+    row=entity(identifier,(x,y,z),key,'Liftable Pot - lift / throw',[action(78,dict(Value='HS_LiftPot'))],texture=None,biome=STYLES[region][5])
     outfit=row['NpcData']['Outfits'][0];outfit.update(Condition=cond_flag(key+'_Broken',False),VoxelID=158,ShadowType=0,PlayerCollision=0,NpcCollision=0,KeepSpawned=True,JumpType=0)
     for kind,texture,title in ((1,COIN_TEXTURE,'Small Gold Coin'),(2,HEART_TEXTURE,'Small Healing Heart')):
         drop=copy.deepcopy(outfit);drop.update(Condition=_and(cond_flag(key+'_Broken'),_and(cond_flag(key+'_Collected',False),cond_global_number(key+'_Drop',kind))),VoxelID=None,TextureKey=texture,Name=title,AutoStep=kind==1)

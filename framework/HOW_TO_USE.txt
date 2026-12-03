@@ -1,6 +1,291 @@
 EXTENDED FRAMEWORK
 By RetchERezzed
 
-Use the verified release ZIPs to play. Extract Framework.zip and HollowStar.zip into the same folder and run Extended Framework/Extended Framework.exe. Choose Hollow Star through New Game > Mods > Apply. Fresh New Game is required for v1.0.
+Run one campaign with compatible code add-ons in an isolated Crystal Project
+runtime. Campaigns and add-ons are separate signed packages from their creators.
+No campaign content or gameplay extensions are bundled with this framework.
 
-For one-time Steam enablement and vanilla fallback, see the repository README.md. Two Workshop items are planned but unpublished.
+Features
+* Signed campaign and add-on packages, exact owned-game compatibility hashes.
+* API v1: Initialize, GameReady, Frame, game assembly access, active package list,
+  per-mod persistent data directory and logging.
+* Dependency ordering, minimum release sequences, conflict declarations and
+  supported-campaign declarations. Two packages cannot own the same output path.
+* Separate persistent profiles for each campaign and selected add-on loadout.
+
+READ THIS FIRST
+
+Players: follow the five steps below. Steam integration is optional: the portable
+launcher can be opened directly, while enable-once makes normal Steam Play use it.
+Only use Workshop subscription steps when the publisher has supplied a live item.
+An unpublished local staging folder is not a Workshop subscription.
+
+Authors: start with "AUTHORS: BUILD THE ORIGINAL LOGGING SAMPLE", then read
+sdk/API_REFERENCE.md in a source checkout or API_REFERENCE.md in the Author SDK.
+That reference explains every API v1 member, callback failure behavior, each SDK
+tool and helper, and the limits of the framework's built-in functionality.
+
+PLAYERS: SUBSCRIBE, ENABLE ONCE, THEN USE THE GAME'S MODS MENU
+
+1. Own and install Crystal Project through Steam. Subscribe to Extended Framework and any compatible campaigns or add-ons
+   you want. Wait for Steam to finish their downloads.
+2. Once, open the Extended Framework Workshop item folder and run
+   Enable Extended Framework.cmd. It copies the verified launcher to a stable
+   local folder and copies a Steam launch option to your clipboard.
+3. In Steam: Crystal Project > Properties > General > Launch Options. Paste
+   the supplied line. The framework does not edit Steam configuration itself.
+4. Start Crystal Project with normal Steam Play. Choose New Game, open the
+   game's normal Mods menu, select your campaign, and Apply.
+5. Crystal Project briefly reloads into the selected campaign. Choose New Game
+   there to begin, or Continue for that campaign's existing saves.
+
+The framework remembers the selected campaign and compatible add-ons for the
+next Steam launch. No separate campaign launcher or installer is
+needed. The in-game Mods list shows the active campaign/add-ons. Framework code
+runs only when enabled; the native vanilla notice changes no gameplay.
+
+Workshop folders are under your Steam library:
+  steamapps\workshop\content\1637730\<WORKSHOP-ITEM-ID>
+Open the game folder with Steam Manage > Browse local files, go up twice to
+steamapps, then open workshop\content\1637730. The publisher instructions and
+Workshop page identify the exact Extended Framework item ID once published.
+
+To return to unextended vanilla, clear that Steam launch option and use Steam
+Play. Original game files and original vanilla saves remain untouched. Selecting
+a campaign's harmless requirement notice in vanilla does not load its code or
+content. A notice has its own save identity; enabling one never converts that
+save into the real campaign. Campaign creators supply their own notices.
+
+SAVES AND COMPATIBILITY
+
+Each campaign and selected add-on set uses its own persistent profile:
+  %LOCALAPPDATA%\Crystal Project Extension\Profiles
+The internal folder name is retained for compatibility with existing profiles.
+A different campaign/add-on set shows that loadout's saves, not the original
+vanilla slots. Earlier profiles remain available by selecting their same set.
+Version and signing-publisher guards prevent silently opening newer saves with
+older or different-author code. Do not delete the profile metadata to bypass it.
+
+Windows x64/.NET Framework 4.8 and the owned current Crystal Project Steam 1.7.1 /
+Windows 1.7.1.3 build 26982536 are supported. Game updates require compatible packages with matching
+owned-file hashes. Other code mods must target the documented API. Existing
+editor mods and arbitrary old code mods are not automatically compatible.
+
+TROUBLESHOOTING FOR PLAYERS
+
+The game opens normally but the extension is inactive:
+  Confirm Steam finished the downloads, run Enable Extended Framework.cmd from
+  the real Framework item folder, and paste its exact supplied launch option.
+  Opening a campaign's harmless native requirement notice alone cannot enable
+  the framework. Direct portable launch is also available without Steam setup.
+
+A campaign or add-on is missing from Mods:
+  Check its download and publisher requirements. An unsigned, untrusted,
+  incompatible or invalid package can be rejected. Authors can use --list below
+  for the rejection reason. Only import a public key you intend to trust.
+
+Apply rejects the selected set:
+  Install the required dependency versions. Check each add-on supports this
+  campaign and does not declare a conflict. Two packages cannot replace the same
+  runtime file. Changing their selection order does not resolve that conflict.
+
+An owned-file hash does not match after a game update:
+  Use packages and a Framework release compatible with the installed game build.
+  If the owned installation is damaged, Steam can verify its files. Do not replace
+  owned files with an old bundled executable or bypass the compatibility check.
+
+My saves seem missing after changing mods:
+  Select the exact same campaign and add-on set used for those saves. Each set
+  has a separate profile. Original vanilla slots appear when running unextended
+  vanilla. A requirement notice's slots are separate from the real campaign.
+
+A profile reports a newer version or changed publisher:
+  Restore the correct publisher's current package release. Keep the profile and
+  its metadata intact. Contact that package's author for a supported migration.
+
+An add-on stops working during play:
+  Check the active profile's Logs/extended-framework.log for DISABLED and the
+  first error. A callback exception disables that mod's later callbacks for the
+  session. Give the author the package versions, selected set and relevant error
+  excerpt. Restart after installing a correction; avoid sharing entire profiles.
+
+To remove Steam integration, clear the launch option and use normal Steam Play.
+This preserves your isolated profiles for later use. Do not delete saves as a
+troubleshooting step. The framework cannot certify every third-party add-on or
+automatically migrate a campaign's native saves.
+
+AUTHORS AND DIAGNOSTICS
+
+The launcher accepts signed .efmod packages and legacy .hspack campaigns from
+subscribed Workshop items, its Packages folder, or repeated --package paths.
+Only trusted publishers' code may run. Importing a public key grants trust to
+that publisher's signed code; it is not a safety certification. Plugins have the
+full permissions of the user account. Never share/import private signing keys.
+
+For development, commands below are PowerShell beside Extended Framework.exe:
+  & '.\Extended Framework.exe' --list --report '.\installed-mods.json'
+  & '.\Extended Framework.exe' --trust-key '.\author-public.xml' --list
+  & '.\Extended Framework.exe' --package '.\My Campaign.efmod' --list
+  & '.\Extended Framework.exe' --campaign 'YOUR-CAMPAIGN-GUID' --mods 'ADDON-GUID' --prepare-only --headless
+
+--mods accepts comma-separated GUIDs; --mods '' selects no add-ons. Dependencies
+are resolved automatically; conflicts and unsupported campaigns are rejected.
+--prepare-only and --list do not start the game. --game can specify an owned
+installation. --manage opens the optional author picker; normal players use
+the native menu. Optional campaign shortcuts can select a campaign directly;
+they are not required for Workshop players.
+
+AUTHORS: BUILD THE ORIGINAL LOGGING SAMPLE
+
+Author tools require Windows, Python 3.9 or newer, .NET Framework 4.8 reference
+assemblies, and a .NET SDK with the C# compiler. Player machines need the Windows
+runtime dependencies, not Python or the SDK. The delivered Author SDK is complete
+on its own and discovers the installed SDK compiler. Repository builds use paths
+defined by framework/build.py and framework/build_runtime.py. No NuGet download
+is used.
+
+For the downloaded release, open PowerShell in its "Author SDK" folder. The
+shipped ExtendedFramework.Api.dll is beside pack.py. These commands create a
+private key outside the SDK and build a local sample package outside the game:
+
+  python build_sample.py --api ExtendedFramework.Api.dll
+  python pack.py keygen --private ../my-author-private.xml --public ../my-author-public.xml
+  python pack.py --project sample/project.json --game 'C:\Program Files (x86)\Steam\steamapps\common\Crystal Project' --key ../my-author-private.xml --out ../Hello.efmod
+
+Keep my-author-private.xml outside any folder you later upload. To test the sample
+without starting the game, return to the release folder and run:
+
+  & '.\Extended Framework.exe' --trust-key '.\my-author-public.xml' --list
+  & '.\Extended Framework.exe' --package '.\Hello.efmod' --campaign 'YOUR-CAMPAIGN-GUID' --mods '1d48b0c9-10a1-4e26-9902-03d88a2c6a7d' --prepare-only --headless
+
+For a source checkout, run these from the repository root. If the release API DLL is already available,
+skip the first command and pass its path to --api. API v1 is the actual shipped
+ExtendedFramework.Api.dll; do not ship another copy inside your package.
+
+  python framework/build_runtime.py
+  python framework/sdk/build_sample.py --api work/extended_framework_20261120/Runtime/ExtendedFramework.Api.dll
+  python framework/sdk/pack.py keygen --private work/my-author-private.xml --public work/my-author-public.xml
+  python framework/sdk/pack.py --project framework/sdk/sample/project.json --game 'C:\Program Files (x86)\Steam\steamapps\common\Crystal Project' --key work/my-author-private.xml --out work/Hello.efmod
+
+The sample is original C# source in sdk/sample/HelloMod.cs. It logs initialization,
+GameReady and the first Frame callback, and changes no gameplay. build_sample.py
+compiles a Windows x64 .NET Framework 4.8 library against the supplied API reference.
+Its project.json refers to the resulting sdk/sample/build/HelloMod.dll. The sample
+ID is an example: generate a new GUID for your own mod and replace both campaignId
+and every Plugins/<GUID>/ path. Keep that GUID unchanged across your releases.
+
+keygen creates your own 3072-bit RSA key pair and refuses to overwrite existing
+files. It does not require the framework publisher's signing key. Keep private.xml
+outside all deliverable folders and backups that you share. Share only public.xml,
+your .efmod and release checksums. The pack command prints SHA256, CRC32 and bytes.
+It uses the existing BuildSigner helper when available, or builds its standalone
+helper from sdk/BuildSigner.cs and the included WorldRecipe.cs. The delivered SDK
+also includes the patch/recipe helpers and voxel parser needed to author packages.
+
+PROJECT FORMAT
+
+Use sdk/sample/project.json as a plugin template. Project fields:
+  campaignId: canonical lowercase GUID identifying this package, including plugins.
+  packageType: "campaign" or "plugin".
+  title: nonempty name, at most 120 characters.
+  version: display version, at most 40 characters.
+  sequence: positive increasing 32-bit release number, independent of version text.
+  baseFiles: list of owned relative paths needed by this campaign/add-on.
+  dependencies: [{"id":"OTHER-PACKAGE-GUID","minSequence":1}].
+  conflicts: ["INCOMPATIBLE-PACKAGE-GUID"].
+  supportedCampaigns: ["CAMPAIGN-GUID"], or [] for no declared campaign restriction.
+  entryAssembly: "Plugins/<this-package-GUID>/YourMod.dll".
+  entryType: fully qualified public, parameterless IExtendedMod implementation.
+  outputs: [{"path":"runtime/relative/path","file":"authored/source","kind":"file"}].
+
+Omitted dependencies/conflicts/supportedCampaigns default to empty. Empty supported
+campaigns is a declaration by the author, not evidence that every campaign was
+tested. Campaigns may omit both entry fields. Plugins require both and keep all
+their output files beneath Plugins/<their GUID>/. Referenced helper DLLs belong in
+that same package directory and must be listed as outputs.
+
+Every file path uses forward slashes relative to the assembled runtime. The file
+input is resolved relative to project.json and must be authored outside the owned
+game tree. The packer reads the owned game but never writes to it. baseFiles records
+the exact SHA256 of every specified owned file; Crystal Project.exe is always
+included automatically. A campaign must list all owned assets/dependencies it needs
+in its runtime, since the framework copies only verified declared base files.
+An add-on lists any additional owned files it uses, beyond the campaign's inputs.
+
+Output kinds:
+  file: original assets and your compiled code, stored as authored bytes.
+  delta: changed local file against an exact owned input. Add "source" naming an
+    owned relative path already in baseFiles. Only reused ranges and changed bytes
+    enter the .hsdelta payload. Crystal Project.exe requires this kind and can
+    belong only to a campaign. A delta must reuse some bytes of its owned source.
+  world: original entity-free native voxel world transformed into a compressed
+    geometry recipe. Output must be Content/Worlds/<name>.dat. The packer verifies
+    its reconstructed bytes using the same native recipe builder as the loader.
+
+Example campaign engine output:
+  {"path":"Crystal Project.exe","file":"build/MyPatchedEngine.exe",
+   "kind":"delta","source":"Crystal Project.exe"}
+
+The SDK rejects traversal, alternate streams, redirected paths, duplicate outputs,
+profile controls, saves, private RSA material, framework controls, and raw copies
+of matching owned files. Raw native world/database .dat outputs require deltas or
+original world recipes. These checks cannot determine the ownership of arbitrary
+modified assets. Audit provenance yourself: distribute only your original or
+properly licensed work and patches. Do not distribute the owned executable, bulk
+databases, stock worlds, third-party Workshop assets or user saves.
+
+PACKAGE AND API CONTRACT
+
+A .efmod is a ZIP with manifest.json, manifest.sig, publisher.xml and declared
+payload/* files only. manifest.sig signs the exact manifest bytes with RSA SHA256
+PKCS#1 v1.5. publisher.xml contains public Modulus/Exponent, never private fields.
+The generated manifest has schema=2, extensionMinVersion=2, apiVersion=1 and the
+metadata above. baseFiles is a relative-path-to-SHA256 object in the manifest.
+Each output records path, kind, source (null unless delta), payload, sha256, bytes
+and payloadSha256. sha256/bytes describe the fully reconstructed runtime file;
+payloadSha256 describes the archived patch, recipe or asset. Payload hashes bind
+all executable/content bytes to the signed manifest. Never edit the ZIP after
+signing; rebuild with a higher sequence for a changed release.
+
+Namespace ExtendedFramework, API v1:
+  IExtendedMod.Initialize(IModContext context)
+  context.Id, Title, ProfileDirectory, GameAssembly, ActiveMods
+  context.Log(string), context.GameReady (Action), context.Frame (Action)
+  ModInfo exposes Id, Title and Version.
+
+Initialize subscribes to lifecycle callbacks. GameReady follows native content
+readiness; Frame runs on the native update path. Keep callbacks quick and handle
+your own expected errors. Use ProfileDirectory for your persistent mod data and
+Log for diagnostics. GameAssembly gives reflection access to the actual selected
+engine, so reflection-based features need their own exact-build checks. There is
+no general promise that private engine types remain stable between Steam updates.
+GameReady fires once per process, not once per save. Frame has no explicit ready
+gate; use your own readiness flag when needed. An Initialize failure stops runtime
+startup. An unhandled event error disables all later callbacks for that mod in
+the session and logs the failure. API_REFERENCE.md explains the exact contract.
+
+Validation is background-only: the SDK suite signs example packages, independently
+verifies their RSA signature, reconstructs a delta and world, and compiles/runs the
+sample against the real API in a console fixture. It does not open the game or
+certify gameplay compatibility. Run: python -m unittest framework.tests.test_sdk -v
+
+Installed diagnostics:
+  Runtime active-mods.json lists the exact selected packages.
+  Profile/Logs/extended-framework.log records plugin startup and callback errors.
+  Profile/Mods/<package-id>/ is each plugin's persistent data directory.
+Do not delete framework profile/version/publisher records to force old code into
+newer saves. Use the correct campaign and add-on set; their original profiles
+remain available. A changed signing publisher cannot silently take over a profile.
+
+The portable player release includes Mono.Cecil 0.11.4 for local engine bootstrap.
+Its original copyright and permission notice is in MONO CECIL LICENSE.txt.
+No original game binaries are included in the framework release.
+
+
+PRODUCTION CREDITS
+AI-Directed by Retch
+Development and documentation assistance: ChatGPT / OpenAI
+Early AI assistance: Claude / Anthropic, as reported by Retch
+The archive does not attribute individual framework functions to Claude
+Original Crystal Project: Andrew Willman
+Mono.Cecil: see the included license

@@ -151,7 +151,7 @@ def archive_monster(source, combat, skill_ids):
     result = deepcopy(source)
     boss = source["IsBoss"]
     rival = source["IsPvp"]
-    # Compress campaign-external level 1–70 totals while retaining the unusual
+    # Compress campaign-external level 1-70 totals while retaining the unusual
     # high/low stat ratios and the 1-HP evasion encounter.
     hp_max = 780 if rival else 3000 if boss else 665
     hp_base = 340 if rival else 1300 if boss else 230

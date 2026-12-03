@@ -1,12 +1,37 @@
-# v1.0 release notes
+# Private v1.0 validation build notes
 By RetchERezzed
 
-Target: Crystal Project Steam 1.7.1.3, build 26982536. Campaign sequence: 2026120201. Two player assets: Framework.zip and HollowStar.zip. Extract them into the same folder and run Extended Framework/Extended Framework.exe, then choose Hollow Star through the native Mods menu. Fresh New Game is the supported v1.0 route.
+Status: prepared for private validation only. Keep this repository, release drafts and both Workshop items private. The creator will subscribe to both items and test before deciding whether to authorize a public release. No public release or completed user playtest is claimed.
 
-The campaign package has 42 reconstructed outputs. Framework remains a separate, campaign-independent package. No original Steam executable, stock databases/worlds/textures, or saves are included in this repository. Binaries belong in release attachments.
+Target: Crystal Project Steam 1.7.1, Windows executable 1.7.1.3, build 26982536. Current campaign target: sequence 2026120203, 48 reconstructed outputs. Player assets are **Framework.zip** and **HollowStar.zip**. Extract both into the same folder and run `Extended Framework/Extended Framework.exe`, then select **New Game > Mods > The Hollow Star > Apply**. Start a fresh New Game for v1.0.
 
-Release-workspace evidence reports 75 Framework tests, 8 Workshop packaging tests, native route/collision/door/progression checks, and 47 native cinematic playback/skip cases (40 regional and 7 ending). Two independent CPU art-fitting matrices cover 364 and 336 cases, 700 total. Ending GPU review covers 28 art views across 7 resolution/aspect cases; intro and welcome GPU review also passed at 640x360, 800x600 stretch, and 2560x1080 stretch. Full 65-second narrated ending and native voice-window skip/return passed. These numbers describe release-workspace checks, not a fresh run from this sanitized checkout. No complete live campaign clear or certified play duration is claimed.
+## What is included
 
-The public source checkout has known build limits documented in docs/BUILDING.md. Recommended player installation uses the verified release assets, not a rebuild of historical campaign checkpoints. Steam Workshop publication is planned as two separate items with the campaign requiring Extended Framework; neither item has a published ID yet.
+Extended Framework remains a separate, campaign-independent package with signed package validation, dependency/conflict resolution, native Mods selection, isolated profiles and an optional Author SDK. The Hollow Star supplies its own world, companions, cinematics, content and gameplay extensions. The current campaign update replaces the final boss's battle appearance with custom artwork, restores exploration music and ambience, and updates readable production credits. The update also adds 20 cats and dogs across 10 town areas, with Meow, Bark and matching sound effects. The final closing game message is "Special thanks to You!".
 
-The independent `framework/build.py --framework-only` build also passed from this sanitized source checkout with the private signing key supplied externally. Hollow Star remains a separate package; this does not remove the campaign rebuild limitations.
+The story opening, welcome scenes, eight regional victory scenes and 65-second ending belong to the campaign. API v1 does not expose generic functions for those gameplay systems.
+
+## Release checks
+
+Latest release-workspace checks report **83 Framework tests and 8 Workshop packaging tests passing**. The packaging suite passed after correcting its initial description-template expectation. These results were obtained in the release workspace, not freshly executed from this sanitized source checkout.
+
+Earlier baseline evidence includes 47 native cinematic playback/skip cases (40 regional and 7 ending), 700 CPU artwork-fitting cases, 28 ending GPU views across seven resolution/aspect cases, and intro/welcome GPU checks at 640x360, 800x600 stretch and 2560x1080 stretch. Full 65-second narrated ending playback and native voice-window skip/return passed for that earlier baseline. Those observations do not by themselves verify the latest final-boss art/audio update.
+
+The final signed package and installed runtime verify all 48 outputs. Installation checks confirm 227 original game and save files unchanged. The current native GPU check shows Vardrek's complete battle silhouette without clipping, with targeting, stats and AI preserved. The ending flow was observed through native credits, Patricia's dedication, the centered "Special thanks to You!" closing message, its five-second hold and return to the main menu. Its completion autosave was reread with the victory flag present; manual save slots were unchanged. The final battle-framing correction changes only Vardrek's presentation scale and leaves the ending flow intact.
+
+Cat interaction and the native mute setting were checked; two data tests and 11 runtime contract checks cover the pet helper. Final visual checks deliberately suppressed physical audio output. They are not a new listening review. The unmodified vanilla save-path method was also checked: campaign saves reside outside the vanilla save tree.
+
+Independent source review found no important or critical issue in the scoped credits, pet audio and signed content checks. The creator's private subscription playtest is still required. Public publication remains on hold pending explicit later authorization.
+
+No complete live campaign clear, universal mod compatibility, certified balance or play duration is claimed.
+
+## Private drafts and Workshop test items
+
+- [Private GitHub release drafts](https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases)
+- [Extended Framework Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3849953788)
+- [The Hollow Star Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3849954078), intended to require Extended Framework
+- [Trailer](https://www.youtube.com/watch?v=KRIyUM4xboI)
+
+The optional Author-SDK.zip is for mod authors. Removing the supplied Steam launch option restores vanilla Steam Play while retaining isolated campaign profiles.
+
+The independent `framework/build.py --framework-only` build previously passed from this sanitized source checkout with a signing key supplied externally. Full campaign rebuild limitations remain documented in [build notes](docs/BUILDING.md). No original game files, user saves, private keys or private production checkpoints are included.

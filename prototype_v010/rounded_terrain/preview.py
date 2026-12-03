@@ -75,7 +75,7 @@ for row,(name,s) in enumerate((('Corner contract: isolated patches, connected pa
 draw.text((20,1462),'Offline atlas contract preview; no scene props, lighting, camera, geometry or gameplay altered.',font=small,fill=(183,189,195))
 canvas.save(OUT/'before-after.png')
 tiles=Image.new('RGB',(920,1950),(22,27,31));td=ImageDraw.Draw(tiles)
-td.text((20,16),'RPG ground palette — 32 authored full tiles',font=font,fill='white')
+td.text((20,16),'RPG ground palette - 32 authored full tiles',font=font,fill='white')
 td.text((20,52),'Matching crisp edge quarters use the same owner-source colors.',font=small,fill=(183,189,195))
 for col,label in enumerate(('Native','Clumps / 1','Clumps / 2','Clumps / 3','Wear / 4')):td.text((245+col*130,88),label,font=small,fill='white')
 for g,label in enumerate(('Dirt','Meadow grass','Woodland grass','Worn earth path')+tuple(kind.capitalize() for _,kind in r.EXTRA_SKINS)):

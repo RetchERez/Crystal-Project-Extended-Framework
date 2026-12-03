@@ -5,7 +5,7 @@ import importlib.util,json,sys,zipfile,pickle
 ROOT=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location('old_build',ROOT/'extension/build.py')
 build=importlib.util.module_from_spec(spec);spec.loader.exec_module(build)
-SEQUENCE=2026120201
+SEQUENCE=2026120203
 
 def prepare():
     work=ROOT/'work/extended_framework_20261120/NativeHollowStar';work.mkdir(parents=True,exist_ok=True)
@@ -42,6 +42,18 @@ def prepare():
     rounded_atlas=build_rounded_atlas(natural_voxel,rounded_dir/'Voxel.dat',rounded_dir/'atlas.json')
     rounded_scope=build_rounded_engine(engine,rounded_dir/'Final/engine.exe',rounded_dir/'atlas.json',build.digest(engine)['sha256'])
     engine=rounded_dir/'Final/engine.exe'
+    audio_dir=ROOT/'campaign/extensions/exploration_audio'
+    audio_spec=importlib.util.spec_from_file_location('audio_polish_engine_builder',audio_dir/'build_engine.py')
+    audio_build=importlib.util.module_from_spec(audio_spec);audio_spec.loader.exec_module(audio_build)
+    engine=audio_build.build_engine(engine)
+    from campaign_credits_v1 import build_engine as build_credits_engine
+    credits_engine=ROOT/'work/vardrek_art_20261202/Candidate/engine.exe'
+    credits_scope=build_credits_engine(engine,credits_engine,victory_dir/'HollowStar.Victory.dll',build.digest(engine)['sha256'])
+    engine=credits_engine
+    town_pet_dir=ROOT/'campaign/extensions/town_pets'
+    town_pet_spec=importlib.util.spec_from_file_location('town_pet_engine_builder',town_pet_dir/'build_engine.py')
+    town_pet_build=importlib.util.module_from_spec(town_pet_spec);town_pet_spec.loader.exec_module(town_pet_build)
+    engine=town_pet_build.build_engine(engine)
     source=ROOT/'work/extension_launcher_20261120/Release/Hollow Star.hspack'
     with zipfile.ZipFile(source)as archive:
         entries={name:archive.read(name)for name in archive.namelist()}
@@ -57,6 +69,10 @@ def prepare():
     from render_readability import improve_lighting
     lighting_mod=json.loads((candidate/'HollowStar.json').read_text(encoding='utf8'))
     lighting_changes=improve_lighting(lighting_mod)
+    from story_finish_v1 import apply_story_finish
+    story_finish=apply_story_finish(lighting_mod)
+    from audio_polish_v1 import apply_music
+    audio_polish=apply_music(lighting_mod)
     from build_visual_release import build as build_visual_world
     world_path=build_visual_world()
     from surface_composition import build as build_surface_composition
@@ -86,6 +102,14 @@ def prepare():
     regional_polish=apply_polish(lighting_mod,model)
     (ROOT/'work/regional_polish_20261122/report.json').write_text(json.dumps(regional_polish,indent=2))
     (ROOT/'work/regional_polish_20261122/Mod.json').write_text(json.dumps(lighting_mod,ensure_ascii=False,indent=2),encoding='utf8')
+    from vardrek_art import apply_art, add_package_art
+    vardrek_art=apply_art(lighting_mod)
+    add_package_art(manifest,entries)
+    from campaign_credits_v1 import add_package_credits
+    campaign_credits=add_package_credits(manifest,entries)
+    from town_pets_v1 import apply_pets, add_package_pets
+    town_pets=apply_pets(lighting_mod)
+    town_pet_assets=add_package_pets(manifest,entries)
     from victory_cinematics import add_victory_cinematics
     victory=add_victory_cinematics(lighting_mod,victory_scope['music_cue'])
     from canonical_ending import add_canonical_ending
@@ -175,7 +199,7 @@ def prepare():
     assert set(changed)=={'manifest.json','manifest.sig',output['payload'],data_output['payload'],world_output['payload'],bgm['payload']},changed
     build.jsonfile(work/'QA.json',dict(passed=True,sequence=SEQUENCE,changed_archive_entries=changed,
         engine_input=build.digest(original),authored_campaign_engine=build.digest(engine),owned_bytes_reused=copied,
-        existing_media_unchanged=True,victory_cinematics=victory,victory_scope=victory_scope,canonical_ending=ending,rounded_terrain_scope=rounded_scope,natural_atlas=natural_atlas,story_events_unchanged=False,core_progression_preserved=True,encounter_variety_update=True,
+        existing_media_unchanged=True,town_pets=town_pets,town_pet_assets=town_pet_assets,campaign_credits=campaign_credits,vardrek_art=vardrek_art,victory_cinematics=victory,victory_scope=victory_scope,canonical_ending=ending,rounded_terrain_scope=rounded_scope,natural_atlas=natural_atlas,story_events_unchanged=False,core_progression_preserved=True,encounter_variety_update=True,
         visual_world_update=True,lighting_changes=lighting_changes,ambient_wildlife=habitat,regional_polish=regional_polish,
         insect_actor_delta_bytes=len(actor_delta),liftable_pots=pot_scope,liftable_pot_art=pot_texture,natural_slope_scope=slope_scope,atlas=atlas_info,native_world=world_digest,world_geometry=geometry,
         private_engine_replaced_in_archive=False,package=build.digest(target)))

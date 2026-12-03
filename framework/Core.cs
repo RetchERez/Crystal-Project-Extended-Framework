@@ -330,11 +330,34 @@ namespace ExtendedFramework.Launcher
                 if(file.Key!="Crystal Project.exe"&&!outputs.Contains(file.Key)&&!Files.Matches(Files.Relative(runtime,file.Key),file.Value))return false;
             foreach(var file in manifest.outputs)
                 if(file.path!="Crystal Project.exe"&&!Files.Matches(Files.Relative(runtime,file.path),file.sha256,file.bytes))return false;
-            if(!FrameworkKernel.Verify(runtime,profile,package.ActiveMods,manifest))return false;
             var mods=Files.Relative(runtime,"Content/Mods");
-            if(Directory.Exists(mods)&&Directory.EnumerateDirectories(mods).Any())return false;
-            if(Directory.Exists(mods))foreach(var file in Directory.EnumerateFiles(mods,"*.json"))
-                if(!outputs.Contains(file.Substring(runtime.Length+1).Replace('\\','/')))return false;
+            if(Directory.Exists(mods))
+            {
+                // Native mods may include signed custom art. Permit only declared
+                // outputs and the directories needed to contain those outputs.
+                var modFiles=new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+                var modDirectories=new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+                foreach(var file in manifest.outputs.Where(o=>o.path.StartsWith("Content/Mods/",StringComparison.OrdinalIgnoreCase)))
+                {
+                    var path=Files.Relative(runtime,file.path);modFiles.Add(path);
+                    for(var directory=Path.GetDirectoryName(path);Files.Inside(mods,directory);directory=Path.GetDirectoryName(directory))
+                        modDirectories.Add(directory);
+                }
+                var pending=new Queue<string>();pending.Enqueue(mods);
+                while(pending.Count>0)
+                foreach(var entry in Directory.EnumerateFileSystemEntries(pending.Dequeue()))
+                {
+                    // Check before enqueueing so redirected directories are never followed.
+                    Files.RegularPath(entry);
+                    if((File.GetAttributes(entry)&FileAttributes.Directory)!=0)
+                    {
+                        if(!modDirectories.Contains(entry))return false;
+                        pending.Enqueue(entry);
+                    }
+                    else if(!modFiles.Contains(entry))return false;
+                }
+            }
+            if(!FrameworkKernel.Verify(runtime,profile,package.ActiveMods,manifest))return false;
             return true;
         }
         public void Play(Prepared prepared,Action<string> status)

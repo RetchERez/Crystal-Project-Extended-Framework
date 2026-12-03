@@ -1,27 +1,66 @@
-[h1]The Hollow Star[/h1]
-[b]By RetchERezzed[/b]
+[h1]A new story. A familiar face. A world to remember![/h1]
+[b]The Hollow Star by Retch[/b]
 
-An original Crystal Project campaign with eight realms, a cast of fixed-job companions and optional exploration. Delivered as signed campaign patches and authored assets for Extended Framework.
+A Suikoden-inspired adventure with recruitable companions, each with a fixed class, and your own headquarters!
 
-Each realm has ten ordinary creature types, with separate trail and dungeon formations. Five outer coasts have their own patrols. Regional entry scaling supports choosing your own order. Eight Archdemons and Vardrek are the only bosses.
+A little girl's prayer reaches beyond Heaven's gate. An angel answers. Now eight realms are losing the memories that make them who they are!
 
-[h2]Required item[/h2]
-[url={{FRAMEWORK_LINK}}]Extended Framework[/url]
-Subscribe to both items and wait for Steam's Workshop downloads to finish. Enable the framework once through its included helper and the Steam launch option it supplies.
+Meet Nan, gather your companions and set out to break the Archdemons' seals!
 
-[h2]Start through normal Steam Play[/h2]
+[h2]Your adventure awaits![/h2]
+[list]
+[*]Explore eight realms with their own towns, creatures and dungeons
+[*]Minimal jumping and no puzzles
+[*]Recruit 24 companions and discover their stories
+[*]Challenge eight Archdemons and face Vardrek, the Forgotten
+[*]Meet a custom final boss inspired by his cutscene appearance
+[*]Enjoy cinematic cutscenes with Nan's voiceovers and subtitles
+[*]See regional memories return after Archdemon victories
+[*]Find hidden places, little rewards and stories worth saving
+[*]Ride Quintar mounts and explore terrain with new slopes
+[*]Discover wildlife, insects, swimming fish and regional ambience
+[*]Meet 20 cats and dogs across 10 town areas, with Meow, Bark and matching sound effects
+[*]Lift and throw jars for small coin and healing pickups
+[*]Reach one complete ending and a world changed by your journey!
+[/list]
+
+[h2]You'll need Extended Framework![/h2]
+[url={{FRAMEWORK_LINK}}]Subscribe to Extended Framework here[/url] and subscribe to this campaign too!
+
+[h2]Start playing![/h2]
 [olist]
-[*]Start Crystal Project normally through Steam with the framework enabled.
-[*]Choose [b]New Game > Mods > The Hollow Star > Apply[/b].
-[*]Wait for the campaign reload, then begin a fresh campaign in its separate profile.
+[*]Wait for both Workshop downloads to finish
+[*]Open the downloaded Framework folder and run [b]Enable Extended Framework.cmd[/b] once
+[*]Paste its supplied launch option into [b]Crystal Project > Properties > General > Launch Options[/b] in Steam
+[*]Launch Crystal Project through [b]Steam Play[/b]
+[*]Choose [b]New Game > Mods > The Hollow Star > Apply[/b]
+[*]Let the game reload, then start a fresh New Game!
 [/olist]
-No separate Hollow Star launcher is included or needed. Existing vanilla saves are not converted. Campaign/add-on loadouts keep separate profiles, so preserve the selected set when continuing a saved game.
+The campaign uses its own save profile! Keep the same campaign and add-on selection when continuing your adventure
 
-[h2]Without the framework[/h2]
-The native entry is only a harmless notice. It loads no campaign world, code or gameplay edits. Explicitly selecting the notice in vanilla may record its distinct notice ID in save metadata; it does not make that save compatible with the campaign.
+Without Extended Framework, the Workshop entry is only a notice and does not load the campaign
 
-[h2]Requirements and limits[/h2]
-Windows x64, .NET Framework 4.8, a legitimately owned Crystal Project 1.7.1.3 and the exact supported file hashes. No original executable, bulk stock database/world or user save is included. Other mods are not automatically compatible. Current background/native fixture validation is not a claim of a complete live campaign clear.
+[h2]Requirements[/h2]
+[list]
+[*]Extended Framework
+[*]Windows 64-bit and .NET Framework 4.8
+[*]An owned Steam copy of Crystal Project 1.7.1, Windows executable 1.7.1.3, build 26982536
+[*]A fresh New Game for v1.0
+[/list]
+Other mods need to be compatible with this campaign
 
-[h2]Credits[/h2]
-Includes AI-assisted illustrations and ElevenLabs-generated narration, music and ambience.
+[h2]Trailer and downloads![/h2]
+[url=https://www.youtube.com/watch?v=KRIyUM4xboI]Watch the trailer on YouTube![/url]
+[url=https://github.com/RetchERez/Crystal-Project-Extended-Framework]GitHub project, downloads and guides[/url]
+
+[h2]Production credits[/h2]
+AI-Directed by Retch
+Art, writing, programming and documentation assistance: ChatGPT / OpenAI
+Early AI assistance: Claude / Anthropic, as reported by Retch
+Narration, original cinematic music and ambience: ElevenLabs
+Created in collaboration with ElevenLabs
+Original Crystal Project: Andrew Willman
+Includes AI-assisted artwork and preview title overlays
+
+[h2]Special Thanks[/h2]
+Dedicated to my mom, Patricia

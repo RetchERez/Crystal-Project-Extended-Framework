@@ -1,21 +1,29 @@
 THE HOLLOW STAR - CREDITS
-By RetchERezzed
 
-Campaign design, authored world, writing, code and production: RetchERezzed.
-Extended Framework and campaign-specific extensions: RetchERezzed.
+AI-Directed by Retch
 
-Created in collaboration with ElevenLabs.
-Nan narration uses the creator-selected Old Lady Anime voice.
-Original cinematic music and ambient sound effects were generated and mixed
-for this project using ElevenLabs. No voice clone was created for this update.
+Creative direction, design decisions, selection and production: Retch
+AI-assisted art, writing, programming and documentation: ChatGPT / OpenAI
+Early AI assistance: Claude / Anthropic, as reported by Retch
+The available archive does not attribute individual features to Claude
+
+The campaign and its Extended Framework extensions were developed through
+human direction and AI-assisted iteration, not solely hand-authored production
+
+Narration, original cinematic music and ambient effects: ElevenLabs
+Created in collaboration with ElevenLabs
+Nan uses the creator-selected Old Lady Anime voice
+No voice clone was created for this release
 https://elevenlabs.io/
 
-Cutscene illustrations are AI-assisted artwork produced under the creator's
-direction. AI-assisted production provenance is retained by the creator.
+Original Crystal Project engine, game content and native assets:
+Andrew Willman and their respective rights holders
+Original game files are read from the player's owned installation
+They are not supplied as whole files in these patch packages
 
-Crystal Project and its original engine/content belong to Andrew Willman and
-their respective rights holders. Native game music and artwork are read from
-the player's owned installation and are not supplied in these patch packages.
+Mono.Cecil is used under its accompanying license
+See the Framework's MONO CECIL LICENSE.txt
+Other content retains its applicable rights and terms
 
-Mono.Cecil is used under its accompanying license. See the Framework's
-MONO CECIL LICENSE.txt. Other content retains its applicable rights and terms.
+SPECIAL THANKS
+Dedicated to my mom, Patricia

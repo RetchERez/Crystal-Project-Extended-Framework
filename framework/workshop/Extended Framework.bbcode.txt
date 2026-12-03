@@ -1,20 +1,78 @@
-[h1]Extended Framework[/h1]
-[b]By RetchERezzed[/b]
+I'm excited for [url=https://store.steampowered.com/app/3901760/Crystal_Project_2/]Crystal Project 2[/url], so I wanted to create something new!
 
-Run a selected campaign and compatible add-ons through Crystal Project's native Mods menu. The framework prepares a verified, isolated runtime from your owned Steam installation.
+[h1]More adventures for Crystal Project![/h1]
+[b]Extended Framework by Retch[/b]
 
-[h2]How to play[/h2]
+Play new campaigns and compatible add-ons through Crystal Project's own Mods menu!
+
+[h2]What does it extend?[/h2]
+Extended Framework runs campaigns with new content and custom engine features! [url={{HOLLOW_STAR_LINK}}]The Hollow Star[/url] shows what those extensions can do:
+[list]
+[*]Story cutscenes with narration, voiceovers and subtitles
+[*]Custom bosses, sprites and artwork, plus cinematic boss defeats
+[*]Terrain-matched ramps, half steps and rounded surface borders
+[*]New worlds, towns, interiors, entrances and transitions
+[*]Outdoor maps and exploration-based dungeon maps
+[*]Ambient sound effects alongside music
+[*]Expanded companion, appearance, job and mount progression
+[*]Conditional dialogue, quests, shops and encounters
+[*]Interactive pets with sound effects, decorative animals, insects and swimming fish
+[*]Liftable jars, thrown fragments and small coin or heart pickups
+[/list]
+Install a campaign to get its features! The Hollow Star supplies the examples above through its own content and extensions
+
+[h2]Framework features![/h2]
+[list]
+[*]Run one selected campaign together with compatible add-ons
+[*]Select campaigns and add-ons in the native in-game Mods menu
+[*]Apply your selection and reload into the matching campaign profile
+[*]Keep separate saves for each campaign and add-on combination
+[*]Prepare an isolated runtime from your owned game installation
+[*]Keep the original Steam game available for vanilla play
+[*]Check exact game versions and required input files before launching
+[*]Verify signed packages and trusted publishers
+[*]Check dependencies, minimum release sequences and conflicts
+[*]Check which campaigns an add-on supports
+[*]Reject conflicting output files instead of silently overwriting them
+[*]Protect against authenticated package and host-update downgrades
+[*]Discover compatible packages from local and Workshop folders
+[*]Use normal Steam Play after the optional one-time enable step
+[*]Build code mods with the included Author SDK and example
+[*]Use C# startup, content-ready and frame callbacks
+[*]Read active-mod metadata and write helpful profile logs
+[*]Store mod settings and persistent data in a dedicated profile directory
+[*]Build signed content, patch and world-recipe packages with author tools
+[*]Read the detailed player guide and full author API reference
+[/list]
+
+[h2]Start playing![/h2]
 [olist]
-[*]Subscribe to this item and the campaign you want. Wait for both Workshop downloads to finish.
-[*]Once only, open this item's downloaded folder and run [b]Enable Extended Framework.cmd[/b]. Paste the exact launch option supplied by the helper into Crystal Project > Properties > General > Launch Options in Steam. See ONE-TIME ENABLE.txt.
-[*]Use normal [b]Steam Play[/b]. Choose [b]New Game > Mods[/b], select your campaign and Apply.
+[*]Subscribe to Extended Framework and the campaign you want
+[*]Wait for both downloads to finish
+[*]Open the downloaded Framework folder and run [b]Enable Extended Framework.cmd[/b] once
+[*]Copy its supplied launch option into [b]Crystal Project > Properties > General > Launch Options[/b] in Steam
+[*]Press [b]Play[/b], then choose your campaign through [b]New Game > Mods > Apply[/b]
 [/olist]
-Subscribing downloads the files; the one-time enable step is required to run the framework. Campaigns are supplied as separate packages.
+Subscribing downloads the files! The one-time setup enables the framework for normal Steam Play
 
-[h2]Campaigns and saves[/h2]
-Campaign/loadout changes at the title screen safely reload the game into a separate save profile. Existing vanilla saves are not imported or converted. Keep the same campaign/add-on set when continuing a save.
+[h2]Saves and vanilla play[/h2]
+Keep the same campaign and add-on selection when continuing a save! Remove the supplied Steam launch option to return normal Steam Play to vanilla
 
-[h2]Requirements and limits[/h2]
-Windows x64, .NET Framework 4.8 and an owned Crystal Project Steam 1.7.1 installation (Windows executable 1.7.1.3, build 26982536) matching the supported file hashes. Updates can require rebuilt packages. Existing editor projects and arbitrary DLL mods are not automatically compatible. Code add-ons execute with your full user permissions; trust their publishers before running them.
+[h2]Requirements[/h2]
+[list]
+[*]Windows 64-bit and .NET Framework 4.8
+[*]An owned Steam copy of Crystal Project 1.7.1, Windows executable 1.7.1.3, build 26982536
+[*]Matching supported game files, checked by the launcher
+[*]Campaigns and add-ons designed to work together
+[/list]
+Existing editor projects and arbitrary DLL mods are not automatically compatible! Only run code mods from creators you trust
 
-Author SDK.zip includes the original C# lifecycle example and signing/packing tools. It is optional for players. This framework item contains no campaign content. No complete live campaign-clear certification is claimed.
+[h2]Source and guides![/h2]
+[url=https://github.com/RetchERez/Crystal-Project-Extended-Framework]GitHub project, downloads and documentation[/url]
+
+[h2]Production credits[/h2]
+AI-Directed by Retch
+Programming and documentation assistance: ChatGPT / OpenAI
+Early AI assistance: Claude / Anthropic, as reported by Retch
+Original Crystal Project: Andrew Willman
+Preview shows The Hollow Star with AI-assisted title overlays

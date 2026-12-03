@@ -43,6 +43,8 @@ public static partial class VictoryRuntime {
  static void DrawEndingTitle(int width,int height,float fade){
   var method=EndingTitleFontMethod();var ps=method.GetParameters();
   method.Invoke(null,new object[]{Enum.ToObject(ps[0].ParameterType,1),new StringBuilder("THE END"),new Vector2(width*.5f,height*.43f),Color.White*fade,1.8f,Enum.ToObject(ps[5].ParameterType,2),Enum.ToObject(ps[6].ParameterType,1)});
+  method.Invoke(null,new object[]{Enum.ToObject(ps[0].ParameterType,1),new StringBuilder("SPECIAL THANKS"),new Vector2(width*.5f,height*.59f),Color.White*fade,1.0f,Enum.ToObject(ps[5].ParameterType,2),Enum.ToObject(ps[6].ParameterType,1)});
+  method.Invoke(null,new object[]{Enum.ToObject(ps[0].ParameterType,1),new StringBuilder("Dedicated to my mom, Patricia"),new Vector2(width*.5f,height*.66f),Color.White*fade,1.2f,Enum.ToObject(ps[5].ParameterType,2),Enum.ToObject(ps[6].ParameterType,1)});
  }
 }
 }

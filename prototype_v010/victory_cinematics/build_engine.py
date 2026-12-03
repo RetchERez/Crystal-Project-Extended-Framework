@@ -6,7 +6,7 @@ def build_engine(input_engine,output_engine,expected_input_sha256=PIN):
  source=Path(input_engine).resolve();target=Path(output_engine).resolve();target.parent.mkdir(parents=True,exist_ok=True)
  assert source!=target and hashlib.sha256(source.read_bytes()).hexdigest()==expected_input_sha256
  helper=target.parent/'HollowStar.Victory.dll';fx=Path('C:/Windows/Microsoft.NET/Framework64/v4.0.30319');game=Path('C:/Program Files (x86)/Steam/steamapps/common/Crystal Project')
- args=['dotnet','C:/Program Files/dotnet/sdk/6.0.428/Roslyn/bincore/csc.dll','/noconfig','/nostdlib+','/target:library','/optimize+','/deterministic+','/nowarn:0649','/out:'+str(helper)]+['/reference:'+str(fx/(x+'.dll'))for x in('mscorlib','System','System.Core','System.Web.Extensions')]+['/reference:'+str(game/'FNA.dll'),str(SOURCE/'Runtime.cs'),str(SOURCE/'EndingPresentation.cs')]
+ args=['dotnet','C:/Program Files/dotnet/sdk/6.0.428/Roslyn/bincore/csc.dll','/noconfig','/nostdlib+','/target:library','/optimize+','/deterministic+','/nowarn:0649','/out:'+str(helper)]+['/reference:'+str(fx/(x+'.dll'))for x in('mscorlib','System','System.Core','System.Web.Extensions')]+['/reference:'+str(game/'FNA.dll'),str(SOURCE/'Runtime.cs'),str(SOURCE/'EndingPresentation.cs'),str(SOURCE/'CreditsPresentation.cs')]
  subprocess.run(args,check=True);subprocess.run(['dotnet','build',str(SOURCE/'VictoryPatcher.csproj'),'-c','Release','--nologo','-v','quiet'],check=True)
  scope=target.parent/'scope.json';subprocess.run(['dotnet',str(SOURCE/'bin/Release/net6.0/VictoryPatcher.dll'),str(source),str(target),str(helper),str(scope),expected_input_sha256],check=True)
  data=json.loads(scope.read_text());receipt=target.parent/"native-verification.json"

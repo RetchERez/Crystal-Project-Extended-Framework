@@ -487,7 +487,7 @@ class Overworld:
                             if key in (STARTING_TOWN_KEY, "headquarters")
                             or key.startswith(("town_", "waystation_"))}
         claimed = {}
-        # The native loader assigns one biome to each 8Ã—8Ã—8 octant. When two
+        # The native loader assigns one biome to each 8Ã-8Ã-8 octant. When two
         # local rectangles meet within an octant, use its largest intersection.
         for key, biome in self.local_map_ids.items():
             _, x0, z0, x1, z1 = self.local_maps[key]

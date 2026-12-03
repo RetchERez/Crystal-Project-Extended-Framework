@@ -142,7 +142,7 @@ public static partial class VictoryRuntime {
  }
  public static void Close(object scene){
   if(current==null)return;
-  try{var manager=R(scene,"WindowManager");var windows=(System.Collections.IDictionary)R(manager,"_windowDictionary");if(windows.Contains("WindowNarration")&&Object.ReferenceEquals(windows["WindowNarration"],current.Window))Release();}catch(Exception e){ErrorCount++;LastError=e.ToString();Release();}
+  try{var manager=R(scene,"WindowManager");var windows=(System.Collections.IDictionary)R(manager,"_windowDictionary");if(windows.Contains("WindowNarration")&&Object.ReferenceEquals(windows["WindowNarration"],current.Window)){ArmEndingCredits(current.Scene.id);Release();}}catch(Exception e){ErrorCount++;LastError=e.ToString();Release();}
  }
 }
 }
