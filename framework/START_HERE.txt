@@ -1,6 +1,31 @@
 EXTENDED FRAMEWORK
 By RetchERezzed
 
-Use the verified release ZIPs to play. Extract Framework.zip and HollowStar.zip into the same folder and run Extended Framework/Extended Framework.exe. Choose Hollow Star through New Game > Mods > Apply. Fresh New Game is required for v1.0.
+Subscribe to Extended Framework and your chosen campaign, then wait for both
+Workshop downloads. Then download and open the single-file
+Extended-Framework-Setup.exe from the private GitHub release list:
+https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases
+Or open Extended Framework.exe from the downloaded Workshop Framework folder.
+Either file opens the same setup window; no Workshop folder search is needed
+with the single-file download. Subscribe and finish downloads before setup.
+Close running games, then click Enable for Steam. Setup saves a backup, updates
+Crystal Project's launch setting and restarts Steam when needed. Existing custom
+launch options are not replaced.
 
-For one-time Steam enablement and vanilla fallback, see the repository README.md. Two Workshop items are planned but unpublished.
+After setup, use normal Steam Play. Choose New Game > Mods, select your campaign
+and compatible add-ons, and Apply. Allow the reload and follow that campaign's
+fresh-game requirements. Keep the same selection when continuing its saves.
+
+For portable downloads, extract Framework.zip and your campaign archive into the
+same folder. Open Extended Framework/Extended Framework.exe and click Play in
+the setup window for direct launch. No Steam setting change is needed for Play.
+
+Reopen setup through Enable Extended Framework.cmd or
+Extended Framework.exe --setup. Click Restore vanilla to remove only the
+Framework-owned Steam launch setting. Your isolated profiles remain available.
+See HOW TO USE.txt for details and the advanced manual fallback.
+
+An owned supported Crystal Project installation is required. No administrator
+access is needed. Original game files and vanilla saves remain untouched.
+GitHub and both Workshop items remain private until the creator's subscription
+playtest and explicit publication approval.

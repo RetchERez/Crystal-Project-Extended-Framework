@@ -22,7 +22,7 @@ namespace ExtendedFramework.Launcher
                     result.Add(value,"true");
                     if(i+1<args.Length&&!args[i+1].StartsWith("--",StringComparison.Ordinal)) {string original=args[++i];if(!original.EndsWith(".exe",StringComparison.OrdinalIgnoreCase))throw new ArgumentException("Steam must pass the original Crystal Project command.");result["--game"]=Path.GetDirectoryName(Path.GetFullPath(original));}
                 }
-                else if(new[]{"--headless","--prepare-only","--list","--enable-steam","--manage","--no-framework-update"}.Contains(value))result.Add(value,"true");
+                else if(new[]{"--headless","--prepare-only","--list","--enable-steam","--setup","--manage","--no-framework-update"}.Contains(value))result.Add(value,"true");
                 else if(new[]{"--game","--root","--package","--report","--campaign","--mods","--trust-key"}.Contains(value)&&i+1<args.Length) {
                     string next=args[++i];
                     if(next.IndexOfAny(new[]{'\n','\r'})>=0)throw new ArgumentException("Newlines are not allowed in options.");
@@ -87,6 +87,23 @@ namespace ExtendedFramework.Launcher
             Files.AtomicText(Files.Relative(Root(options),"Selections/"+id.ToString("D")+".json"),Files.Json.Serialize(SelectedMods(options)));
             if(options.ContainsKey("--steam")&&!options.ContainsKey("--prepare-only"))Files.AtomicText(Files.Relative(Root(options),"Framework/native-selection.json"),Files.Json.Serialize(new NativeSwitchRequest{campaign=id.ToString("D"),mods=SelectedMods(options)}));
         }
+        static void LoadNativeSelection(Dictionary<string,string> options)
+        {
+            if(options.ContainsKey("--campaign"))return;
+            string selected=Files.Relative(Root(options),"Framework/native-selection.json");
+            var prior=File.Exists(selected)?Files.Json.Deserialize<NativeSwitchRequest>(File.ReadAllText(selected)):null;
+            Guid id;options["--campaign"]=prior!=null&&Guid.TryParseExact(prior.campaign,"D",out id)&&prior.campaign==id.ToString("D")?prior.campaign:NativeSessions.StockCampaign;
+        }
+        static void CheckSetupDownloads(Dictionary<string,string> options)
+        {
+            using(var catalog=ReadCatalog(options)) {
+                var campaigns=catalog.Packages.Where(p=>ModResolver.Kind(p.Manifest)=="campaign").OrderByDescending(p=>p.Manifest.campaignId==NativeSessions.StockCampaign).ToList();
+                if(campaigns.Count==0)throw new InvalidOperationException("Wait for your Framework and campaign downloads to finish, then try Enable again.");
+                var libraries=Discovery.Libraries();Exception last=null;
+                foreach(var campaign in campaigns)try{Discovery.Game(libraries,campaign.Manifest);return;}catch(InvalidOperationException error){last=error;}
+                throw last??new InvalidOperationException("Install the supported Crystal Project build in Steam before enabling Framework.");
+            }
+        }
         static Prepared Run(Dictionary<string,string> options,Action<string> status,Action ready)
         {
             while(true) {
@@ -141,27 +158,28 @@ namespace ExtendedFramework.Launcher
             try {
                 options=Parse(args);
                 if(options.ContainsKey("--steam")&&!options.ContainsKey("--headless")&&!options.ContainsKey("--prepare-only")&&!options.ContainsKey("--list")&&!options.ContainsKey("--enable-steam")&&WorkshopUpdates.TryHandoff(args))return 0;
-                if(options.ContainsKey("--steam")&&!options.ContainsKey("--campaign")) {
-                    string selected=Files.Relative(Root(options),"Framework/native-selection.json");
-                    var prior=File.Exists(selected)?Files.Json.Deserialize<NativeSwitchRequest>(File.ReadAllText(selected)):null;
-                    Guid id;options["--campaign"]=prior!=null&&Guid.TryParseExact(prior.campaign,"D",out id)&&prior.campaign==id.ToString("D")?prior.campaign:NativeSessions.StockCampaign;
-                }
+                if(options.ContainsKey("--steam"))LoadNativeSelection(options);
                 LoadSelection(options);
-                if(options.ContainsKey("--enable-steam")) {
+                bool visualStylesReady=false;
+                if((options.ContainsKey("--enable-steam")||options.ContainsKey("--setup"))&&
+                    (options.ContainsKey("--headless")||options.ContainsKey("--prepare-only")||options.ContainsKey("--list"))) {
                     var setup=SteamEnable.Prepare(Root(options));string json=Files.Json.Serialize(setup);
                     if(options.ContainsKey("--report"))Files.AtomicText(Path.GetFullPath(options["--report"]),json);
-                    if(options.ContainsKey("--headless"))Console.WriteLine(json);
-                    else {
-                        string option=(string)((Dictionary<string,object>)setup)["launchOption"];
-                        System.Windows.Forms.Clipboard.SetText(option);
-                        MessageBox.Show("Extended Framework is ready.\n\nThe Steam launch option has been copied. In Steam, open Crystal Project > Properties > General > Launch Options and paste it.\n\nThen start Crystal Project normally and select a campaign in the in-game Mods menu. Your original game and saves are unchanged.","Enable Extended Framework",MessageBoxButtons.OK,MessageBoxIcon.Information);
-                    }
+                    Console.WriteLine(json);
                     return 0;
+                }
+                if(SteamSetupWindow.ShouldShow(options,args.Length)) {
+                    Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);visualStylesReady=true;
+                    using(var setup=new SteamSetupWindow(Root(options),new SystemSteamSetupPlatform(Root(options),()=>CheckSetupDownloads(options)))) {
+                        setup.ShowDialog();if(!setup.PlayRequested)return 0;
+                    }
+                    options.Remove("--setup");options.Remove("--enable-steam");
+                    options["--steam"]="true";LoadNativeSelection(options);LoadSelection(options);
                 }
                 if(options.ContainsKey("--trust-key"))PublisherTrust.Import(Root(options),options["--trust-key"]);
                 if(options.ContainsKey("--list")) {using(var catalog=ReadCatalog(options)) {var report=Files.Json.Serialize(CatalogReport(catalog));Console.WriteLine(report);if(options.ContainsKey("--report"))Files.AtomicText(Path.GetFullPath(options["--report"]),report);}return 0;}
                 if(options.ContainsKey("--headless")||options.ContainsKey("--prepare-only")) {Run(options,Console.WriteLine,()=>{});return 0;}
-                Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);
+                if(!visualStylesReady){Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);}
                 string campaign=Option(options,"--campaign");
                 if(campaign==null&&options.ContainsKey("--manage")) {
                     using(var picker=new ModPicker(options)) {if(picker.ShowDialog()!=DialogResult.OK)return 0;options["--campaign"]=picker.Campaign;options["--mods"]=picker.Addons;}

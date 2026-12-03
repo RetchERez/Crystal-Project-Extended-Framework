@@ -5,23 +5,55 @@ Subscribe to Extended Framework and your chosen campaigns, then wait for Steam's
 Workshop downloads to complete. A subscription downloads files; it cannot run
 the framework automatically.
 
-1. Open the Extended Framework download folder. Steam stores it below a library's
-   steamapps\workshop\content\1637730\<Extended Framework Workshop item ID>.
-   The actual item ID appears in its Workshop page URL after publication:
-   {{FRAMEWORK_LINK}}
-2. Run Enable Extended Framework.cmd once. This invokes the included
-   Extended Framework.exe --enable-steam helper. It copies the framework to a
-   stable local application-data path and shows the Steam launch option to use.
-3. In Steam, right-click Crystal Project > Properties > General > Launch Options.
-   Paste the exact option supplied by the helper. Keep its quotes and %command%
-   token. Do not paste a Workshop path or invent a different launch command.
-4. Close Properties. From now on, use normal Steam Play for Crystal Project.
-   Choose New Game > Mods, select a campaign and Apply.
+1. Subscribe and finish downloads first. Then download and open the single-file
+   Extended-Framework-Setup.exe from the private GitHub release list:
+   https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases
+   Or open Extended Framework.exe from the downloaded Workshop Framework folder.
+   Both open the same setup window; the single-file route avoids folder hunting.
+2. Close running games before enabling.
+3. Click Enable for Steam. Setup saves a backup, updates Crystal Project's
+   launch setting and restarts Steam when needed.
+   Enable checks available downloads and your supported owned game before
+   changing the Steam setting. If a download is missing, finish it and retry.
+   It does not force-close a game or force-kill Steam. Follow any status message
+   if Steam cannot close normally.
+4. From now on, use normal Steam Play for Crystal Project. Choose New Game > Mods,
+   select a campaign and Apply. Wait for the reload and follow that campaign's
+   fresh-game instructions.
 
-No separate campaign executable or game-file replacement is needed. The
-helper does not silently edit Steam configuration. If you already use custom
-launch options, save a copy before replacing them; do not combine commands by
-guessing. The helper's stable path remains valid when Workshop files update.
+If using the Workshop executable, Steam stores the Framework folder below a
+library's steamapps\workshop\content\1637730\<Framework Workshop item ID>.
+The actual item ID appears in its Workshop page URL:
+{{FRAMEWORK_LINK}}
 
-To return Steam Play to unmodified vanilla, remove the supplied launch option.
-Keep existing framework profiles if you may return to those campaigns later.
+No copy/paste or administrator access is needed for normal setup. An owned
+supported Crystal Project installation is required. Existing custom launch
+options are not replaced; setup explains the conflict and keeps Play available.
+Do not replace or combine a custom launch command by guessing.
+
+The setup window's Play button starts the portable/direct route without changing
+Steam launch options. For portable downloads, extract Framework.zip and your
+chosen campaign archive into the same folder, open the Framework executable,
+and click Play.
+
+Reopen the setup window through Enable Extended Framework.cmd or
+Extended Framework.exe --setup. Click Restore vanilla to remove only the
+Framework-owned Steam launch setting, with a graceful Steam restart when needed.
+It preserves later unrelated Steam preferences and refuses to replace a later
+custom launch setting. Keep existing framework profiles for future use.
+Original game files and original vanilla saves remain untouched.
+
+ADVANCED FALLBACK: MANUAL STEAM LAUNCH OPTION
+
+Use this only if the setup window cannot enable Steam and Crystal Project has
+no existing custom launch option. In PowerShell beside the executable, run:
+  & '.\Extended Framework.exe' --headless --enable-steam
+This preparation-only command copies verified Framework files to their stable
+local path and prints the exact Steam launch option; it does not edit Steam
+settings or restart Steam. Copy that line into Crystal Project > Properties >
+General > Launch Options. Preserve its quotes and %command% token. Do not invent
+a Workshop path. If you later remove it manually, remove only that exact
+Framework line. Prefer the setup window's Restore vanilla button.
+
+GitHub and both Workshop items remain private until the creator's subscription
+playtest and explicit publication approval.

@@ -49,14 +49,17 @@ Install a campaign to get its features! The Hollow Star supplies the examples ab
 [olist]
 [*]Subscribe to Extended Framework and the campaign you want
 [*]Wait for both downloads to finish
-[*]Open the downloaded Framework folder and run [b]Enable Extended Framework.cmd[/b] once
-[*]Copy its supplied launch option into [b]Crystal Project > Properties > General > Launch Options[/b] in Steam
-[*]Press [b]Play[/b], then choose your campaign through [b]New Game > Mods > Apply[/b]
+[*]After both downloads finish, download and open [b]Extended-Framework-Setup.exe[/b] from the [url=https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases]private GitHub release list[/url], or open [b]Extended Framework.exe[/b] from the downloaded Workshop Framework folder. Both open the same setup window
+[*]Close running games, then click [b]Enable for Steam[/b] in the setup window; setup saves a backup, updates the launch setting and restarts Steam when needed
+[*]Use normal [b]Steam Play[/b], then choose your campaign through [b]New Game > Mods > Apply[/b]
+[*]Allow the game to reload and follow your campaign's fresh-game instructions
 [/olist]
-Subscribing downloads the files! The one-time setup enables the framework for normal Steam Play
+Subscribe and finish downloads before setup! The single-file download avoids searching for the Workshop folder. One-time setup enables the framework for normal Steam Play without manual copy/paste or administrator access. Existing custom launch options are not replaced; the setup explains the conflict and keeps [b]Play[/b] available for portable/direct launch
+
+Reopen setup through [b]Enable Extended Framework.cmd[/b] or [b]Extended Framework.exe --setup[/b]. The detailed player guide includes an advanced manual fallback
 
 [h2]Saves and vanilla play[/h2]
-Keep the same campaign and add-on selection when continuing a save! Remove the supplied Steam launch option to return normal Steam Play to vanilla
+Keep the same campaign and add-on selection when continuing a save! Click [b]Restore vanilla[/b] in setup to remove only the Framework-owned Steam launch setting. Original game files and vanilla saves remain untouched; your isolated profiles stay available
 
 [h2]Requirements[/h2]
 [list]
@@ -66,6 +69,9 @@ Keep the same campaign and add-on selection when continuing a save! Remove the s
 [*]Campaigns and add-ons designed to work together
 [/list]
 Existing editor projects and arbitrary DLL mods are not automatically compatible! Only run code mods from creators you trust
+
+[h2]Private playtest[/h2]
+GitHub and both Workshop items remain private until the creator's subscription playtest and explicit publication approval
 
 [h2]Source and guides![/h2]
 [url=https://github.com/RetchERez/Crystal-Project-Extended-Framework]GitHub project, downloads and documentation[/url]

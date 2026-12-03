@@ -30,13 +30,17 @@ Meet Nan, gather your companions and set out to break the Archdemons' seals!
 [h2]Start playing![/h2]
 [olist]
 [*]Wait for both Workshop downloads to finish
-[*]Open the downloaded Framework folder and run [b]Enable Extended Framework.cmd[/b] once
-[*]Paste its supplied launch option into [b]Crystal Project > Properties > General > Launch Options[/b] in Steam
+[*]After both downloads finish, download and open [b]Extended-Framework-Setup.exe[/b] from the [url=https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases]private GitHub release list[/url], or open [b]Extended Framework.exe[/b] from the downloaded Workshop Framework folder. Both open the same setup window
+[*]Close running games, then click [b]Enable for Steam[/b] in the setup window; setup saves a backup, updates the launch setting and restarts Steam when needed
 [*]Launch Crystal Project through [b]Steam Play[/b]
 [*]Choose [b]New Game > Mods > The Hollow Star > Apply[/b]
 [*]Let the game reload, then start a fresh New Game!
 [/olist]
 The campaign uses its own save profile! Keep the same campaign and add-on selection when continuing your adventure
+
+Subscribe and finish downloads before setup! The single-file download avoids searching for the Workshop folder. Normal setup needs no copy/paste or administrator access. Existing custom launch options are not replaced; use the setup window's [b]Play[/b] button for portable/direct launch if needed. [b]Restore vanilla[/b] removes only the Framework-owned Steam launch setting. Original game files and vanilla saves remain untouched
+
+Reopen setup through [b]Enable Extended Framework.cmd[/b] or [b]Extended Framework.exe --setup[/b]. Framework's player guide includes an advanced manual fallback
 
 Without Extended Framework, the Workshop entry is only a notice and does not load the campaign
 
@@ -48,6 +52,9 @@ Without Extended Framework, the Workshop entry is only a notice and does not loa
 [*]A fresh New Game for v1.0
 [/list]
 Other mods need to be compatible with this campaign
+
+[h2]Private playtest[/h2]
+GitHub and both Workshop items remain private until the creator's subscription playtest and explicit publication approval
 
 [h2]Trailer and downloads![/h2]
 [url=https://www.youtube.com/watch?v=KRIyUM4xboI]Watch the trailer on YouTube![/url]

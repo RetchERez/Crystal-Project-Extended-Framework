@@ -136,6 +136,11 @@ class FrameworkTests(unittest.TestCase):
         self.assertFalse(result['steamConfigurationChanged']);self.assertFalse(result['gameLaunched'])
         self.assertIn('--steam %command%',result['launchOption'])
         self.assertTrue(Path(result['launcher']).is_file());self.assertFalse((self.root/'Profiles').exists())
+    def test_headless_setup_alias_only_prepares_the_launcher(self):
+        result=self.run_launcher('--setup')
+        self.assertFalse(result['steamConfigurationChanged']);self.assertFalse(result['gameLaunched'])
+        self.assertIn('--steam %command%',result['launchOption'])
+        self.assertTrue(Path(result['launcher']).is_file());self.assertFalse((self.root/'Profiles').exists())
     def test_native_catalog_tracks_all_signed_packages_and_isolated_session(self):
         self.package();self.package(OTHER);self.package(ADDON,'plugin');p=self.prepare()
         runtime=Path(p['runtime']);catalog=json.loads((runtime/'framework-catalog.json').read_text())

@@ -1,18 +1,24 @@
 # Extended Framework and The Hollow Star
 By RetchERezzed
 
-Extended Framework is a campaign-independent loader and author SDK for Crystal Project. The Hollow Star is a separate story campaign built on it. This private v1.0 validation build provides two player downloads, an optional Author SDK, and the source and guides in this repository. GitHub, release drafts and both Workshop items must remain private until the creator tests the build by subscribing to both items and explicitly authorizes publication.
+Extended Framework is a campaign-independent loader and author SDK for Crystal Project. The Hollow Star is a separate story campaign built on it. This private v1.0 validation build provides a single-file setup download, two portable player ZIPs, an optional Author SDK, and the source and guides in this repository. GitHub, release drafts and both Workshop items must remain private until the creator completes the private subscription playtest of both items and explicitly authorizes publication.
 
 ## Test the private v1.0 build
 
+The setup window is implemented, tested and included in the private Framework update. Keep this candidate private until the creator completes the subscription playtest.
+
 1. Own and install Crystal Project on Steam. Supported input: Steam 1.7.1, Windows executable 1.7.1.3, build 26982536, on Windows x64 with .NET Framework 4.8. Exact owned-file hashes are checked
-2. Open [private release drafts](https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases). Download **Framework.zip** and **HollowStar.zip**, and extract both into the same folder, preserving their contents
-3. Run `Extended Framework/Extended Framework.exe`. Choose **New Game > Mods > The Hollow Star > Apply** and allow the game to reload. Start a fresh New Game for v1.0
-4. For optional normal Steam Play, run `Enable Extended Framework.cmd` once. Paste the exact launch option it supplies into Crystal Project > Properties > General > Launch Options. Preserve its quotes and `%command%` token. The helper does not edit Steam configuration automatically
+2. Subscribe to [Extended Framework on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849953788) and [The Hollow Star on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849954078). Wait for both downloads. These item pages require authorized private access
+3. After both downloads finish, download and open the single-file **Extended-Framework-Setup.exe** from the [private release list](https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases), or open **Extended Framework.exe** from the downloaded Workshop Framework folder. Both open the same setup window; the single-file route avoids folder hunting. Close running games, then click **Enable for Steam**. Setup saves a backup, updates Crystal Project's launch setting and restarts Steam when needed
+4. Thereafter use normal **Steam Play**. Choose **New Game > Mods > The Hollow Star > Apply**, allow the game to reload, then start a fresh New Game for v1.0
 
-For the requested private subscription test, subscribe to [Extended Framework on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849953788) and [The Hollow Star on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849954078), wait for both downloads, and follow the same enable-once and native Mods flow. These item pages require authorized private access. [Workshop guide](docs/STEAM_WORKSHOP.md).
+Subscribe and finish the selected downloads before setup. Enable checks available downloads and your supported owned game before changing Steam settings; finish any missing download and retry if prompted. Normal setup needs no manual copy/paste or administrator access. Existing custom launch options are not replaced; setup explains the conflict and keeps **Play** available. It does not force-close games or force-kill Steam. [Workshop guide](docs/STEAM_WORKSHOP.md).
 
-The framework constructs an isolated runtime from your verified owned game. Original Steam files remain available for vanilla play. Remove the supplied Steam launch option to restore normal vanilla Steam Play. Each campaign and add-on set has a separate persistent profile. Select the same set to continue its saves; vanilla saves are not converted. Start a fresh campaign rather than moving saves between loadouts.
+For portable/direct launch, download **Framework.zip** and **HollowStar.zip** from the [private release drafts](https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases), extract both into the same folder, preserving their contents, and open `Extended Framework/Extended Framework.exe`. Click **Play** in the setup window, then use the same native Mods flow. Play does not change Steam launch settings.
+
+Reopen setup through `Enable Extended Framework.cmd` or `Extended Framework.exe --setup`. Click **Restore vanilla** to remove only the Framework-owned Steam launch setting. Restore preserves later unrelated Steam preferences and refuses to replace a later custom launch setting. The [player guide](framework/HOW_TO_USE.txt) retains a manual launch-option procedure only as an advanced fallback.
+
+The framework constructs an isolated runtime from your verified owned game. Original game files and vanilla saves remain untouched. Each campaign and add-on set has a separate persistent profile. Select the same set to continue its saves; vanilla saves are not converted. Start a fresh campaign rather than moving saves between loadouts.
 
 ## Features
 
@@ -29,7 +35,7 @@ The Hollow Star adds eight realms, 24 recruitable companions, regional towns and
 - [Build notes](docs/BUILDING.md), including prerequisites and signing
 - [Contributing](CONTRIBUTING.md), [v1.0 release checks](RELEASE_V1.0.md), [licensing](LICENSING.md) and [credits](CREDITS.md)
 
-The optional **Author-SDK.zip** release download contains the API reference, build/pack tools and logging sample. Players need only the two player ZIPs. Do not ship a second API DLL inside a mod or share a private signing key.
+The optional **Author-SDK.zip** release download contains the API reference, build/pack tools and logging sample. Portable players need only the two player ZIPs; Workshop players subscribe to both items. Do not ship a second API DLL inside a mod or share a private signing key.
 
 The Framework can be built independently. This source snapshot is not a complete reproducible build of the released Hollow Star campaign: private frozen checkpoints, approved production media and owned inputs are absent. No original game executable, bulk databases, stock worlds/textures, user saves or publisher private keys belong in this repository. Use the release assets for playing.
 

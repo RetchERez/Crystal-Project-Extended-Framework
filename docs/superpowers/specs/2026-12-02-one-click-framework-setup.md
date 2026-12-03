@@ -1,0 +1,13 @@
+# One-click Framework setup
+
+The player wants Framework installation to feel straightforward. Replace the clipboard and manual Steam launch-option instructions with a clear setup window. This is for every v1.0 player; current delivery remains private until the creator's playtest and publication approval.
+
+The normal path is to open Extended Framework.exe once and click Enable for Steam. Detect the signed-in Steam account, show that Steam may restart, back up the previous Crystal Project launch setting, gracefully close Steam if needed, edit only app1637730's launch option, verify the result, and restart Steam. Provide Play and Restore vanilla buttons. Existing campaign shortcuts and Steam integration continue to launch directly. Keep the old --headless --enable-steam command as preparation-only, preserving automation and install checks.
+
+Use the existing C#/.NET Framework4.8 launcher, native Mods menu, signed package model and isolated profiles. Original game executables, vanilla saves and campaign saves remain untouched. Never change another Steam account, app or preference. No administrator requirement, UI scripting, credential access or original-game modification. Do not close a running game or force-kill Steam. Live Steam setup changes happen only after the player explicitly presses its setup button; development tests use temporary configuration trees.
+
+Existing custom launch options must not be replaced. Show an explanation and keep direct Play available. A valid existing Framework line is idempotent. Restoring vanilla removes only the Framework-owned setting, preserves later unrelated Steam preference changes, and refuses to overwrite a later custom launch setting. Backups/receipts stay in the private local Framework data directory and never enter release packages.
+
+Implement a strict KeyValues parser with byte-preserving edits around the relevant field, ambiguity/malformed/reparse-path rejection, atomic writes and verification. Steam must be stopped for configuration edits. The setup window handles graceful restart with a bounded wait and useful status messages; failure leaves configuration recoverable and does not force-close games.
+
+Use real compiled C# tests on synthetic Steam trees, including another account and app, quoted strings/comments, missing app keys, idempotence, restore, custom settings, later preference changes, malformed data, concurrent mutation, redirected paths and failed writes. Check the actual WinForms layout without opening the game or capturing the user's desktop. Rebuild the independent launcher, run relevant Framework/Workshop tests, update player guides and private Workshop content, verify privacy, and keep the campaign HSpack unchanged.

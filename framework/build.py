@@ -37,6 +37,8 @@ def build(include_hollow_star=True):
     args=['dotnet',CSC,'/nologo','/noconfig','/nostdlib+','/platform:x64','/warnaserror+','/nowarn:1701,0649','/deterministic+','/target:winexe','/out:'+str(output),'/win32manifest:'+str(SOURCE/'Setup.manifest')]
     args+=['/reference:'+str(REF/(a+'.dll'))for a in ASSEMBLIES]
     args+=['/resource:'+str(path)+',Kernel.'+path.name for path in kernel.values()]
+    # Keep the third-party notice inside the single-file setup download too.
+    args+=['/resource:'+str(SOURCE/'MONO_CECIL_LICENSE.txt')+',Licenses.Mono.Cecil.txt']
     run([*args,*sorted(SOURCE.glob('*.cs')),key])
     sdk=RELEASE/'Author SDK'
     if sdk.exists():

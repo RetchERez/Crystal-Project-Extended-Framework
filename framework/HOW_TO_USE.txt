@@ -15,8 +15,8 @@ Features
 
 READ THIS FIRST
 
-Players: follow the five steps below. Steam integration is optional: the portable
-launcher can be opened directly, while enable-once makes normal Steam Play use it.
+Players: follow the steps below. Open the setup window once to enable normal
+Steam Play, or use its Play button for portable/direct launch.
 Only use Workshop subscription steps when the publisher has supplied a live item.
 An unpublished local staging folder is not a Workshop subscription.
 
@@ -29,15 +29,33 @@ PLAYERS: SUBSCRIBE, ENABLE ONCE, THEN USE THE GAME'S MODS MENU
 
 1. Own and install Crystal Project through Steam. Subscribe to Extended Framework and any compatible campaigns or add-ons
    you want. Wait for Steam to finish their downloads.
-2. Once, open the Extended Framework Workshop item folder and run
-   Enable Extended Framework.cmd. It copies the verified launcher to a stable
-   local folder and copies a Steam launch option to your clipboard.
-3. In Steam: Crystal Project > Properties > General > Launch Options. Paste
-   the supplied line. The framework does not edit Steam configuration itself.
-4. Start Crystal Project with normal Steam Play. Choose New Game, open the
-   game's normal Mods menu, select your campaign, and Apply.
-5. Crystal Project briefly reloads into the selected campaign. Choose New Game
-   there to begin, or Continue for that campaign's existing saves.
+2. Once downloads finish, download and open the single-file
+   Extended-Framework-Setup.exe from the private GitHub release list:
+   https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases
+   Or open Extended Framework.exe in the downloaded Workshop Framework folder.
+   Both open the same setup window. The single-file route avoids folder hunting.
+   Close running games, then click Enable for Steam. Setup saves a backup,
+   updates Crystal Project's launch setting and restarts Steam when needed.
+3. Start Crystal Project with normal Steam Play. Choose New Game, open the
+   game's normal Mods menu, select your campaign and compatible add-ons, and Apply.
+4. Crystal Project briefly reloads into the selected campaign. Start a fresh
+   New Game when that campaign requires it, or Continue with its existing saves.
+
+Subscribe and finish all selected downloads before opening setup. Enable checks
+available downloads and your supported owned game before changing Steam settings.
+If setup reports a missing download, finish it and retry.
+
+No manual copy/paste or administrator access is needed for normal setup.
+Existing custom launch options are not replaced. Setup explains any conflict
+and keeps Play available. It never force-closes a game or force-kills Steam.
+If Steam cannot close normally, follow the status message before trying again.
+
+The setup window also offers Play for portable/direct launch without changing
+Steam settings, and Restore vanilla to remove only the Framework-owned Steam
+launch setting. Reopen it through Enable Extended Framework.cmd or
+Extended Framework.exe --setup. For portable downloads, extract Framework.zip
+and your chosen campaign archive into the same folder, open the executable
+inside Extended Framework, and click Play.
 
 The framework remembers the selected campaign and compatible add-ons for the
 next Steam launch. No separate campaign launcher or installer is
@@ -50,10 +68,11 @@ Open the game folder with Steam Manage > Browse local files, go up twice to
 steamapps, then open workshop\content\1637730. The publisher instructions and
 Workshop page identify the exact Extended Framework item ID once published.
 
-To return to unextended vanilla, clear that Steam launch option and use Steam
-Play. Original game files and original vanilla saves remain untouched. Selecting
-a campaign's harmless requirement notice in vanilla does not load its code or
-content. A notice has its own save identity; enabling one never converts that
+To return to unextended vanilla, reopen setup and click Restore vanilla. It
+preserves later unrelated Steam preferences and refuses to replace a later
+custom launch setting. Original game files and original vanilla saves remain
+untouched. Selecting a campaign's harmless requirement notice in vanilla does
+not load its code or content. A notice has its own save identity; enabling one never converts that
 save into the real campaign. Campaign creators supply their own notices.
 
 SAVES AND COMPATIBILITY
@@ -74,10 +93,12 @@ editor mods and arbitrary old code mods are not automatically compatible.
 TROUBLESHOOTING FOR PLAYERS
 
 The game opens normally but the extension is inactive:
-  Confirm Steam finished the downloads, run Enable Extended Framework.cmd from
-  the real Framework item folder, and paste its exact supplied launch option.
+  Confirm Steam finished the downloads, open Extended-Framework-Setup.exe from
+  the private GitHub release list or Extended Framework.exe from the real
+  Framework item folder, and click Enable for Steam. Close running games
+  first. If a custom launch option prevents setup, use Play for direct launch.
   Opening a campaign's harmless native requirement notice alone cannot enable
-  the framework. Direct portable launch is also available without Steam setup.
+  the framework. Reopen setup with Enable Extended Framework.cmd or --setup.
 
 A campaign or add-on is missing from Mods:
   Check its download and publisher requirements. An unsigned, untrusted,
@@ -109,10 +130,25 @@ An add-on stops working during play:
   session. Give the author the package versions, selected set and relevant error
   excerpt. Restart after installing a correction; avoid sharing entire profiles.
 
-To remove Steam integration, clear the launch option and use normal Steam Play.
-This preserves your isolated profiles for later use. Do not delete saves as a
-troubleshooting step. The framework cannot certify every third-party add-on or
+To remove Steam integration, click Restore vanilla in the setup window, then
+use normal Steam Play. This preserves isolated profiles for later use. Do not
+delete saves as a troubleshooting step. The framework cannot certify every third-party add-on or
 automatically migrate a campaign's native saves.
+
+ADVANCED FALLBACK: MANUAL STEAM LAUNCH OPTION
+
+Use only when the setup window cannot enable Steam and Crystal Project has no
+existing custom launch option. In PowerShell beside the launcher, run:
+  & '.\Extended Framework.exe' --headless --enable-steam
+This preparation-only command prints the exact launch option for the verified
+stable Framework path. It does not change Steam settings or restart Steam.
+Copy that line into Crystal Project > Properties > General > Launch Options,
+keeping its quotes and %command% token. Never replace a custom launch command
+or combine commands by guessing. To undo manual setup, remove only that exact
+Framework line; prefer Restore vanilla in the setup window.
+
+GitHub and both Workshop items remain private until the creator's subscription
+playtest and explicit publication approval.
 
 AUTHORS AND DIAGNOSTICS
 

@@ -3,7 +3,7 @@ By RetchERezzed
 
 Status: prepared for private validation only. Keep this repository, release drafts and both Workshop items private. The creator will subscribe to both items and test before deciding whether to authorize a public release. No public release or completed user playtest is claimed.
 
-Target: Crystal Project Steam 1.7.1, Windows executable 1.7.1.3, build 26982536. Current campaign target: sequence 2026120203, 48 reconstructed outputs. Player assets are **Framework.zip** and **HollowStar.zip**. Extract both into the same folder and run `Extended Framework/Extended Framework.exe`, then select **New Game > Mods > The Hollow Star > Apply**. Start a fresh New Game for v1.0.
+Target: Crystal Project Steam 1.7.1, Windows executable 1.7.1.3, build 26982536. Current campaign target: sequence 2026120203, 48 reconstructed outputs. Workshop players can subscribe to both items, wait for downloads, open **Extended-Framework-Setup.exe** and click **Enable for Steam** once. Then use normal Steam Play and select **New Game > Mods > The Hollow Star > Apply**. Portable player assets are **Framework.zip** and **HollowStar.zip**; extract both into the same folder and open `Extended Framework/Extended Framework.exe`, then click **Play**. Start a fresh New Game for v1.0.
 
 ## What is included
 
@@ -13,7 +13,7 @@ The story opening, welcome scenes, eight regional victory scenes and 65-second e
 
 ## Release checks
 
-Latest release-workspace checks report **83 Framework tests and 8 Workshop packaging tests passing**. The packaging suite passed after correcting its initial description-template expectation. These results were obtained in the release workspace, not freshly executed from this sanitized source checkout.
+Latest release-workspace checks report **119 Framework tests and 8 Workshop packaging tests passing**. The final launcher also passed a separate rerun of all 17 integration cases. The setup backend passed eight extra repetitions of the running-process guard. These tests use synthetic Steam preferences and harmless fixture processes; the real account inspection was read-only. No actual Enable/Restore click or live Steam restart is claimed. These results were obtained in the release workspace. The sanitized checkout separately passed an independent Framework-only build with its signing key supplied externally.
 
 Earlier baseline evidence includes 47 native cinematic playback/skip cases (40 regional and 7 ending), 700 CPU artwork-fitting cases, 28 ending GPU views across seven resolution/aspect cases, and intro/welcome GPU checks at 640x360, 800x600 stretch and 2560x1080 stretch. Full 65-second narrated ending playback and native voice-window skip/return passed for that earlier baseline. Those observations do not by themselves verify the latest final-boss art/audio update.
 
@@ -32,6 +32,6 @@ No complete live campaign clear, universal mod compatibility, certified balance 
 - [The Hollow Star Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3849954078), requires Extended Framework
 - [Trailer](https://www.youtube.com/watch?v=KRIyUM4xboI)
 
-The optional Author-SDK.zip is for mod authors. Removing the supplied Steam launch option restores vanilla Steam Play while retaining isolated campaign profiles.
+The setup window offers **Enable for Steam**, direct **Play** and **Restore vanilla**. It preserves custom launch options and refuses to close running games or force-kill Steam. Restore removes only its owned launch setting and preserves later unrelated preferences. Manual copy/paste remains an advanced fallback. The optional Author-SDK.zip is for mod authors.
 
-The independent `framework/build.py --framework-only` build previously passed from this sanitized source checkout with a signing key supplied externally. Full campaign rebuild limitations remain documented in [build notes](docs/BUILDING.md). No original game files, user saves, private keys or private production checkpoints are included.
+The independent `framework/build.py --framework-only` build passed again for this setup update from this sanitized source checkout with a signing key supplied externally. Full campaign rebuild limitations remain documented in [build notes](docs/BUILDING.md). No original game files, user saves, private keys or private production checkpoints are included.

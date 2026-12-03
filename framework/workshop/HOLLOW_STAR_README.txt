@@ -10,11 +10,25 @@ choosing the regions in any order. Eight Archdemons and Vardrek are the only
 boss encounters. Start a fresh campaign for the finalized encounter layouts.
 
 1. Subscribe to both items and wait for Steam's downloads to finish.
-2. Enable Extended Framework once using its Enable Extended Framework.cmd and
-   the Steam launch option that helper supplies.
+2. Download and open the single-file Extended-Framework-Setup.exe from the
+   private GitHub release list:
+   https://github.com/RetchERez/Crystal-Project-Extended-Framework/releases
+   Or open Extended Framework.exe from the downloaded Workshop Framework folder.
+   Both open the same setup window. Subscribe and finish downloads before setup.
+   Close running games, then click Enable for Steam. Setup saves a backup,
+   updates Crystal Project's launch setting and restarts Steam when needed.
+   Existing custom launch options are not replaced.
 3. Start Crystal Project with normal Steam Play.
 4. Choose New Game > Mods > The Hollow Star > Apply, then start a fresh campaign.
    The game may close and reload into the campaign's isolated profile. Wait for it.
+
+The setup window also has Play for portable/direct launch and Restore vanilla
+for removing only the Framework-owned Steam launch setting. Reopen it through
+Enable Extended Framework.cmd or Extended Framework.exe --setup. For setup
+troubleshooting and the advanced manual fallback, see Framework's player guide.
+No administrator access is needed. Original game files and vanilla saves remain
+untouched. Keep GitHub and both Workshop items private until the creator's
+subscription playtest and explicit publication approval.
 
 No separate Hollow Star launcher is included or needed. The signed .hspack holds
 campaign patches/assets; the framework verifies them against your owned game.

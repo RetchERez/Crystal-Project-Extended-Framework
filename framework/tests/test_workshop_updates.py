@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[2]
 WORK = ROOT / 'work/extended_framework_20261120'
 SIGNER = ROOT / 'work/extension_launcher_20261120/BuildSigner.exe'
 KEY = ROOT / 'work/extension_launcher_20261120/publisher-private.xml'
-SEQUENCE = 2026112001
+SEQUENCE = 2026120205
 
 
 class WorkshopUpdateTests(unittest.TestCase):
@@ -90,6 +90,11 @@ return 0;}catch(Exception e){Console.Error.WriteLine(e);return 1;}}}''')
         bad = self.area / '4'; self.release(bad)
         (bad / 'Extended Framework.efsignature').write_bytes(b'broken')
         self.assertEqual(self.invoke('find', self.current, same, stale, equal, bad), '')
+
+    def test_portable_setup_cannot_handoff_to_the_previous_workshop_release(self):
+        previous = self.area / 'previous-workshop'
+        self.release(previous, 2026120204, b'previous private workshop launcher')
+        self.assertEqual(self.invoke('find', self.current, previous), '')
 
     def test_wrong_publisher_manifest_tampering_and_executable_tampering_are_ignored(self):
         private = self.area / 'other-private.xml'; public = self.area / 'other-public.xml'
