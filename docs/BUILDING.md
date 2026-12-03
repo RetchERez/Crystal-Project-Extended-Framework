@@ -23,4 +23,6 @@ The combined framework/build.py route imports prepare_hollow_star.py. Its produc
 
 Native probes and several tests require an externally prepared private runtime and the supported owned game. HOLLOW_STAR_RUNTIME configures the sanitized native bridge fixture and historical extension builder. Other tests may retain historical work/ assumptions; read them before running. Framework tests are in framework/tests; Workshop packaging tests are in framework/workshop/test_packaging.py. These are source tests, not portable CI claims. Never run CAudio native probes concurrently with a live game, since they share a global audio mapping.
 
-No full build or native suite was rerun from this sanitized checkout. The release notes report checks performed on the release workspace, separately from repository sanitation.
+The independent Framework build was rerun successfully from this sanitized checkout on December 2, 2026, using the documented local prerequisites and the publisher signing key supplied externally. No Hollow Star build or native suite was rerun from this checkout. The release notes report native checks performed on the release workspace, separately from repository sanitation.
+
+See the [source map](../SOURCEMAP.md) for relocated campaign extension and audio tooling, local path assumptions, and optional media dependencies.
