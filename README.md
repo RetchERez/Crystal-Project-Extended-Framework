@@ -45,3 +45,7 @@ Workshop discovery follows Steam's installed-item list. Leftover folders after
 unsubscribing are ignored. Portable packages remain available until removed.
 An explicit remembered campaign choice is preserved. A temporary stock default
 while downloads finish does not prevent the later campaign from auto-selecting.
+
+The title screen shows **Extended Framework active!** at the top right, with each
+enabled campaign/add-on name on its own **Name enabled!** line underneath. The
+stock base-game package is not listed as an extra mod.

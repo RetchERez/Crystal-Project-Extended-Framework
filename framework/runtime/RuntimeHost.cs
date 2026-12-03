@@ -18,7 +18,7 @@ namespace ExtendedFramework.Runtime
         private static bool initialized;
         private static bool failed;
         private static bool ready;
-        private static int activeCount;
+        private static string statusText = "Extended Framework active!";
 
         public static void Initialize()
         {
@@ -81,7 +81,11 @@ namespace ExtendedFramework.Runtime
 
                     var active = Array.AsReadOnly(validated.Select(m =>
                         new ModInfo(m.Record.id, m.Record.title, m.Record.version)).ToArray());
-                    activeCount = active.Count;
+                    // The loadout is immutable for this process. Build the label
+                    // once instead of formatting names during every draw frame.
+                    statusText = string.Join("\n", new[] { "Extended Framework active!" }.Concat(
+                        active.Where(m => m.Id != NativeMenuBridge.StockCampaign)
+                            .Select(m => Regex.Replace(m.Title, @"\s+", " ").Trim() + " enabled!")));
                     Log("Active mods: " + string.Join(", ", active.Select(m => m.Id + " " + m.Version)));
                     Assembly game = Assembly.GetEntryAssembly();
                     if (game == null) throw new InvalidOperationException("The game entry assembly is unavailable.");
@@ -151,7 +155,7 @@ namespace ExtendedFramework.Runtime
         public static string StatusText()
         {
             lock (Sync)
-                return "Extended Framework active! | " + activeCount + (activeCount == 1 ? " mod" : " mods");
+                return statusText;
         }
 
         private static string PluginPath(string root, string relative)

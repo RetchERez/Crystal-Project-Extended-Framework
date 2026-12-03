@@ -192,7 +192,8 @@ class RuntimeTests(unittest.TestCase):
         self.plugin('first'); self.patch(badge=True)
         output = self.execute().stdout
         self.assertIn('DRAW:version:BotLeft:42:gray:0.75:0', output)
-        self.assertIn('DRAW:Extended Framework active! | 1 mod:TopRight:0:yellow:0.75:2', output)
+        self.assertIn('DRAW:Extended Framework active!\nfirst enabled!:TopRight:0:yellow:0.75:2', output)
+        self.assertNotIn('| 1 mod', output)
 
     def test_existing_native_activation_badge_uses_shared_runtime_status(self):
         source = (ROOT / 'framework/tests/runtime_fixtures/Badge.cs').read_text()
@@ -203,8 +204,26 @@ class RuntimeTests(unittest.TestCase):
         self.builder.compile_cs(self.input, [ROOT / 'framework/tests/runtime_fixtures/Game.cs', existing])
         self.plugin('first'); self.patch(badge=True)
         output = self.execute().stdout
-        self.assertIn('DRAW:Extended Framework active! | 1 mod:', output)
+        self.assertIn('DRAW:Extended Framework active!\nfirst enabled!:', output)
         self.assertNotIn('Extension activated!', output)
+
+    def test_badge_lists_each_enabled_mod_by_name(self):
+        self.builder.compile_cs(self.input, [ROOT / 'framework/tests/runtime_fixtures/Game.cs',
+                                            ROOT / 'framework/tests/runtime_fixtures/Badge.cs'])
+        self.plugin('first', 'The Hollow Star'); self.plugin('second', 'Palette Pack')
+        self.patch(badge=True)
+        output = self.execute().stdout
+        self.assertIn('DRAW:Extended Framework active!\nThe Hollow Star enabled!\nPalette Pack enabled!:TopRight:0:yellow:0.75:2', output)
+
+    def test_stock_campaign_does_not_add_a_mod_name_line(self):
+        self.builder.compile_cs(self.input, [ROOT / 'framework/tests/runtime_fixtures/Game.cs',
+                                            ROOT / 'framework/tests/runtime_fixtures/Badge.cs'])
+        self.manifest['mods'].append(dict(id='4b3887af-245f-4bee-8356-33c0ec6e3e3a',
+                                         title='Crystal Project (Extended Framework)', version='1.0'))
+        self.patch(badge=True)
+        output = self.execute().stdout
+        self.assertIn('DRAW:Extended Framework active!:TopRight:0:yellow:0.75:2', output)
+        self.assertNotIn('Crystal Project (Extended Framework) enabled!', output)
 
     def test_duplicate_id_rejected_before_any_plugin_executes(self):
         self.plugin('first'); self.plugin('second')

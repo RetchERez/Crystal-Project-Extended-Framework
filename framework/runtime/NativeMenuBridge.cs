@@ -14,7 +14,7 @@ namespace ExtendedFramework.Runtime
     // This bridge only exchanges signed catalog IDs with the parent launcher. It never loads a package or a save.
     public static class NativeMenuBridge
     {
-        private const string StockCampaign = "4b3887af-245f-4bee-8356-33c0ec6e3e3a";
+        internal const string StockCampaign = "4b3887af-245f-4bee-8356-33c0ec6e3e3a";
         private const BindingFlags Members = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.Static;
         private static readonly object Sync = new object();
         private static readonly HashSet<object> SyntheticHeaders = new HashSet<object>();

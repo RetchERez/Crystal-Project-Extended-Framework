@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[2]
 WORK = ROOT / 'work/extended_framework_20261120'
 SIGNER = ROOT / 'work/extension_launcher_20261120/BuildSigner.exe'
 KEY = ROOT / 'work/extension_launcher_20261120/publisher-private.xml'
-SEQUENCE = 2026120302
+SEQUENCE = 2026120303
 
 
 class WorkshopUpdateTests(unittest.TestCase):

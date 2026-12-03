@@ -38,6 +38,7 @@ Install a campaign to get its features! The Hollow Star supplies the examples ab
 [*]Discover compatible local packages and installed Workshop items
 [*]Ignore leftover Workshop folders after unsubscribing
 [*]Select the only installed campaign automatically on a fresh setup
+[*]See enabled campaign and add-on names below the Framework label at the top right
 [*]Use normal Steam Play after the optional one-time enable step
 [*]Build code mods with the included Author SDK and example
 [*]Use C# startup, content-ready and frame callbacks
